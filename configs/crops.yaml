@@ -1,0 +1,8 @@
+crops:
+  - {name: wheat, faostat_item_code: null}
+  - {name: rice, faostat_item_code: null}
+  - {name: maize, faostat_item_code: null}
+  - {name: soybean, faostat_item_code: null}
+  - {name: sugarcane, faostat_item_code: null}
+  - {name: cotton, faostat_item_code: null}
+# Codes are deliberately unresolved until verified against the current FAOSTAT item registry.

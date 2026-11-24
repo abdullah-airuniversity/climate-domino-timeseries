@@ -1,0 +1,7 @@
+max_lag_months: 24
+enso_threshold: 0.5
+enso_min_overlapping_seasons: 5
+spi_scales: [1, 3, 6, 12]
+fdr_q: 0.05
+forecast_horizons: [1, 3, 6, 12]
+models: [naive, seasonal_naive, sarima, sarimax, var]

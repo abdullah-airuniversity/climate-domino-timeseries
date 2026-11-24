@@ -1,0 +1,12 @@
+datasets:
+  roni: {url: "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/", parser: noaa_roni, frequency: monthly, units: index, expected_columns: [date, roni], license: NOAA public data; verify dataset terms}
+  oni: {url: "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt", parser: noaa_oni, frequency: monthly, units: degree_C, expected_columns: [date, oni], license: NOAA public data; verify dataset terms}
+  chirps_v3: {url: "https://www.chc.ucsb.edu/data/chirps3", parser: chirps, frequency: monthly, units: mm/month, expected_columns: [date, region, rainfall_mm], license: CHC data terms to verify}
+  faostat_crops: {url: "https://www.fao.org/faostat/en/", parser: faostat, frequency: annual, units: tonnes_and_tonnes_per_ha, expected_columns: [year, country, item, element, value], license: FAOSTAT terms to verify}
+  world_bank_pink_sheet: {url: "https://www.worldbank.org/en/research/commodity-markets", parser: worldbank_pink_sheet, frequency: monthly, units: nominal_USD_per_unit, expected_columns: [date, wheat, rice, maize, soybeans, sugar, oil], license: World Bank terms to verify}
+  world_bank_inflation: {url: "https://www.worldbank.org/en/brief/2025/05/04/inflation-database", parser: worldbank_inflation, frequency: annual_or_monthly, units: percent, expected_columns: [country, date, inflation], license: World Bank terms to verify}
+  pbs_cpi: {url: "https://www.pbs.gov.pk/price-statistics/", parser: pbs, frequency: monthly, units: index_and_percent, expected_columns: [date, series, value], license: PBS terms to verify}
+  sbp_easydata: {url: "https://easydata.sbp.org.pk/", parser: sbp, frequency: monthly, units: percent_and_PKR_per_USD, expected_columns: [date, series, value], license: SBP terms to verify}
+  pakistan_crops: {url: "https://www.finance.gov.pk/survey/", parser: pakistan_crops, frequency: annual, units: tonnes, expected_columns: [year, crop, production], license: Government of Pakistan terms to verify}
+  pakistan_floods: {url: "https://www.ndma.gov.pk/", parser: flood_events, frequency: event, units: event_indicator, expected_columns: [year, event, source], license: public-sector records; verify terms}
+  long_nino34: {url: "https://www.metoffice.gov.uk/hadobs/hadisst/", parser: hadisst_nino34, frequency: monthly, units: degree_C_anomaly, expected_columns: [date, nino34], license: HadISST terms to verify}

@@ -1,0 +1,11 @@
+paths:
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+  results: results
+  logs: logs
+dates:
+  start: "1850-01-01"
+  end: "2026-11-24"
+random_seed: 473
+climatology_base: [1981, 2010]
