@@ -1,0 +1,2305 @@
+year,area,crop,faostat_item_code,faostat_item_name,element,unit,value
+1961,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,1395800.0
+1962,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,1374100.0
+1963,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,1470600.0
+1964,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,1466800.0
+1965,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,1561400.0
+1966,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,1608600.0
+1967,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,1732500.0
+1968,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,1757200.0
+1969,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,1743800.0
+1970,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,1747000.0
+1971,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,1958700.0
+1972,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2011300.0
+1973,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,1845000.0
+1974,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2031100.0
+1975,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,1851100.0
+1976,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,1864700.0
+1977,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,1843200.0
+1978,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,1891200.0
+1979,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2081000.0
+1980,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2108500.0
+1981,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2214100.0
+1982,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2262900.0
+1983,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2220700.0
+1984,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2241600.0
+1985,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2364100.0
+1986,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2505200.0
+1987,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2567800.0
+1988,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2619400.0
+1989,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2598500.0
+1990,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2662200.0
+1991,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2835500.0
+1992,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2835900.0
+1993,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2804600.0
+1994,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2652800.0
+1995,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2997300.0
+1996,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,3148600.0
+1997,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2959700.0
+1998,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2922800.0
+1999,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2983100.0
+2000,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2927500.0
+2001,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,3115800.0
+2002,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2793600.0
+2003,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2989300.0
+2004,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,3192600.0
+2005,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,3103000.0
+2006,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,3074900.0
+2007,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,3054300.0
+2008,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2819900.0
+2009,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,3105700.0
+2010,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2689100.0
+2011,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2834500.0
+2012,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2878800.0
+2013,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2747438.0
+2014,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2961263.0
+2015,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2901977.0
+2016,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2488959.0
+2017,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2700284.0
+2018,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2372968.0
+2019,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2517287.0
+2020,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2078899.0
+2021,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,1936969.0
+2022,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2143605.0
+2023,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2423688.0
+2024,Pakistan,cotton,328,"Seed cotton, unginned",Area harvested,ha,2043211.0
+1961,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,972300.0
+1962,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,1098900.0
+1963,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,1255500.0
+1964,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,1132800.0
+1965,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,1251000.0
+1966,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,1397838.0
+1967,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,1561110.0
+1968,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,1587120.0
+1969,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,1606635.0
+1970,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,1627460.0
+1971,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,2122452.0
+1972,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,2105538.0
+1973,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,1975450.0
+1974,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,1902597.0
+1975,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,1541608.0
+1976,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,1304100.0
+1977,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,1723700.0
+1978,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,1419600.0
+1979,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,2184600.0
+1980,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,2143500.0
+1981,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,2244000.0
+1982,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,2471700.0
+1983,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,1483767.0
+1984,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,3025713.0
+1985,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,3650000.0
+1986,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,3958800.0
+1987,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,4404541.0
+1988,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,4278112.0
+1989,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,4367245.0
+1990,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,4912740.0
+1991,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,6542790.0
+1992,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,4619880.0
+1993,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,4103130.0
+1994,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,4437869.0
+1995,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,5406260.0
+1996,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,4783373.0
+1997,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,4686218.0
+1998,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,4485375.0
+1999,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,5735435.0
+2000,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,5476167.0
+2001,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,5415600.0
+2002,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,5210400.0
+2003,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,5127300.0
+2004,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,7279400.0
+2005,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,6337475.0
+2006,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,6252200.0
+2007,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,5676900.0
+2008,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,5770000.0
+2009,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,6334200.0
+2010,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,5613600.0
+2011,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,6605300.0
+2012,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,6366100.0
+2013,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,6243348.0
+2014,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,6817178.0
+2015,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,4871738.0
+2016,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,5237162.0
+2017,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,5855025.0
+2018,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,4828439.0
+2019,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,4480230.0
+2020,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,3454334.0
+2021,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,4096106.0
+2022,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,2409642.0
+2023,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,5036874.0
+2024,Pakistan,cotton,328,"Seed cotton, unginned",Production,t,3500618.0
+1961,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,696.6
+1962,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,799.7
+1963,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,853.7
+1964,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,772.3
+1965,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,801.2
+1966,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,869.0
+1967,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,901.1
+1968,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,903.2
+1969,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,921.3
+1970,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,931.6
+1971,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1083.6
+1972,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1046.9
+1973,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1070.7
+1974,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,936.7
+1975,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,832.8
+1976,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,699.4
+1977,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,935.2
+1978,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,750.6
+1979,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1049.8
+1980,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1016.6
+1981,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1013.5
+1982,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1092.3
+1983,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,668.2
+1984,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1349.8
+1985,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1543.9
+1986,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1580.2
+1987,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1715.3
+1988,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1633.2
+1989,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1680.7
+1990,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1845.4
+1991,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2307.5
+1992,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1629.1
+1993,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1463.0
+1994,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1672.9
+1995,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1803.7
+1996,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1519.2
+1997,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1583.3
+1998,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1534.6
+1999,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1922.6
+2000,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1870.6
+2001,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1738.1
+2002,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1865.1
+2003,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1715.2
+2004,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2280.1
+2005,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2042.4
+2006,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2033.3
+2007,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1858.7
+2008,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2046.2
+2009,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2039.5
+2010,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2087.5
+2011,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2330.3
+2012,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2211.4
+2013,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2272.4
+2014,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2302.1
+2015,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1678.8
+2016,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2104.2
+2017,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2168.3
+2018,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2034.8
+2019,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1779.8
+2020,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1661.6
+2021,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2114.7
+2022,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1124.1
+2023,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2078.2
+2024,Pakistan,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1713.3
+1961,Pakistan,maize,56,Maize (corn),Area harvested,ha,473083.0
+1962,Pakistan,maize,56,Maize (corn),Area harvested,ha,458514.0
+1963,Pakistan,maize,56,Maize (corn),Area harvested,ha,500197.0
+1964,Pakistan,maize,56,Maize (corn),Area harvested,ha,486437.0
+1965,Pakistan,maize,56,Maize (corn),Area harvested,ha,541880.0
+1966,Pakistan,maize,56,Maize (corn),Area harvested,ha,553616.0
+1967,Pakistan,maize,56,Maize (corn),Area harvested,ha,607844.0
+1968,Pakistan,maize,56,Maize (corn),Area harvested,ha,616343.0
+1969,Pakistan,maize,56,Maize (corn),Area harvested,ha,647500.0
+1970,Pakistan,maize,56,Maize (corn),Area harvested,ha,640000.0
+1971,Pakistan,maize,56,Maize (corn),Area harvested,ha,633000.0
+1972,Pakistan,maize,56,Maize (corn),Area harvested,ha,644979.0
+1973,Pakistan,maize,56,Maize (corn),Area harvested,ha,632652.0
+1974,Pakistan,maize,56,Maize (corn),Area harvested,ha,613672.0
+1975,Pakistan,maize,56,Maize (corn),Area harvested,ha,619970.0
+1976,Pakistan,maize,56,Maize (corn),Area harvested,ha,623992.0
+1977,Pakistan,maize,56,Maize (corn),Area harvested,ha,656100.0
+1978,Pakistan,maize,56,Maize (corn),Area harvested,ha,650200.0
+1979,Pakistan,maize,56,Maize (corn),Area harvested,ha,701100.0
+1980,Pakistan,maize,56,Maize (corn),Area harvested,ha,769000.0
+1981,Pakistan,maize,56,Maize (corn),Area harvested,ha,739100.0
+1982,Pakistan,maize,56,Maize (corn),Area harvested,ha,789800.0
+1983,Pakistan,maize,56,Maize (corn),Area harvested,ha,798000.0
+1984,Pakistan,maize,56,Maize (corn),Area harvested,ha,808800.0
+1985,Pakistan,maize,56,Maize (corn),Area harvested,ha,803900.0
+1986,Pakistan,maize,56,Maize (corn),Area harvested,ha,816200.0
+1987,Pakistan,maize,56,Maize (corn),Area harvested,ha,853900.0
+1988,Pakistan,maize,56,Maize (corn),Area harvested,ha,865800.0
+1989,Pakistan,maize,56,Maize (corn),Area harvested,ha,862900.0
+1990,Pakistan,maize,56,Maize (corn),Area harvested,ha,845200.0
+1991,Pakistan,maize,56,Maize (corn),Area harvested,ha,845200.0
+1992,Pakistan,maize,56,Maize (corn),Area harvested,ha,847500.0
+1993,Pakistan,maize,56,Maize (corn),Area harvested,ha,867500.0
+1994,Pakistan,maize,56,Maize (corn),Area harvested,ha,878500.0
+1995,Pakistan,maize,56,Maize (corn),Area harvested,ha,889500.0
+1996,Pakistan,maize,56,Maize (corn),Area harvested,ha,938700.0
+1997,Pakistan,maize,56,Maize (corn),Area harvested,ha,927700.0
+1998,Pakistan,maize,56,Maize (corn),Area harvested,ha,932600.0
+1999,Pakistan,maize,56,Maize (corn),Area harvested,ha,962200.0
+2000,Pakistan,maize,56,Maize (corn),Area harvested,ha,961700.0
+2001,Pakistan,maize,56,Maize (corn),Area harvested,ha,944000.0
+2002,Pakistan,maize,56,Maize (corn),Area harvested,ha,941600.0
+2003,Pakistan,maize,56,Maize (corn),Area harvested,ha,947100.0
+2004,Pakistan,maize,56,Maize (corn),Area harvested,ha,981800.0
+2005,Pakistan,maize,56,Maize (corn),Area harvested,ha,1042000.0
+2006,Pakistan,maize,56,Maize (corn),Area harvested,ha,1017000.0
+2007,Pakistan,maize,56,Maize (corn),Area harvested,ha,1052000.0
+2008,Pakistan,maize,56,Maize (corn),Area harvested,ha,1052000.0
+2009,Pakistan,maize,56,Maize (corn),Area harvested,ha,935100.0
+2010,Pakistan,maize,56,Maize (corn),Area harvested,ha,974180.0
+2011,Pakistan,maize,56,Maize (corn),Area harvested,ha,1087400.0
+2012,Pakistan,maize,56,Maize (corn),Area harvested,ha,1059540.0
+2013,Pakistan,maize,56,Maize (corn),Area harvested,ha,1168480.0
+2014,Pakistan,maize,56,Maize (corn),Area harvested,ha,1142462.0
+2015,Pakistan,maize,56,Maize (corn),Area harvested,ha,1191211.0
+2016,Pakistan,maize,56,Maize (corn),Area harvested,ha,1348452.0
+2017,Pakistan,maize,56,Maize (corn),Area harvested,ha,1250827.0
+2018,Pakistan,maize,56,Maize (corn),Area harvested,ha,1373922.0
+2019,Pakistan,maize,56,Maize (corn),Area harvested,ha,1404158.0
+2020,Pakistan,maize,56,Maize (corn),Area harvested,ha,1417793.0
+2021,Pakistan,maize,56,Maize (corn),Area harvested,ha,1652501.0
+2022,Pakistan,maize,56,Maize (corn),Area harvested,ha,1719398.0
+2023,Pakistan,maize,56,Maize (corn),Area harvested,ha,1641447.0
+2024,Pakistan,maize,56,Maize (corn),Area harvested,ha,1500000.0
+1961,Pakistan,maize,56,Maize (corn),Production,t,487680.0
+1962,Pakistan,maize,56,Maize (corn),Production,t,482600.0
+1963,Pakistan,maize,56,Maize (corn),Production,t,526300.0
+1964,Pakistan,maize,56,Maize (corn),Production,t,528300.0
+1965,Pakistan,maize,56,Maize (corn),Production,t,539500.0
+1966,Pakistan,maize,56,Maize (corn),Production,t,587250.0
+1967,Pakistan,maize,56,Maize (corn),Production,t,791500.0
+1968,Pakistan,maize,56,Maize (corn),Production,t,625900.0
+1969,Pakistan,maize,56,Maize (corn),Production,t,667500.0
+1970,Pakistan,maize,56,Maize (corn),Production,t,717300.0
+1971,Pakistan,maize,56,Maize (corn),Production,t,705100.0
+1972,Pakistan,maize,56,Maize (corn),Production,t,705952.0
+1973,Pakistan,maize,56,Maize (corn),Production,t,767727.0
+1974,Pakistan,maize,56,Maize (corn),Production,t,746898.0
+1975,Pakistan,maize,56,Maize (corn),Production,t,802476.0
+1976,Pakistan,maize,56,Maize (corn),Production,t,763866.0
+1977,Pakistan,maize,56,Maize (corn),Production,t,820900.0
+1978,Pakistan,maize,56,Maize (corn),Production,t,798600.0
+1979,Pakistan,maize,56,Maize (corn),Production,t,875200.0
+1980,Pakistan,maize,56,Maize (corn),Production,t,970400.0
+1981,Pakistan,maize,56,Maize (corn),Production,t,930400.0
+1982,Pakistan,maize,56,Maize (corn),Production,t,1005400.0
+1983,Pakistan,maize,56,Maize (corn),Production,t,1013500.0
+1984,Pakistan,maize,56,Maize (corn),Production,t,1027600.0
+1985,Pakistan,maize,56,Maize (corn),Production,t,1009400.0
+1986,Pakistan,maize,56,Maize (corn),Production,t,1111200.0
+1987,Pakistan,maize,56,Maize (corn),Production,t,1126900.0
+1988,Pakistan,maize,56,Maize (corn),Production,t,1204100.0
+1989,Pakistan,maize,56,Maize (corn),Production,t,1179300.0
+1990,Pakistan,maize,56,Maize (corn),Production,t,1184500.0
+1991,Pakistan,maize,56,Maize (corn),Production,t,1203100.0
+1992,Pakistan,maize,56,Maize (corn),Production,t,1183600.0
+1993,Pakistan,maize,56,Maize (corn),Production,t,1213000.0
+1994,Pakistan,maize,56,Maize (corn),Production,t,1318100.0
+1995,Pakistan,maize,56,Maize (corn),Production,t,1504000.0
+1996,Pakistan,maize,56,Maize (corn),Production,t,1491000.0
+1997,Pakistan,maize,56,Maize (corn),Production,t,1517000.0
+1998,Pakistan,maize,56,Maize (corn),Production,t,1665000.0
+1999,Pakistan,maize,56,Maize (corn),Production,t,1652000.0
+2000,Pakistan,maize,56,Maize (corn),Production,t,1643200.0
+2001,Pakistan,maize,56,Maize (corn),Production,t,1664400.0
+2002,Pakistan,maize,56,Maize (corn),Production,t,1737100.0
+2003,Pakistan,maize,56,Maize (corn),Production,t,1897400.0
+2004,Pakistan,maize,56,Maize (corn),Production,t,2797000.0
+2005,Pakistan,maize,56,Maize (corn),Production,t,3109600.0
+2006,Pakistan,maize,56,Maize (corn),Production,t,3088400.0
+2007,Pakistan,maize,56,Maize (corn),Production,t,3604700.0
+2008,Pakistan,maize,56,Maize (corn),Production,t,3593000.0
+2009,Pakistan,maize,56,Maize (corn),Production,t,3261500.0
+2010,Pakistan,maize,56,Maize (corn),Production,t,3706910.0
+2011,Pakistan,maize,56,Maize (corn),Production,t,4338380.0
+2012,Pakistan,maize,56,Maize (corn),Production,t,4220100.0
+2013,Pakistan,maize,56,Maize (corn),Production,t,4944210.0
+2014,Pakistan,maize,56,Maize (corn),Production,t,4936747.0
+2015,Pakistan,maize,56,Maize (corn),Production,t,5270914.0
+2016,Pakistan,maize,56,Maize (corn),Production,t,6134274.0
+2017,Pakistan,maize,56,Maize (corn),Production,t,5901630.0
+2018,Pakistan,maize,56,Maize (corn),Production,t,6826379.0
+2019,Pakistan,maize,56,Maize (corn),Production,t,7883003.0
+2020,Pakistan,maize,56,Maize (corn),Production,t,8939785.0
+2021,Pakistan,maize,56,Maize (corn),Production,t,9524531.0
+2022,Pakistan,maize,56,Maize (corn),Production,t,10984509.0
+2023,Pakistan,maize,56,Maize (corn),Production,t,9739524.0
+2024,Pakistan,maize,56,Maize (corn),Production,t,9200000.0
+1961,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1030.9
+1962,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1052.5
+1963,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1052.2
+1964,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1086.1
+1965,Pakistan,maize,56,Maize (corn),Yield,kg/ha,995.6
+1966,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1060.8
+1967,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1302.1
+1968,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1015.5
+1969,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1030.9
+1970,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1120.8
+1971,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1113.9
+1972,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1094.5
+1973,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1213.5
+1974,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1217.1
+1975,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1294.4
+1976,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1224.2
+1977,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1251.2
+1978,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1228.2
+1979,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1248.3
+1980,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1261.9
+1981,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1258.8
+1982,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1273.0
+1983,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1270.1
+1984,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1270.5
+1985,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1255.6
+1986,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1361.4
+1987,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1319.7
+1988,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1390.7
+1989,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1366.7
+1990,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1401.4
+1991,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1423.5
+1992,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1396.6
+1993,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1398.3
+1994,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1500.4
+1995,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1690.8
+1996,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1588.4
+1997,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1635.2
+1998,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1785.3
+1999,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1716.9
+2000,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1708.6
+2001,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1763.1
+2002,Pakistan,maize,56,Maize (corn),Yield,kg/ha,1844.8
+2003,Pakistan,maize,56,Maize (corn),Yield,kg/ha,2003.4
+2004,Pakistan,maize,56,Maize (corn),Yield,kg/ha,2848.8
+2005,Pakistan,maize,56,Maize (corn),Yield,kg/ha,2984.3
+2006,Pakistan,maize,56,Maize (corn),Yield,kg/ha,3036.8
+2007,Pakistan,maize,56,Maize (corn),Yield,kg/ha,3426.5
+2008,Pakistan,maize,56,Maize (corn),Yield,kg/ha,3415.4
+2009,Pakistan,maize,56,Maize (corn),Yield,kg/ha,3487.9
+2010,Pakistan,maize,56,Maize (corn),Yield,kg/ha,3805.2
+2011,Pakistan,maize,56,Maize (corn),Yield,kg/ha,3989.7
+2012,Pakistan,maize,56,Maize (corn),Yield,kg/ha,3983.0
+2013,Pakistan,maize,56,Maize (corn),Yield,kg/ha,4231.3
+2014,Pakistan,maize,56,Maize (corn),Yield,kg/ha,4321.1
+2015,Pakistan,maize,56,Maize (corn),Yield,kg/ha,4424.8
+2016,Pakistan,maize,56,Maize (corn),Yield,kg/ha,4549.1
+2017,Pakistan,maize,56,Maize (corn),Yield,kg/ha,4718.2
+2018,Pakistan,maize,56,Maize (corn),Yield,kg/ha,4968.5
+2019,Pakistan,maize,56,Maize (corn),Yield,kg/ha,5614.0
+2020,Pakistan,maize,56,Maize (corn),Yield,kg/ha,6305.4
+2021,Pakistan,maize,56,Maize (corn),Yield,kg/ha,5763.7
+2022,Pakistan,maize,56,Maize (corn),Yield,kg/ha,6388.6
+2023,Pakistan,maize,56,Maize (corn),Yield,kg/ha,5933.5
+2024,Pakistan,maize,56,Maize (corn),Yield,kg/ha,6133.3
+1961,Pakistan,rice,27,Rice,Area harvested,ha,1214475.0
+1962,Pakistan,rice,27,Rice,Area harvested,ha,1185742.0
+1963,Pakistan,rice,27,Rice,Area harvested,ha,1286105.0
+1964,Pakistan,rice,27,Rice,Area harvested,ha,1355712.0
+1965,Pakistan,rice,27,Rice,Area harvested,ha,1393348.0
+1966,Pakistan,rice,27,Rice,Area harvested,ha,1409535.0
+1967,Pakistan,rice,27,Rice,Area harvested,ha,1419653.0
+1968,Pakistan,rice,27,Rice,Area harvested,ha,1554819.0
+1969,Pakistan,rice,27,Rice,Area harvested,ha,1622000.0
+1970,Pakistan,rice,27,Rice,Area harvested,ha,1503423.0
+1971,Pakistan,rice,27,Rice,Area harvested,ha,1456480.0
+1972,Pakistan,rice,27,Rice,Area harvested,ha,1479547.0
+1973,Pakistan,rice,27,Rice,Area harvested,ha,1511922.0
+1974,Pakistan,rice,27,Rice,Area harvested,ha,1604190.0
+1975,Pakistan,rice,27,Rice,Area harvested,ha,1709724.0
+1976,Pakistan,rice,27,Rice,Area harvested,ha,1749383.0
+1977,Pakistan,rice,27,Rice,Area harvested,ha,1899100.0
+1978,Pakistan,rice,27,Rice,Area harvested,ha,2025600.0
+1979,Pakistan,rice,27,Rice,Area harvested,ha,2034500.0
+1980,Pakistan,rice,27,Rice,Area harvested,ha,1933100.0
+1981,Pakistan,rice,27,Rice,Area harvested,ha,1976000.0
+1982,Pakistan,rice,27,Rice,Area harvested,ha,1978100.0
+1983,Pakistan,rice,27,Rice,Area harvested,ha,1998500.0
+1984,Pakistan,rice,27,Rice,Area harvested,ha,1998500.0
+1985,Pakistan,rice,27,Rice,Area harvested,ha,1863200.0
+1986,Pakistan,rice,27,Rice,Area harvested,ha,2065600.0
+1987,Pakistan,rice,27,Rice,Area harvested,ha,1963000.0
+1988,Pakistan,rice,27,Rice,Area harvested,ha,2041700.0
+1989,Pakistan,rice,27,Rice,Area harvested,ha,2106900.0
+1990,Pakistan,rice,27,Rice,Area harvested,ha,2112700.0
+1991,Pakistan,rice,27,Rice,Area harvested,ha,2096900.0
+1992,Pakistan,rice,27,Rice,Area harvested,ha,1973400.0
+1993,Pakistan,rice,27,Rice,Area harvested,ha,2187100.0
+1994,Pakistan,rice,27,Rice,Area harvested,ha,2124600.0
+1995,Pakistan,rice,27,Rice,Area harvested,ha,2161800.0
+1996,Pakistan,rice,27,Rice,Area harvested,ha,2251100.0
+1997,Pakistan,rice,27,Rice,Area harvested,ha,2317300.0
+1998,Pakistan,rice,27,Rice,Area harvested,ha,2423600.0
+1999,Pakistan,rice,27,Rice,Area harvested,ha,2515400.0
+2000,Pakistan,rice,27,Rice,Area harvested,ha,2376600.0
+2001,Pakistan,rice,27,Rice,Area harvested,ha,2114200.0
+2002,Pakistan,rice,27,Rice,Area harvested,ha,2225000.0
+2003,Pakistan,rice,27,Rice,Area harvested,ha,2460600.0
+2004,Pakistan,rice,27,Rice,Area harvested,ha,2519600.0
+2005,Pakistan,rice,27,Rice,Area harvested,ha,2621400.0
+2006,Pakistan,rice,27,Rice,Area harvested,ha,2581200.0
+2007,Pakistan,rice,27,Rice,Area harvested,ha,2515400.0
+2008,Pakistan,rice,27,Rice,Area harvested,ha,2962600.0
+2009,Pakistan,rice,27,Rice,Area harvested,ha,2883100.0
+2010,Pakistan,rice,27,Rice,Area harvested,ha,2365300.0
+2011,Pakistan,rice,27,Rice,Area harvested,ha,2571200.0
+2012,Pakistan,rice,27,Rice,Area harvested,ha,2308800.0
+2013,Pakistan,rice,27,Rice,Area harvested,ha,2789169.0
+2014,Pakistan,rice,27,Rice,Area harvested,ha,2890646.0
+2015,Pakistan,rice,27,Rice,Area harvested,ha,2739495.0
+2016,Pakistan,rice,27,Rice,Area harvested,ha,2724013.0
+2017,Pakistan,rice,27,Rice,Area harvested,ha,2900595.0
+2018,Pakistan,rice,27,Rice,Area harvested,ha,2810030.0
+2019,Pakistan,rice,27,Rice,Area harvested,ha,3033959.0
+2020,Pakistan,rice,27,Rice,Area harvested,ha,3335585.0
+2021,Pakistan,rice,27,Rice,Area harvested,ha,3537369.0
+2022,Pakistan,rice,27,Rice,Area harvested,ha,2976239.0
+2023,Pakistan,rice,27,Rice,Area harvested,ha,3636994.0
+2024,Pakistan,rice,27,Rice,Area harvested,ha,3899215.0
+1961,Pakistan,rice,27,Rice,Production,t,1690000.0
+1962,Pakistan,rice,27,Rice,Production,t,1643000.0
+1963,Pakistan,rice,27,Rice,Production,t,1788000.0
+1964,Pakistan,rice,27,Rice,Production,t,2025000.0
+1965,Pakistan,rice,27,Rice,Production,t,1975000.0
+1966,Pakistan,rice,27,Rice,Production,t,2047000.0
+1967,Pakistan,rice,27,Rice,Production,t,2248000.0
+1968,Pakistan,rice,27,Rice,Production,t,3048000.0
+1969,Pakistan,rice,27,Rice,Production,t,3601000.0
+1970,Pakistan,rice,27,Rice,Production,t,3298400.0
+1971,Pakistan,rice,27,Rice,Production,t,3392600.0
+1972,Pakistan,rice,27,Rice,Production,t,3495212.0
+1973,Pakistan,rice,27,Rice,Production,t,3681984.0
+1974,Pakistan,rice,27,Rice,Production,t,3470148.0
+1975,Pakistan,rice,27,Rice,Production,t,3926184.0
+1976,Pakistan,rice,27,Rice,Production,t,4106178.0
+1977,Pakistan,rice,27,Rice,Production,t,4424406.0
+1978,Pakistan,rice,27,Rice,Production,t,4908000.0
+1979,Pakistan,rice,27,Rice,Production,t,4823700.0
+1980,Pakistan,rice,27,Rice,Production,t,4684800.0
+1981,Pakistan,rice,27,Rice,Production,t,5144550.0
+1982,Pakistan,rice,27,Rice,Production,t,5167050.0
+1983,Pakistan,rice,27,Rice,Production,t,5009250.0
+1984,Pakistan,rice,27,Rice,Production,t,4972800.0
+1985,Pakistan,rice,27,Rice,Production,t,4378400.0
+1986,Pakistan,rice,27,Rice,Production,t,5230000.0
+1987,Pakistan,rice,27,Rice,Production,t,4861400.0
+1988,Pakistan,rice,27,Rice,Production,t,4800300.0
+1989,Pakistan,rice,27,Rice,Production,t,4830150.0
+1990,Pakistan,rice,27,Rice,Production,t,4891200.0
+1991,Pakistan,rice,27,Rice,Production,t,4864650.0
+1992,Pakistan,rice,27,Rice,Production,t,4674150.0
+1993,Pakistan,rice,27,Rice,Production,t,5992050.0
+1994,Pakistan,rice,27,Rice,Production,t,5169750.0
+1995,Pakistan,rice,27,Rice,Production,t,5949750.0
+1996,Pakistan,rice,27,Rice,Production,t,6457200.0
+1997,Pakistan,rice,27,Rice,Production,t,6499500.0
+1998,Pakistan,rice,27,Rice,Production,t,7011400.0
+1999,Pakistan,rice,27,Rice,Production,t,7733417.0
+2000,Pakistan,rice,27,Rice,Production,t,7203900.0
+2001,Pakistan,rice,27,Rice,Production,t,5823000.0
+2002,Pakistan,rice,27,Rice,Production,t,6717750.0
+2003,Pakistan,rice,27,Rice,Production,t,7271400.0
+2004,Pakistan,rice,27,Rice,Production,t,7537200.0
+2005,Pakistan,rice,27,Rice,Production,t,8320800.0
+2006,Pakistan,rice,27,Rice,Production,t,8157600.0
+2007,Pakistan,rice,27,Rice,Production,t,8345100.0
+2008,Pakistan,rice,27,Rice,Production,t,10428000.0
+2009,Pakistan,rice,27,Rice,Production,t,10324050.0
+2010,Pakistan,rice,27,Rice,Production,t,7234950.0
+2011,Pakistan,rice,27,Rice,Production,t,9240600.0
+2012,Pakistan,rice,27,Rice,Production,t,8303850.0
+2013,Pakistan,rice,27,Rice,Production,t,10467150.0
+2014,Pakistan,rice,27,Rice,Production,t,10504200.0
+2015,Pakistan,rice,27,Rice,Production,t,10201840.0
+2016,Pakistan,rice,27,Rice,Production,t,10273968.0
+2017,Pakistan,rice,27,Rice,Production,t,11174815.5
+2018,Pakistan,rice,27,Rice,Production,t,10798000.0
+2019,Pakistan,rice,27,Rice,Production,t,11120483.0
+2020,Pakistan,rice,27,Rice,Production,t,12629514.0
+2021,Pakistan,rice,27,Rice,Production,t,13984009.0
+2022,Pakistan,rice,27,Rice,Production,t,10983081.0
+2023,Pakistan,rice,27,Rice,Production,t,14788853.0
+2024,Pakistan,rice,27,Rice,Production,t,14585231.0
+1961,Pakistan,rice,27,Rice,Yield,kg/ha,1391.5
+1962,Pakistan,rice,27,Rice,Yield,kg/ha,1385.6
+1963,Pakistan,rice,27,Rice,Yield,kg/ha,1390.2
+1964,Pakistan,rice,27,Rice,Yield,kg/ha,1493.7
+1965,Pakistan,rice,27,Rice,Yield,kg/ha,1417.4
+1966,Pakistan,rice,27,Rice,Yield,kg/ha,1452.3
+1967,Pakistan,rice,27,Rice,Yield,kg/ha,1583.5
+1968,Pakistan,rice,27,Rice,Yield,kg/ha,1960.4
+1969,Pakistan,rice,27,Rice,Yield,kg/ha,2220.1
+1970,Pakistan,rice,27,Rice,Yield,kg/ha,2193.9
+1971,Pakistan,rice,27,Rice,Yield,kg/ha,2329.3
+1972,Pakistan,rice,27,Rice,Yield,kg/ha,2362.4
+1973,Pakistan,rice,27,Rice,Yield,kg/ha,2435.3
+1974,Pakistan,rice,27,Rice,Yield,kg/ha,2163.2
+1975,Pakistan,rice,27,Rice,Yield,kg/ha,2296.4
+1976,Pakistan,rice,27,Rice,Yield,kg/ha,2347.2
+1977,Pakistan,rice,27,Rice,Yield,kg/ha,2329.7
+1978,Pakistan,rice,27,Rice,Yield,kg/ha,2423.0
+1979,Pakistan,rice,27,Rice,Yield,kg/ha,2371.0
+1980,Pakistan,rice,27,Rice,Yield,kg/ha,2423.5
+1981,Pakistan,rice,27,Rice,Yield,kg/ha,2603.5
+1982,Pakistan,rice,27,Rice,Yield,kg/ha,2612.1
+1983,Pakistan,rice,27,Rice,Yield,kg/ha,2506.5
+1984,Pakistan,rice,27,Rice,Yield,kg/ha,2488.3
+1985,Pakistan,rice,27,Rice,Yield,kg/ha,2349.9
+1986,Pakistan,rice,27,Rice,Yield,kg/ha,2532.0
+1987,Pakistan,rice,27,Rice,Yield,kg/ha,2476.5
+1988,Pakistan,rice,27,Rice,Yield,kg/ha,2351.1
+1989,Pakistan,rice,27,Rice,Yield,kg/ha,2292.5
+1990,Pakistan,rice,27,Rice,Yield,kg/ha,2315.1
+1991,Pakistan,rice,27,Rice,Yield,kg/ha,2319.9
+1992,Pakistan,rice,27,Rice,Yield,kg/ha,2368.6
+1993,Pakistan,rice,27,Rice,Yield,kg/ha,2739.7
+1994,Pakistan,rice,27,Rice,Yield,kg/ha,2433.3
+1995,Pakistan,rice,27,Rice,Yield,kg/ha,2752.2
+1996,Pakistan,rice,27,Rice,Yield,kg/ha,2868.5
+1997,Pakistan,rice,27,Rice,Yield,kg/ha,2804.8
+1998,Pakistan,rice,27,Rice,Yield,kg/ha,2893.0
+1999,Pakistan,rice,27,Rice,Yield,kg/ha,3074.4
+2000,Pakistan,rice,27,Rice,Yield,kg/ha,3031.2
+2001,Pakistan,rice,27,Rice,Yield,kg/ha,2754.2
+2002,Pakistan,rice,27,Rice,Yield,kg/ha,3019.2
+2003,Pakistan,rice,27,Rice,Yield,kg/ha,2955.1
+2004,Pakistan,rice,27,Rice,Yield,kg/ha,2991.4
+2005,Pakistan,rice,27,Rice,Yield,kg/ha,3174.2
+2006,Pakistan,rice,27,Rice,Yield,kg/ha,3160.4
+2007,Pakistan,rice,27,Rice,Yield,kg/ha,3317.6
+2008,Pakistan,rice,27,Rice,Yield,kg/ha,3519.9
+2009,Pakistan,rice,27,Rice,Yield,kg/ha,3580.9
+2010,Pakistan,rice,27,Rice,Yield,kg/ha,3058.8
+2011,Pakistan,rice,27,Rice,Yield,kg/ha,3593.9
+2012,Pakistan,rice,27,Rice,Yield,kg/ha,3596.6
+2013,Pakistan,rice,27,Rice,Yield,kg/ha,3752.8
+2014,Pakistan,rice,27,Rice,Yield,kg/ha,3633.9
+2015,Pakistan,rice,27,Rice,Yield,kg/ha,3724.0
+2016,Pakistan,rice,27,Rice,Yield,kg/ha,3771.6
+2017,Pakistan,rice,27,Rice,Yield,kg/ha,3852.6
+2018,Pakistan,rice,27,Rice,Yield,kg/ha,3842.7
+2019,Pakistan,rice,27,Rice,Yield,kg/ha,3665.3
+2020,Pakistan,rice,27,Rice,Yield,kg/ha,3786.3
+2021,Pakistan,rice,27,Rice,Yield,kg/ha,3953.2
+2022,Pakistan,rice,27,Rice,Yield,kg/ha,3690.3
+2023,Pakistan,rice,27,Rice,Yield,kg/ha,4066.2
+2024,Pakistan,rice,27,Rice,Yield,kg/ha,3740.6
+1961,Pakistan,soybean,236,Soya beans,Area harvested,ha,1000.0
+1962,Pakistan,soybean,236,Soya beans,Area harvested,ha,1000.0
+1963,Pakistan,soybean,236,Soya beans,Area harvested,ha,1000.0
+1964,Pakistan,soybean,236,Soya beans,Area harvested,ha,1100.0
+1965,Pakistan,soybean,236,Soya beans,Area harvested,ha,1200.0
+1966,Pakistan,soybean,236,Soya beans,Area harvested,ha,1200.0
+1967,Pakistan,soybean,236,Soya beans,Area harvested,ha,1400.0
+1968,Pakistan,soybean,236,Soya beans,Area harvested,ha,1600.0
+1969,Pakistan,soybean,236,Soya beans,Area harvested,ha,1800.0
+1970,Pakistan,soybean,236,Soya beans,Area harvested,ha,2000.0
+1971,Pakistan,soybean,236,Soya beans,Area harvested,ha,2441.0
+1972,Pakistan,soybean,236,Soya beans,Area harvested,ha,1904.0
+1973,Pakistan,soybean,236,Soya beans,Area harvested,ha,2660.0
+1974,Pakistan,soybean,236,Soya beans,Area harvested,ha,2199.0
+1975,Pakistan,soybean,236,Soya beans,Area harvested,ha,957.0
+1976,Pakistan,soybean,236,Soya beans,Area harvested,ha,833.0
+1977,Pakistan,soybean,236,Soya beans,Area harvested,ha,1662.0
+1978,Pakistan,soybean,236,Soya beans,Area harvested,ha,3049.0
+1979,Pakistan,soybean,236,Soya beans,Area harvested,ha,3437.0
+1980,Pakistan,soybean,236,Soya beans,Area harvested,ha,3512.0
+1981,Pakistan,soybean,236,Soya beans,Area harvested,ha,3162.0
+1982,Pakistan,soybean,236,Soya beans,Area harvested,ha,3691.0
+1983,Pakistan,soybean,236,Soya beans,Area harvested,ha,4101.0
+1984,Pakistan,soybean,236,Soya beans,Area harvested,ha,4465.0
+1985,Pakistan,soybean,236,Soya beans,Area harvested,ha,4457.0
+1986,Pakistan,soybean,236,Soya beans,Area harvested,ha,5446.0
+1987,Pakistan,soybean,236,Soya beans,Area harvested,ha,5980.0
+1988,Pakistan,soybean,236,Soya beans,Area harvested,ha,2758.0
+1989,Pakistan,soybean,236,Soya beans,Area harvested,ha,2269.0
+1990,Pakistan,soybean,236,Soya beans,Area harvested,ha,1495.0
+1991,Pakistan,soybean,236,Soya beans,Area harvested,ha,1895.0
+1992,Pakistan,soybean,236,Soya beans,Area harvested,ha,2193.0
+1993,Pakistan,soybean,236,Soya beans,Area harvested,ha,4177.0
+1994,Pakistan,soybean,236,Soya beans,Area harvested,ha,6613.0
+1995,Pakistan,soybean,236,Soya beans,Area harvested,ha,6013.0
+1996,Pakistan,soybean,236,Soya beans,Area harvested,ha,2132.0
+1997,Pakistan,soybean,236,Soya beans,Area harvested,ha,5649.0
+1998,Pakistan,soybean,236,Soya beans,Area harvested,ha,6350.0
+1999,Pakistan,soybean,236,Soya beans,Area harvested,ha,1024.0
+2000,Pakistan,soybean,236,Soya beans,Area harvested,ha,1264.0
+2001,Pakistan,soybean,236,Soya beans,Area harvested,ha,1261.0
+2002,Pakistan,soybean,236,Soya beans,Area harvested,ha,1001.0
+2003,Pakistan,soybean,236,Soya beans,Area harvested,ha,297.0
+2004,Pakistan,soybean,236,Soya beans,Area harvested,ha,298.0
+2005,Pakistan,soybean,236,Soya beans,Area harvested,ha,220.0
+2006,Pakistan,soybean,236,Soya beans,Area harvested,ha,373.0
+2007,Pakistan,soybean,236,Soya beans,Area harvested,ha,55.0
+2008,Pakistan,soybean,236,Soya beans,Area harvested,ha,49.0
+2009,Pakistan,soybean,236,Soya beans,Area harvested,ha,51.0
+2010,Pakistan,soybean,236,Soya beans,Area harvested,ha,89.0
+2011,Pakistan,soybean,236,Soya beans,Area harvested,ha,128.0
+2012,Pakistan,soybean,236,Soya beans,Area harvested,ha,81.0
+2013,Pakistan,soybean,236,Soya beans,Area harvested,ha,90.0
+2014,Pakistan,soybean,236,Soya beans,Area harvested,ha,84.0
+2015,Pakistan,soybean,236,Soya beans,Area harvested,ha,41.0
+2016,Pakistan,soybean,236,Soya beans,Area harvested,ha,47.0
+2017,Pakistan,soybean,236,Soya beans,Area harvested,ha,26.0
+2018,Pakistan,soybean,236,Soya beans,Area harvested,ha,27.0
+2019,Pakistan,soybean,236,Soya beans,Area harvested,ha,17.0
+2020,Pakistan,soybean,236,Soya beans,Area harvested,ha,181.0
+2021,Pakistan,soybean,236,Soya beans,Area harvested,ha,55.0
+2022,Pakistan,soybean,236,Soya beans,Area harvested,ha,14.0
+2023,Pakistan,soybean,236,Soya beans,Area harvested,ha,11.0
+2024,Pakistan,soybean,236,Soya beans,Area harvested,ha,5.0
+1961,Pakistan,soybean,236,Soya beans,Production,t,450.0
+1962,Pakistan,soybean,236,Soya beans,Production,t,450.0
+1963,Pakistan,soybean,236,Soya beans,Production,t,450.0
+1964,Pakistan,soybean,236,Soya beans,Production,t,500.0
+1965,Pakistan,soybean,236,Soya beans,Production,t,550.0
+1966,Pakistan,soybean,236,Soya beans,Production,t,550.0
+1967,Pakistan,soybean,236,Soya beans,Production,t,650.0
+1968,Pakistan,soybean,236,Soya beans,Production,t,750.0
+1969,Pakistan,soybean,236,Soya beans,Production,t,850.0
+1970,Pakistan,soybean,236,Soya beans,Production,t,900.0
+1971,Pakistan,soybean,236,Soya beans,Production,t,927.0
+1972,Pakistan,soybean,236,Soya beans,Production,t,932.0
+1973,Pakistan,soybean,236,Soya beans,Production,t,1159.0
+1974,Pakistan,soybean,236,Soya beans,Production,t,1002.0
+1975,Pakistan,soybean,236,Soya beans,Production,t,443.0
+1976,Pakistan,soybean,236,Soya beans,Production,t,403.0
+1977,Pakistan,soybean,236,Soya beans,Production,t,615.0
+1978,Pakistan,soybean,236,Soya beans,Production,t,1290.0
+1979,Pakistan,soybean,236,Soya beans,Production,t,1755.0
+1980,Pakistan,soybean,236,Soya beans,Production,t,1326.0
+1981,Pakistan,soybean,236,Soya beans,Production,t,1342.0
+1982,Pakistan,soybean,236,Soya beans,Production,t,1535.0
+1983,Pakistan,soybean,236,Soya beans,Production,t,1350.0
+1984,Pakistan,soybean,236,Soya beans,Production,t,1571.0
+1985,Pakistan,soybean,236,Soya beans,Production,t,1602.0
+1986,Pakistan,soybean,236,Soya beans,Production,t,2585.0
+1987,Pakistan,soybean,236,Soya beans,Production,t,3775.0
+1988,Pakistan,soybean,236,Soya beans,Production,t,1526.0
+1989,Pakistan,soybean,236,Soya beans,Production,t,1169.0
+1990,Pakistan,soybean,236,Soya beans,Production,t,849.0
+1991,Pakistan,soybean,236,Soya beans,Production,t,946.0
+1992,Pakistan,soybean,236,Soya beans,Production,t,1327.0
+1993,Pakistan,soybean,236,Soya beans,Production,t,2373.0
+1994,Pakistan,soybean,236,Soya beans,Production,t,5298.0
+1995,Pakistan,soybean,236,Soya beans,Production,t,7228.0
+1996,Pakistan,soybean,236,Soya beans,Production,t,2694.0
+1997,Pakistan,soybean,236,Soya beans,Production,t,7311.0
+1998,Pakistan,soybean,236,Soya beans,Production,t,8229.0
+1999,Pakistan,soybean,236,Soya beans,Production,t,1544.0
+2000,Pakistan,soybean,236,Soya beans,Production,t,1537.0
+2001,Pakistan,soybean,236,Soya beans,Production,t,1404.0
+2002,Pakistan,soybean,236,Soya beans,Production,t,1266.0
+2003,Pakistan,soybean,236,Soya beans,Production,t,351.0
+2004,Pakistan,soybean,236,Soya beans,Production,t,371.0
+2005,Pakistan,soybean,236,Soya beans,Production,t,264.0
+2006,Pakistan,soybean,236,Soya beans,Production,t,421.0
+2007,Pakistan,soybean,236,Soya beans,Production,t,32.0
+2008,Pakistan,soybean,236,Soya beans,Production,t,29.0
+2009,Pakistan,soybean,236,Soya beans,Production,t,31.0
+2010,Pakistan,soybean,236,Soya beans,Production,t,51.0
+2011,Pakistan,soybean,236,Soya beans,Production,t,89.0
+2012,Pakistan,soybean,236,Soya beans,Production,t,64.0
+2013,Pakistan,soybean,236,Soya beans,Production,t,65.0
+2014,Pakistan,soybean,236,Soya beans,Production,t,63.0
+2015,Pakistan,soybean,236,Soya beans,Production,t,22.0
+2016,Pakistan,soybean,236,Soya beans,Production,t,40.0
+2017,Pakistan,soybean,236,Soya beans,Production,t,19.0
+2018,Pakistan,soybean,236,Soya beans,Production,t,28.0
+2019,Pakistan,soybean,236,Soya beans,Production,t,15.0
+2020,Pakistan,soybean,236,Soya beans,Production,t,201.0
+2021,Pakistan,soybean,236,Soya beans,Production,t,48.0
+2022,Pakistan,soybean,236,Soya beans,Production,t,9.0
+2023,Pakistan,soybean,236,Soya beans,Production,t,7.0
+2024,Pakistan,soybean,236,Soya beans,Production,t,3.0
+1961,Pakistan,soybean,236,Soya beans,Yield,kg/ha,450.0
+1962,Pakistan,soybean,236,Soya beans,Yield,kg/ha,450.0
+1963,Pakistan,soybean,236,Soya beans,Yield,kg/ha,450.0
+1964,Pakistan,soybean,236,Soya beans,Yield,kg/ha,454.5
+1965,Pakistan,soybean,236,Soya beans,Yield,kg/ha,458.3
+1966,Pakistan,soybean,236,Soya beans,Yield,kg/ha,458.3
+1967,Pakistan,soybean,236,Soya beans,Yield,kg/ha,464.3
+1968,Pakistan,soybean,236,Soya beans,Yield,kg/ha,468.8
+1969,Pakistan,soybean,236,Soya beans,Yield,kg/ha,472.2
+1970,Pakistan,soybean,236,Soya beans,Yield,kg/ha,450.0
+1971,Pakistan,soybean,236,Soya beans,Yield,kg/ha,379.8
+1972,Pakistan,soybean,236,Soya beans,Yield,kg/ha,489.5
+1973,Pakistan,soybean,236,Soya beans,Yield,kg/ha,435.7
+1974,Pakistan,soybean,236,Soya beans,Yield,kg/ha,455.7
+1975,Pakistan,soybean,236,Soya beans,Yield,kg/ha,462.9
+1976,Pakistan,soybean,236,Soya beans,Yield,kg/ha,483.8
+1977,Pakistan,soybean,236,Soya beans,Yield,kg/ha,370.0
+1978,Pakistan,soybean,236,Soya beans,Yield,kg/ha,423.1
+1979,Pakistan,soybean,236,Soya beans,Yield,kg/ha,510.6
+1980,Pakistan,soybean,236,Soya beans,Yield,kg/ha,377.6
+1981,Pakistan,soybean,236,Soya beans,Yield,kg/ha,424.4
+1982,Pakistan,soybean,236,Soya beans,Yield,kg/ha,415.9
+1983,Pakistan,soybean,236,Soya beans,Yield,kg/ha,329.2
+1984,Pakistan,soybean,236,Soya beans,Yield,kg/ha,351.8
+1985,Pakistan,soybean,236,Soya beans,Yield,kg/ha,359.4
+1986,Pakistan,soybean,236,Soya beans,Yield,kg/ha,474.7
+1987,Pakistan,soybean,236,Soya beans,Yield,kg/ha,631.3
+1988,Pakistan,soybean,236,Soya beans,Yield,kg/ha,553.3
+1989,Pakistan,soybean,236,Soya beans,Yield,kg/ha,515.2
+1990,Pakistan,soybean,236,Soya beans,Yield,kg/ha,567.9
+1991,Pakistan,soybean,236,Soya beans,Yield,kg/ha,499.2
+1992,Pakistan,soybean,236,Soya beans,Yield,kg/ha,605.1
+1993,Pakistan,soybean,236,Soya beans,Yield,kg/ha,568.1
+1994,Pakistan,soybean,236,Soya beans,Yield,kg/ha,801.1
+1995,Pakistan,soybean,236,Soya beans,Yield,kg/ha,1202.1
+1996,Pakistan,soybean,236,Soya beans,Yield,kg/ha,1263.6
+1997,Pakistan,soybean,236,Soya beans,Yield,kg/ha,1294.2
+1998,Pakistan,soybean,236,Soya beans,Yield,kg/ha,1295.9
+1999,Pakistan,soybean,236,Soya beans,Yield,kg/ha,1507.8
+2000,Pakistan,soybean,236,Soya beans,Yield,kg/ha,1216.0
+2001,Pakistan,soybean,236,Soya beans,Yield,kg/ha,1113.4
+2002,Pakistan,soybean,236,Soya beans,Yield,kg/ha,1264.7
+2003,Pakistan,soybean,236,Soya beans,Yield,kg/ha,1181.8
+2004,Pakistan,soybean,236,Soya beans,Yield,kg/ha,1245.0
+2005,Pakistan,soybean,236,Soya beans,Yield,kg/ha,1200.0
+2006,Pakistan,soybean,236,Soya beans,Yield,kg/ha,1128.7
+2007,Pakistan,soybean,236,Soya beans,Yield,kg/ha,581.8
+2008,Pakistan,soybean,236,Soya beans,Yield,kg/ha,591.8
+2009,Pakistan,soybean,236,Soya beans,Yield,kg/ha,607.8
+2010,Pakistan,soybean,236,Soya beans,Yield,kg/ha,573.0
+2011,Pakistan,soybean,236,Soya beans,Yield,kg/ha,695.3
+2012,Pakistan,soybean,236,Soya beans,Yield,kg/ha,790.1
+2013,Pakistan,soybean,236,Soya beans,Yield,kg/ha,722.2
+2014,Pakistan,soybean,236,Soya beans,Yield,kg/ha,750.0
+2015,Pakistan,soybean,236,Soya beans,Yield,kg/ha,536.6
+2016,Pakistan,soybean,236,Soya beans,Yield,kg/ha,851.1
+2017,Pakistan,soybean,236,Soya beans,Yield,kg/ha,730.8
+2018,Pakistan,soybean,236,Soya beans,Yield,kg/ha,1037.0
+2019,Pakistan,soybean,236,Soya beans,Yield,kg/ha,882.4
+2020,Pakistan,soybean,236,Soya beans,Yield,kg/ha,1110.5
+2021,Pakistan,soybean,236,Soya beans,Yield,kg/ha,872.7
+2022,Pakistan,soybean,236,Soya beans,Yield,kg/ha,642.9
+2023,Pakistan,soybean,236,Soya beans,Yield,kg/ha,636.4
+2024,Pakistan,soybean,236,Soya beans,Yield,kg/ha,600.0
+1961,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,388100.0
+1962,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,444300.0
+1963,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,531000.0
+1964,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,477500.0
+1965,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,503000.0
+1966,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,597300.0
+1967,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,649500.0
+1968,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,503800.0
+1969,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,540700.0
+1970,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,620000.0
+1971,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,636000.0
+1972,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,552400.0
+1973,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,533400.0
+1974,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,645500.0
+1975,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,672818.0
+1976,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,699830.0
+1977,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,787827.0
+1978,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,822500.0
+1979,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,752500.0
+1980,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,718500.0
+1981,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,824700.0
+1982,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,946700.0
+1983,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,911700.0
+1984,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,896500.0
+1985,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,903600.0
+1986,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,779800.0
+1987,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,762000.0
+1988,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,841600.0
+1989,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,876900.0
+1990,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,854300.0
+1991,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,883800.0
+1992,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,896100.0
+1993,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,884600.0
+1994,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,962800.0
+1995,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,1009000.0
+1996,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,963100.0
+1997,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,964500.0
+1998,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,1056200.0
+1999,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,1155100.0
+2000,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,1009800.0
+2001,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,960800.0
+2002,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,999700.0
+2003,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,1099600.0
+2004,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,1074500.0
+2005,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,966400.0
+2006,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,907300.0
+2007,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,1028800.0
+2008,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,1241300.0
+2009,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,1029400.0
+2010,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,942800.0
+2011,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,987700.0
+2012,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,1057600.0
+2013,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,1172352.0
+2014,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,1140492.0
+2015,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,1131476.0
+2016,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,1217508.0
+2017,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,1341781.0
+2018,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,1101946.0
+2019,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,1039769.0
+2020,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,1165030.0
+2021,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,1260291.0
+2022,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,1318837.0
+2023,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,1180280.0
+2024,Pakistan,sugarcane,156,Sugar cane,Area harvested,ha,1193092.0
+1961,Pakistan,sugarcane,156,Sugar cane,Production,t,11640000.0
+1962,Pakistan,sugarcane,156,Sugar cane,Production,t,14356700.0
+1963,Pakistan,sugarcane,156,Sugar cane,Production,t,18438000.0
+1964,Pakistan,sugarcane,156,Sugar cane,Production,t,16139000.0
+1965,Pakistan,sugarcane,156,Sugar cane,Production,t,18667008.0
+1966,Pakistan,sugarcane,156,Sugar cane,Production,t,22309408.0
+1967,Pakistan,sugarcane,156,Sugar cane,Production,t,21982208.0
+1968,Pakistan,sugarcane,156,Sugar cane,Production,t,18659008.0
+1969,Pakistan,sugarcane,156,Sugar cane,Production,t,21971008.0
+1970,Pakistan,sugarcane,156,Sugar cane,Production,t,26369504.0
+1971,Pakistan,sugarcane,156,Sugar cane,Production,t,23167008.0
+1972,Pakistan,sugarcane,156,Sugar cane,Production,t,19963408.0
+1973,Pakistan,sugarcane,156,Sugar cane,Production,t,19947104.0
+1974,Pakistan,sugarcane,156,Sugar cane,Production,t,23910496.0
+1975,Pakistan,sugarcane,156,Sugar cane,Production,t,21242000.0
+1976,Pakistan,sugarcane,156,Sugar cane,Production,t,25546640.0
+1977,Pakistan,sugarcane,156,Sugar cane,Production,t,29522960.0
+1978,Pakistan,sugarcane,156,Sugar cane,Production,t,30076608.0
+1979,Pakistan,sugarcane,156,Sugar cane,Production,t,27325504.0
+1980,Pakistan,sugarcane,156,Sugar cane,Production,t,27497696.0
+1981,Pakistan,sugarcane,156,Sugar cane,Production,t,32359408.0
+1982,Pakistan,sugarcane,156,Sugar cane,Production,t,36579696.0
+1983,Pakistan,sugarcane,156,Sugar cane,Production,t,32533504.0
+1984,Pakistan,sugarcane,156,Sugar cane,Production,t,34287296.0
+1985,Pakistan,sugarcane,156,Sugar cane,Production,t,32139600.0
+1986,Pakistan,sugarcane,156,Sugar cane,Production,t,27856304.0
+1987,Pakistan,sugarcane,156,Sugar cane,Production,t,43608000.0
+1988,Pakistan,sugarcane,156,Sugar cane,Production,t,33028800.0
+1989,Pakistan,sugarcane,156,Sugar cane,Production,t,36975696.0
+1990,Pakistan,sugarcane,156,Sugar cane,Production,t,35493600.0
+1991,Pakistan,sugarcane,156,Sugar cane,Production,t,35988704.0
+1992,Pakistan,sugarcane,156,Sugar cane,Production,t,38864896.0
+1993,Pakistan,sugarcane,156,Sugar cane,Production,t,38058896.0
+1994,Pakistan,sugarcane,156,Sugar cane,Production,t,44427000.0
+1995,Pakistan,sugarcane,156,Sugar cane,Production,t,47168400.0
+1996,Pakistan,sugarcane,156,Sugar cane,Production,t,45229700.0
+1997,Pakistan,sugarcane,156,Sugar cane,Production,t,41998400.0
+1998,Pakistan,sugarcane,156,Sugar cane,Production,t,53104200.0
+1999,Pakistan,sugarcane,156,Sugar cane,Production,t,55191100.0
+2000,Pakistan,sugarcane,156,Sugar cane,Production,t,46332600.0
+2001,Pakistan,sugarcane,156,Sugar cane,Production,t,43606300.0
+2002,Pakistan,sugarcane,156,Sugar cane,Production,t,48041600.0
+2003,Pakistan,sugarcane,156,Sugar cane,Production,t,52055800.0
+2004,Pakistan,sugarcane,156,Sugar cane,Production,t,53820000.0
+2005,Pakistan,sugarcane,156,Sugar cane,Production,t,47244100.0
+2006,Pakistan,sugarcane,156,Sugar cane,Production,t,44665500.0
+2007,Pakistan,sugarcane,156,Sugar cane,Production,t,54741600.0
+2008,Pakistan,sugarcane,156,Sugar cane,Production,t,63920000.0
+2009,Pakistan,sugarcane,156,Sugar cane,Production,t,50045400.0
+2010,Pakistan,sugarcane,156,Sugar cane,Production,t,49372900.0
+2011,Pakistan,sugarcane,156,Sugar cane,Production,t,55308500.0
+2012,Pakistan,sugarcane,156,Sugar cane,Production,t,58397000.0
+2013,Pakistan,sugarcane,156,Sugar cane,Production,t,67460094.0
+2014,Pakistan,sugarcane,156,Sugar cane,Production,t,62826458.0
+2015,Pakistan,sugarcane,156,Sugar cane,Production,t,65482334.0
+2016,Pakistan,sugarcane,156,Sugar cane,Production,t,75482253.0
+2017,Pakistan,sugarcane,156,Sugar cane,Production,t,83332740.0
+2018,Pakistan,sugarcane,156,Sugar cane,Production,t,67173975.0
+2019,Pakistan,sugarcane,156,Sugar cane,Production,t,66379581.0
+2020,Pakistan,sugarcane,156,Sugar cane,Production,t,81009261.0
+2021,Pakistan,sugarcane,156,Sugar cane,Production,t,88650593.0
+2022,Pakistan,sugarcane,156,Sugar cane,Production,t,87981135.0
+2023,Pakistan,sugarcane,156,Sugar cane,Production,t,87637669.0
+2024,Pakistan,sugarcane,156,Sugar cane,Production,t,84235451.0
+1961,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,29992.3
+1962,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,32313.1
+1963,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,34723.2
+1964,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,33799.0
+1965,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,37111.3
+1966,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,37350.4
+1967,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,33844.8
+1968,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,37036.5
+1969,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,40634.4
+1970,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,42531.5
+1971,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,36426.1
+1972,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,36139.4
+1973,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,37396.1
+1974,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,37041.8
+1975,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,31571.7
+1976,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,36504.1
+1977,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,37473.9
+1978,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,36567.3
+1979,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,36313.0
+1980,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,38271.0
+1981,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,39237.8
+1982,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,38639.2
+1983,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,35684.4
+1984,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,38245.7
+1985,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,35568.4
+1986,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,35722.4
+1987,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,57228.3
+1988,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,39245.2
+1989,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,42166.4
+1990,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,41547.0
+1991,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,40720.4
+1992,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,43371.2
+1993,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,43023.8
+1994,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,46143.5
+1995,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,46747.7
+1996,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,46962.6
+1997,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,43544.2
+1998,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,50278.5
+1999,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,47780.4
+2000,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,45882.9
+2001,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,45385.4
+2002,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,48056.0
+2003,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,47340.7
+2004,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,50088.4
+2005,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,48886.7
+2006,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,49229.0
+2007,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,53209.2
+2008,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,51494.4
+2009,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,48616.1
+2010,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,52368.4
+2011,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,55997.3
+2012,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,55216.5
+2013,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,57542.5
+2014,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,55087.2
+2015,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,57873.4
+2016,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,61997.3
+2017,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,62106.1
+2018,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,60959.4
+2019,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,63840.7
+2020,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,69534.1
+2021,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,70341.4
+2022,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,66711.2
+2023,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,74251.6
+2024,Pakistan,sugarcane,156,Sugar cane,Yield,kg/ha,70602.6
+1961,Pakistan,wheat,15,Wheat,Area harvested,ha,4639000.0
+1962,Pakistan,wheat,15,Wheat,Area harvested,ha,4923000.0
+1963,Pakistan,wheat,15,Wheat,Area harvested,ha,5022000.0
+1964,Pakistan,wheat,15,Wheat,Area harvested,ha,5019000.0
+1965,Pakistan,wheat,15,Wheat,Area harvested,ha,5318000.0
+1966,Pakistan,wheat,15,Wheat,Area harvested,ha,5155000.0
+1967,Pakistan,wheat,15,Wheat,Area harvested,ha,5344000.0
+1968,Pakistan,wheat,15,Wheat,Area harvested,ha,5983000.0
+1969,Pakistan,wheat,15,Wheat,Area harvested,ha,6160000.0
+1970,Pakistan,wheat,15,Wheat,Area harvested,ha,6229000.0
+1971,Pakistan,wheat,15,Wheat,Area harvested,ha,5977609.0
+1972,Pakistan,wheat,15,Wheat,Area harvested,ha,5797000.0
+1973,Pakistan,wheat,15,Wheat,Area harvested,ha,5970649.0
+1974,Pakistan,wheat,15,Wheat,Area harvested,ha,6112691.0
+1975,Pakistan,wheat,15,Wheat,Area harvested,ha,5812310.0
+1976,Pakistan,wheat,15,Wheat,Area harvested,ha,6110599.0
+1977,Pakistan,wheat,15,Wheat,Area harvested,ha,6390069.0
+1978,Pakistan,wheat,15,Wheat,Area harvested,ha,6360000.0
+1979,Pakistan,wheat,15,Wheat,Area harvested,ha,6687100.0
+1980,Pakistan,wheat,15,Wheat,Area harvested,ha,6923700.0
+1981,Pakistan,wheat,15,Wheat,Area harvested,ha,6983700.0
+1982,Pakistan,wheat,15,Wheat,Area harvested,ha,7222900.0
+1983,Pakistan,wheat,15,Wheat,Area harvested,ha,7397900.0
+1984,Pakistan,wheat,15,Wheat,Area harvested,ha,7343200.0
+1985,Pakistan,wheat,15,Wheat,Area harvested,ha,7258500.0
+1986,Pakistan,wheat,15,Wheat,Area harvested,ha,7403300.0
+1987,Pakistan,wheat,15,Wheat,Area harvested,ha,7706200.0
+1988,Pakistan,wheat,15,Wheat,Area harvested,ha,7308400.0
+1989,Pakistan,wheat,15,Wheat,Area harvested,ha,7729600.0
+1990,Pakistan,wheat,15,Wheat,Area harvested,ha,7844500.0
+1991,Pakistan,wheat,15,Wheat,Area harvested,ha,7911400.0
+1992,Pakistan,wheat,15,Wheat,Area harvested,ha,7877600.0
+1993,Pakistan,wheat,15,Wheat,Area harvested,ha,8299700.0
+1994,Pakistan,wheat,15,Wheat,Area harvested,ha,8034200.0
+1995,Pakistan,wheat,15,Wheat,Area harvested,ha,8169800.0
+1996,Pakistan,wheat,15,Wheat,Area harvested,ha,8376500.0
+1997,Pakistan,wheat,15,Wheat,Area harvested,ha,8109100.0
+1998,Pakistan,wheat,15,Wheat,Area harvested,ha,8354600.0
+1999,Pakistan,wheat,15,Wheat,Area harvested,ha,8229900.0
+2000,Pakistan,wheat,15,Wheat,Area harvested,ha,8463000.0
+2001,Pakistan,wheat,15,Wheat,Area harvested,ha,8180800.0
+2002,Pakistan,wheat,15,Wheat,Area harvested,ha,8057500.0
+2003,Pakistan,wheat,15,Wheat,Area harvested,ha,8033900.0
+2004,Pakistan,wheat,15,Wheat,Area harvested,ha,8216200.0
+2005,Pakistan,wheat,15,Wheat,Area harvested,ha,8358000.0
+2006,Pakistan,wheat,15,Wheat,Area harvested,ha,8447900.0
+2007,Pakistan,wheat,15,Wheat,Area harvested,ha,8578000.0
+2008,Pakistan,wheat,15,Wheat,Area harvested,ha,8549800.0
+2009,Pakistan,wheat,15,Wheat,Area harvested,ha,9046000.0
+2010,Pakistan,wheat,15,Wheat,Area harvested,ha,9131600.0
+2011,Pakistan,wheat,15,Wheat,Area harvested,ha,8900700.0
+2012,Pakistan,wheat,15,Wheat,Area harvested,ha,8649800.0
+2013,Pakistan,wheat,15,Wheat,Area harvested,ha,8660077.0
+2014,Pakistan,wheat,15,Wheat,Area harvested,ha,9199318.0
+2015,Pakistan,wheat,15,Wheat,Area harvested,ha,9203874.0
+2016,Pakistan,wheat,15,Wheat,Area harvested,ha,9223723.0
+2017,Pakistan,wheat,15,Wheat,Area harvested,ha,8972422.0
+2018,Pakistan,wheat,15,Wheat,Area harvested,ha,8797227.0
+2019,Pakistan,wheat,15,Wheat,Area harvested,ha,8677730.0
+2020,Pakistan,wheat,15,Wheat,Area harvested,ha,8804677.0
+2021,Pakistan,wheat,15,Wheat,Area harvested,ha,9168249.0
+2022,Pakistan,wheat,15,Wheat,Area harvested,ha,8976900.0
+2023,Pakistan,wheat,15,Wheat,Area harvested,ha,9032688.0
+2024,Pakistan,wheat,15,Wheat,Area harvested,ha,9734249.0
+1961,Pakistan,wheat,15,Wheat,Production,t,3814000.0
+1962,Pakistan,wheat,15,Wheat,Production,t,4026000.0
+1963,Pakistan,wheat,15,Wheat,Production,t,4170000.0
+1964,Pakistan,wheat,15,Wheat,Production,t,4162000.0
+1965,Pakistan,wheat,15,Wheat,Production,t,4590000.0
+1966,Pakistan,wheat,15,Wheat,Production,t,3916000.0
+1967,Pakistan,wheat,15,Wheat,Production,t,4334000.0
+1968,Pakistan,wheat,15,Wheat,Production,t,6418000.0
+1969,Pakistan,wheat,15,Wheat,Production,t,6618000.0
+1970,Pakistan,wheat,15,Wheat,Production,t,7294000.0
+1971,Pakistan,wheat,15,Wheat,Production,t,6475693.0
+1972,Pakistan,wheat,15,Wheat,Production,t,6890851.0
+1973,Pakistan,wheat,15,Wheat,Production,t,7442570.0
+1974,Pakistan,wheat,15,Wheat,Production,t,7628503.0
+1975,Pakistan,wheat,15,Wheat,Production,t,7673440.0
+1976,Pakistan,wheat,15,Wheat,Production,t,8690713.0
+1977,Pakistan,wheat,15,Wheat,Production,t,9143873.0
+1978,Pakistan,wheat,15,Wheat,Production,t,8367200.0
+1979,Pakistan,wheat,15,Wheat,Production,t,9950000.0
+1980,Pakistan,wheat,15,Wheat,Production,t,10856500.0
+1981,Pakistan,wheat,15,Wheat,Production,t,11474600.0
+1982,Pakistan,wheat,15,Wheat,Production,t,11304200.0
+1983,Pakistan,wheat,15,Wheat,Production,t,12414400.0
+1984,Pakistan,wheat,15,Wheat,Production,t,10881900.0
+1985,Pakistan,wheat,15,Wheat,Production,t,11703000.0
+1986,Pakistan,wheat,15,Wheat,Production,t,13923000.0
+1987,Pakistan,wheat,15,Wheat,Production,t,12015900.0
+1988,Pakistan,wheat,15,Wheat,Production,t,12675100.0
+1989,Pakistan,wheat,15,Wheat,Production,t,14419200.0
+1990,Pakistan,wheat,15,Wheat,Production,t,14315500.0
+1991,Pakistan,wheat,15,Wheat,Production,t,14565000.0
+1992,Pakistan,wheat,15,Wheat,Production,t,15684200.0
+1993,Pakistan,wheat,15,Wheat,Production,t,16156500.0
+1994,Pakistan,wheat,15,Wheat,Production,t,15213000.0
+1995,Pakistan,wheat,15,Wheat,Production,t,17002400.0
+1996,Pakistan,wheat,15,Wheat,Production,t,16907400.0
+1997,Pakistan,wheat,15,Wheat,Production,t,16650500.0
+1998,Pakistan,wheat,15,Wheat,Production,t,18694000.0
+1999,Pakistan,wheat,15,Wheat,Production,t,17857600.0
+2000,Pakistan,wheat,15,Wheat,Production,t,21078600.0
+2001,Pakistan,wheat,15,Wheat,Production,t,19023700.0
+2002,Pakistan,wheat,15,Wheat,Production,t,18226500.0
+2003,Pakistan,wheat,15,Wheat,Production,t,19183300.0
+2004,Pakistan,wheat,15,Wheat,Production,t,19499800.0
+2005,Pakistan,wheat,15,Wheat,Production,t,21612300.0
+2006,Pakistan,wheat,15,Wheat,Production,t,21276900.0
+2007,Pakistan,wheat,15,Wheat,Production,t,23294600.0
+2008,Pakistan,wheat,15,Wheat,Production,t,20958800.0
+2009,Pakistan,wheat,15,Wheat,Production,t,24033000.0
+2010,Pakistan,wheat,15,Wheat,Production,t,23310800.0
+2011,Pakistan,wheat,15,Wheat,Production,t,25213800.0
+2012,Pakistan,wheat,15,Wheat,Production,t,23473400.0
+2013,Pakistan,wheat,15,Wheat,Production,t,24211360.0
+2014,Pakistan,wheat,15,Wheat,Production,t,25979399.0
+2015,Pakistan,wheat,15,Wheat,Production,t,25086174.0
+2016,Pakistan,wheat,15,Wheat,Production,t,25633028.0
+2017,Pakistan,wheat,15,Wheat,Production,t,26673703.0
+2018,Pakistan,wheat,15,Wheat,Production,t,25076149.0
+2019,Pakistan,wheat,15,Wheat,Production,t,24348983.0
+2020,Pakistan,wheat,15,Wheat,Production,t,25247511.0
+2021,Pakistan,wheat,15,Wheat,Production,t,27464081.0
+2022,Pakistan,wheat,15,Wheat,Production,t,26208672.0
+2023,Pakistan,wheat,15,Wheat,Production,t,28160527.0
+2024,Pakistan,wheat,15,Wheat,Production,t,31814444.0
+1961,Pakistan,wheat,15,Wheat,Yield,kg/ha,822.2
+1962,Pakistan,wheat,15,Wheat,Yield,kg/ha,817.8
+1963,Pakistan,wheat,15,Wheat,Yield,kg/ha,830.3
+1964,Pakistan,wheat,15,Wheat,Yield,kg/ha,829.2
+1965,Pakistan,wheat,15,Wheat,Yield,kg/ha,863.1
+1966,Pakistan,wheat,15,Wheat,Yield,kg/ha,759.7
+1967,Pakistan,wheat,15,Wheat,Yield,kg/ha,811.0
+1968,Pakistan,wheat,15,Wheat,Yield,kg/ha,1072.7
+1969,Pakistan,wheat,15,Wheat,Yield,kg/ha,1074.4
+1970,Pakistan,wheat,15,Wheat,Yield,kg/ha,1171.0
+1971,Pakistan,wheat,15,Wheat,Yield,kg/ha,1083.3
+1972,Pakistan,wheat,15,Wheat,Yield,kg/ha,1188.7
+1973,Pakistan,wheat,15,Wheat,Yield,kg/ha,1246.5
+1974,Pakistan,wheat,15,Wheat,Yield,kg/ha,1248.0
+1975,Pakistan,wheat,15,Wheat,Yield,kg/ha,1320.2
+1976,Pakistan,wheat,15,Wheat,Yield,kg/ha,1422.2
+1977,Pakistan,wheat,15,Wheat,Yield,kg/ha,1431.0
+1978,Pakistan,wheat,15,Wheat,Yield,kg/ha,1315.6
+1979,Pakistan,wheat,15,Wheat,Yield,kg/ha,1487.9
+1980,Pakistan,wheat,15,Wheat,Yield,kg/ha,1568.0
+1981,Pakistan,wheat,15,Wheat,Yield,kg/ha,1643.1
+1982,Pakistan,wheat,15,Wheat,Yield,kg/ha,1565.1
+1983,Pakistan,wheat,15,Wheat,Yield,kg/ha,1678.1
+1984,Pakistan,wheat,15,Wheat,Yield,kg/ha,1481.9
+1985,Pakistan,wheat,15,Wheat,Yield,kg/ha,1612.3
+1986,Pakistan,wheat,15,Wheat,Yield,kg/ha,1880.6
+1987,Pakistan,wheat,15,Wheat,Yield,kg/ha,1559.3
+1988,Pakistan,wheat,15,Wheat,Yield,kg/ha,1734.3
+1989,Pakistan,wheat,15,Wheat,Yield,kg/ha,1865.5
+1990,Pakistan,wheat,15,Wheat,Yield,kg/ha,1824.9
+1991,Pakistan,wheat,15,Wheat,Yield,kg/ha,1841.0
+1992,Pakistan,wheat,15,Wheat,Yield,kg/ha,1991.0
+1993,Pakistan,wheat,15,Wheat,Yield,kg/ha,1946.6
+1994,Pakistan,wheat,15,Wheat,Yield,kg/ha,1893.5
+1995,Pakistan,wheat,15,Wheat,Yield,kg/ha,2081.1
+1996,Pakistan,wheat,15,Wheat,Yield,kg/ha,2018.4
+1997,Pakistan,wheat,15,Wheat,Yield,kg/ha,2053.3
+1998,Pakistan,wheat,15,Wheat,Yield,kg/ha,2237.6
+1999,Pakistan,wheat,15,Wheat,Yield,kg/ha,2169.8
+2000,Pakistan,wheat,15,Wheat,Yield,kg/ha,2490.7
+2001,Pakistan,wheat,15,Wheat,Yield,kg/ha,2325.4
+2002,Pakistan,wheat,15,Wheat,Yield,kg/ha,2262.1
+2003,Pakistan,wheat,15,Wheat,Yield,kg/ha,2387.8
+2004,Pakistan,wheat,15,Wheat,Yield,kg/ha,2373.3
+2005,Pakistan,wheat,15,Wheat,Yield,kg/ha,2585.8
+2006,Pakistan,wheat,15,Wheat,Yield,kg/ha,2518.6
+2007,Pakistan,wheat,15,Wheat,Yield,kg/ha,2715.6
+2008,Pakistan,wheat,15,Wheat,Yield,kg/ha,2451.4
+2009,Pakistan,wheat,15,Wheat,Yield,kg/ha,2656.8
+2010,Pakistan,wheat,15,Wheat,Yield,kg/ha,2552.8
+2011,Pakistan,wheat,15,Wheat,Yield,kg/ha,2832.8
+2012,Pakistan,wheat,15,Wheat,Yield,kg/ha,2713.8
+2013,Pakistan,wheat,15,Wheat,Yield,kg/ha,2795.7
+2014,Pakistan,wheat,15,Wheat,Yield,kg/ha,2824.1
+2015,Pakistan,wheat,15,Wheat,Yield,kg/ha,2725.6
+2016,Pakistan,wheat,15,Wheat,Yield,kg/ha,2779.0
+2017,Pakistan,wheat,15,Wheat,Yield,kg/ha,2972.9
+2018,Pakistan,wheat,15,Wheat,Yield,kg/ha,2850.5
+2019,Pakistan,wheat,15,Wheat,Yield,kg/ha,2805.9
+2020,Pakistan,wheat,15,Wheat,Yield,kg/ha,2867.5
+2021,Pakistan,wheat,15,Wheat,Yield,kg/ha,2995.6
+2022,Pakistan,wheat,15,Wheat,Yield,kg/ha,2919.6
+2023,Pakistan,wheat,15,Wheat,Yield,kg/ha,3117.6
+2024,Pakistan,wheat,15,Wheat,Yield,kg/ha,3268.3
+1961,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,31861053.0
+1962,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,32173414.0
+1963,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,33000759.0
+1964,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,33681976.0
+1965,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,33692130.0
+1966,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,31530627.0
+1967,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,32710017.0
+1968,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,33112717.0
+1969,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,34003277.0
+1970,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,34146093.0
+1971,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,34868998.0
+1972,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,35526018.0
+1973,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,34971878.0
+1974,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,34907529.0
+1975,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,32500917.0
+1976,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,31839058.0
+1977,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,35363200.0
+1978,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,35426756.0
+1979,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,34272716.0
+1980,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,34319167.0
+1981,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,34507532.0
+1982,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,33182234.0
+1983,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,31659025.0
+1984,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,34509514.0
+1985,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,33431291.0
+1986,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,30878956.0
+1987,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,30147482.0
+1988,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,33987250.0
+1989,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,32274542.0
+1990,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,33094985.0
+1991,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,34844746.0
+1992,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,33836752.0
+1993,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,30320535.0
+1994,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,32082153.0
+1995,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,35535867.0
+1996,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,34360230.0
+1997,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,33991704.0
+1998,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,33367729.0
+1999,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,32588847.0
+2000,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,31543060.0
+2001,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,34548040.0
+2002,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,30667945.0
+2003,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,30913633.0
+2004,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,34941748.0
+2005,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,34641167.0
+2006,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,34326578.0
+2007,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,33382368.0
+2008,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,30926537.0
+2009,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,30091558.0
+2010,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,31674228.0
+2011,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,34360131.0
+2012,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,34562631.0
+2013,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,31984004.0
+2014,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,34471386.0
+2015,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,31471568.0
+2016,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,30045910.0
+2017,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,34442866.0
+2018,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,32749200.0
+2019,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,33972136.0
+2020,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,32113797.0
+2021,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,32936182.0
+2022,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,32311109.0
+2023,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,31710103.0
+2024,World,cotton,328,"Seed cotton, unginned",Area harvested,ha,30827064.0
+1961,World,cotton,328,"Seed cotton, unginned",Production,t,27478316.0
+1962,World,cotton,328,"Seed cotton, unginned",Production,t,29413737.0
+1963,World,cotton,328,"Seed cotton, unginned",Production,t,32473955.0
+1964,World,cotton,328,"Seed cotton, unginned",Production,t,33823083.0
+1965,World,cotton,328,"Seed cotton, unginned",Production,t,35820573.0
+1966,World,cotton,328,"Seed cotton, unginned",Production,t,33781667.0
+1967,World,cotton,328,"Seed cotton, unginned",Production,t,33092648.0
+1968,World,cotton,328,"Seed cotton, unginned",Production,t,35846687.0
+1969,World,cotton,328,"Seed cotton, unginned",Production,t,34488023.0
+1970,World,cotton,328,"Seed cotton, unginned",Production,t,35592974.0
+1971,World,cotton,328,"Seed cotton, unginned",Production,t,37215769.0
+1972,World,cotton,328,"Seed cotton, unginned",Production,t,38982639.0
+1973,World,cotton,328,"Seed cotton, unginned",Production,t,40735985.0
+1974,World,cotton,328,"Seed cotton, unginned",Production,t,41461377.0
+1975,World,cotton,328,"Seed cotton, unginned",Production,t,36188091.0
+1976,World,cotton,328,"Seed cotton, unginned",Production,t,35209230.0
+1977,World,cotton,328,"Seed cotton, unginned",Production,t,40986296.0
+1978,World,cotton,328,"Seed cotton, unginned",Production,t,38934112.0
+1979,World,cotton,328,"Seed cotton, unginned",Production,t,42058875.0
+1980,World,cotton,328,"Seed cotton, unginned",Production,t,41387098.0
+1981,World,cotton,328,"Seed cotton, unginned",Production,t,45522068.0
+1982,World,cotton,328,"Seed cotton, unginned",Production,t,44410784.0
+1983,World,cotton,328,"Seed cotton, unginned",Production,t,43094129.0
+1984,World,cotton,328,"Seed cotton, unginned",Production,t,54736856.0
+1985,World,cotton,328,"Seed cotton, unginned",Production,t,50903416.0
+1986,World,cotton,328,"Seed cotton, unginned",Production,t,44610989.0
+1987,World,cotton,328,"Seed cotton, unginned",Production,t,48684154.0
+1988,World,cotton,328,"Seed cotton, unginned",Production,t,53289902.0
+1989,World,cotton,328,"Seed cotton, unginned",Production,t,50156270.0
+1990,World,cotton,328,"Seed cotton, unginned",Production,t,54246734.0
+1991,World,cotton,328,"Seed cotton, unginned",Production,t,60316383.49
+1992,World,cotton,328,"Seed cotton, unginned",Production,t,52656696.07
+1993,World,cotton,328,"Seed cotton, unginned",Production,t,47860079.69
+1994,World,cotton,328,"Seed cotton, unginned",Production,t,52995031.31
+1995,World,cotton,328,"Seed cotton, unginned",Production,t,56799860.21
+1996,World,cotton,328,"Seed cotton, unginned",Production,t,55423511.64
+1997,World,cotton,328,"Seed cotton, unginned",Production,t,54826087.79
+1998,World,cotton,328,"Seed cotton, unginned",Production,t,52423218.51
+1999,World,cotton,328,"Seed cotton, unginned",Production,t,53185241.04
+2000,World,cotton,328,"Seed cotton, unginned",Production,t,52938478.31
+2001,World,cotton,328,"Seed cotton, unginned",Production,t,60135670.16
+2002,World,cotton,328,"Seed cotton, unginned",Production,t,53806043.98
+2003,World,cotton,328,"Seed cotton, unginned",Production,t,55594454.6
+2004,World,cotton,328,"Seed cotton, unginned",Production,t,70659651.02
+2005,World,cotton,328,"Seed cotton, unginned",Production,t,69527275.6
+2006,World,cotton,328,"Seed cotton, unginned",Production,t,71197976.09
+2007,World,cotton,328,"Seed cotton, unginned",Production,t,73480945.2
+2008,World,cotton,328,"Seed cotton, unginned",Production,t,66151815.32
+2009,World,cotton,328,"Seed cotton, unginned",Production,t,61714866.78
+2010,World,cotton,328,"Seed cotton, unginned",Production,t,69191314.96
+2011,World,cotton,328,"Seed cotton, unginned",Production,t,79492840.6
+2012,World,cotton,328,"Seed cotton, unginned",Production,t,79041692.89
+2013,World,cotton,328,"Seed cotton, unginned",Production,t,72376173.94
+2014,World,cotton,328,"Seed cotton, unginned",Production,t,76115723.98
+2015,World,cotton,328,"Seed cotton, unginned",Production,t,65883456.21
+2016,World,cotton,328,"Seed cotton, unginned",Production,t,67798829.09
+2017,World,cotton,328,"Seed cotton, unginned",Production,t,73985327.48
+2018,World,cotton,328,"Seed cotton, unginned",Production,t,72234270.29
+2019,World,cotton,328,"Seed cotton, unginned",Production,t,83661825.38
+2020,World,cotton,328,"Seed cotton, unginned",Production,t,72956066.99
+2021,World,cotton,328,"Seed cotton, unginned",Production,t,74814010.47
+2022,World,cotton,328,"Seed cotton, unginned",Production,t,71888274.48
+2023,World,cotton,328,"Seed cotton, unginned",Production,t,73703253.74
+2024,World,cotton,328,"Seed cotton, unginned",Production,t,72814037.94
+1961,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,862.4
+1962,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,914.2
+1963,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,984.0
+1964,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1004.2
+1965,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1063.2
+1966,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1071.4
+1967,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1011.7
+1968,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1082.6
+1969,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1014.3
+1970,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1042.4
+1971,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1067.3
+1972,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1097.3
+1973,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1164.8
+1974,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1187.7
+1975,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1113.4
+1976,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1105.9
+1977,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1159.0
+1978,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1099.0
+1979,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1227.2
+1980,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1205.9
+1981,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1319.2
+1982,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1338.4
+1983,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1361.2
+1984,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1586.1
+1985,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1522.6
+1986,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1444.7
+1987,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1614.9
+1988,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1567.9
+1989,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1554.1
+1990,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1639.1
+1991,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1731.0
+1992,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1556.2
+1993,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1578.5
+1994,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1651.9
+1995,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1598.4
+1996,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1613.0
+1997,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1612.9
+1998,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1571.1
+1999,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1632.0
+2000,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1678.3
+2001,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1740.6
+2002,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1754.5
+2003,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,1798.4
+2004,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2022.2
+2005,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2007.1
+2006,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2074.1
+2007,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2201.2
+2008,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2139.0
+2009,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2050.9
+2010,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2184.5
+2011,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2313.5
+2012,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2286.9
+2013,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2262.9
+2014,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2208.1
+2015,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2093.4
+2016,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2256.5
+2017,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2148.1
+2018,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2205.7
+2019,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2462.7
+2020,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2271.8
+2021,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2271.5
+2022,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2224.9
+2023,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2324.3
+2024,World,cotton,328,"Seed cotton, unginned",Yield,kg/ha,2362.0
+1961,World,maize,56,Maize (corn),Area harvested,ha,105559547.0
+1962,World,maize,56,Maize (corn),Area harvested,ha,103496472.0
+1963,World,maize,56,Maize (corn),Area harvested,ha,108427427.0
+1964,World,maize,56,Maize (corn),Area harvested,ha,107925069.0
+1965,World,maize,56,Maize (corn),Area harvested,ha,106676499.0
+1966,World,maize,56,Maize (corn),Area harvested,ha,111240993.0
+1967,World,maize,56,Maize (corn),Area harvested,ha,112457700.0
+1968,World,maize,56,Maize (corn),Area harvested,ha,111677783.0
+1969,World,maize,56,Maize (corn),Area harvested,ha,111338020.0
+1970,World,maize,56,Maize (corn),Area harvested,ha,113076119.0
+1971,World,maize,56,Maize (corn),Area harvested,ha,118195097.0
+1972,World,maize,56,Maize (corn),Area harvested,ha,114947787.0
+1973,World,maize,56,Maize (corn),Area harvested,ha,116943548.0
+1974,World,maize,56,Maize (corn),Area harvested,ha,119862397.0
+1975,World,maize,56,Maize (corn),Area harvested,ha,121483561.0
+1976,World,maize,56,Maize (corn),Area harvested,ha,124209053.0
+1977,World,maize,56,Maize (corn),Area harvested,ha,125249255.0
+1978,World,maize,56,Maize (corn),Area harvested,ha,124729562.0
+1979,World,maize,56,Maize (corn),Area harvested,ha,123679501.0
+1980,World,maize,56,Maize (corn),Area harvested,ha,125776294.0
+1981,World,maize,56,Maize (corn),Area harvested,ha,127894969.0
+1982,World,maize,56,Maize (corn),Area harvested,ha,124390712.0
+1983,World,maize,56,Maize (corn),Area harvested,ha,117848132.0
+1984,World,maize,56,Maize (corn),Area harvested,ha,127763898.0
+1985,World,maize,56,Maize (corn),Area harvested,ha,130512374.0
+1986,World,maize,56,Maize (corn),Area harvested,ha,131803650.0
+1987,World,maize,56,Maize (corn),Area harvested,ha,129971991.0
+1988,World,maize,56,Maize (corn),Area harvested,ha,130010246.0
+1989,World,maize,56,Maize (corn),Area harvested,ha,131782846.0
+1990,World,maize,56,Maize (corn),Area harvested,ha,130854680.0
+1991,World,maize,56,Maize (corn),Area harvested,ha,133613935.0
+1992,World,maize,56,Maize (corn),Area harvested,ha,136171803.0
+1993,World,maize,56,Maize (corn),Area harvested,ha,131466416.0
+1994,World,maize,56,Maize (corn),Area harvested,ha,138058210.0
+1995,World,maize,56,Maize (corn),Area harvested,ha,135907510.0
+1996,World,maize,56,Maize (corn),Area harvested,ha,139197174.0
+1997,World,maize,56,Maize (corn),Area harvested,ha,140739437.0
+1998,World,maize,56,Maize (corn),Area harvested,ha,138588816.0
+1999,World,maize,56,Maize (corn),Area harvested,ha,137144274.0
+2000,World,maize,56,Maize (corn),Area harvested,ha,136970401.0
+2001,World,maize,56,Maize (corn),Area harvested,ha,137337471.0
+2002,World,maize,56,Maize (corn),Area harvested,ha,137427564.0
+2003,World,maize,56,Maize (corn),Area harvested,ha,144478621.0
+2004,World,maize,56,Maize (corn),Area harvested,ha,147422627.0
+2005,World,maize,56,Maize (corn),Area harvested,ha,148183028.0
+2006,World,maize,56,Maize (corn),Area harvested,ha,148072581.0
+2007,World,maize,56,Maize (corn),Area harvested,ha,159250484.0
+2008,World,maize,56,Maize (corn),Area harvested,ha,163461333.0
+2009,World,maize,56,Maize (corn),Area harvested,ha,159536000.0
+2010,World,maize,56,Maize (corn),Area harvested,ha,165257537.0
+2011,World,maize,56,Maize (corn),Area harvested,ha,172620259.0
+2012,World,maize,56,Maize (corn),Area harvested,ha,180272211.0
+2013,World,maize,56,Maize (corn),Area harvested,ha,186866247.0
+2014,World,maize,56,Maize (corn),Area harvested,ha,186369093.0
+2015,World,maize,56,Maize (corn),Area harvested,ha,190590241.0
+2016,World,maize,56,Maize (corn),Area harvested,ha,195068039.0
+2017,World,maize,56,Maize (corn),Area harvested,ha,197833313.0
+2018,World,maize,56,Maize (corn),Area harvested,ha,195152609.0
+2019,World,maize,56,Maize (corn),Area harvested,ha,196273912.0
+2020,World,maize,56,Maize (corn),Area harvested,ha,200258195.0
+2021,World,maize,56,Maize (corn),Area harvested,ha,206393508.0
+2022,World,maize,56,Maize (corn),Area harvested,ha,204754614.0
+2023,World,maize,56,Maize (corn),Area harvested,ha,211099135.0
+2024,World,maize,56,Maize (corn),Area harvested,ha,209954361.0
+1961,World,maize,56,Maize (corn),Production,t,205027236.0
+1962,World,maize,56,Maize (corn),Production,t,204876636.0
+1963,World,maize,56,Maize (corn),Production,t,220228115.0
+1964,World,maize,56,Maize (corn),Production,t,215172391.0
+1965,World,maize,56,Maize (corn),Production,t,226544121.0
+1966,World,maize,56,Maize (corn),Production,t,245599100.0
+1967,World,maize,56,Maize (corn),Production,t,272548408.0
+1968,World,maize,56,Maize (corn),Production,t,255670482.0
+1969,World,maize,56,Maize (corn),Production,t,269505982.0
+1970,World,maize,56,Maize (corn),Production,t,265831067.0
+1971,World,maize,56,Maize (corn),Production,t,313622542.0
+1972,World,maize,56,Maize (corn),Production,t,308826205.0
+1973,World,maize,56,Maize (corn),Production,t,318290384.0
+1974,World,maize,56,Maize (corn),Production,t,306427262.0
+1975,World,maize,56,Maize (corn),Production,t,341751886.0
+1976,World,maize,56,Maize (corn),Production,t,352395781.0
+1977,World,maize,56,Maize (corn),Production,t,371593270.0
+1978,World,maize,56,Maize (corn),Production,t,393600005.0
+1979,World,maize,56,Maize (corn),Production,t,418622905.0
+1980,World,maize,56,Maize (corn),Production,t,396623299.0
+1981,World,maize,56,Maize (corn),Production,t,446772427.0
+1982,World,maize,56,Maize (corn),Production,t,448932182.0
+1983,World,maize,56,Maize (corn),Production,t,347081960.0
+1984,World,maize,56,Maize (corn),Production,t,450449905.0
+1985,World,maize,56,Maize (corn),Production,t,485527217.0
+1986,World,maize,56,Maize (corn),Production,t,478176534.0
+1987,World,maize,56,Maize (corn),Production,t,453115706.0
+1988,World,maize,56,Maize (corn),Production,t,403050141.0
+1989,World,maize,56,Maize (corn),Production,t,476874410.0
+1990,World,maize,56,Maize (corn),Production,t,483387901.33
+1991,World,maize,56,Maize (corn),Production,t,494367007.25
+1992,World,maize,56,Maize (corn),Production,t,532691674.45
+1993,World,maize,56,Maize (corn),Production,t,477156262.88
+1994,World,maize,56,Maize (corn),Production,t,568446461.82
+1995,World,maize,56,Maize (corn),Production,t,517234689.78
+1996,World,maize,56,Maize (corn),Production,t,585681069.67
+1997,World,maize,56,Maize (corn),Production,t,584562151.92
+1998,World,maize,56,Maize (corn),Production,t,614801704.58
+1999,World,maize,56,Maize (corn),Production,t,607170918.47
+2000,World,maize,56,Maize (corn),Production,t,591934795.42
+2001,World,maize,56,Maize (corn),Production,t,614986879.12
+2002,World,maize,56,Maize (corn),Production,t,603501069.07
+2003,World,maize,56,Maize (corn),Production,t,644601934.72
+2004,World,maize,56,Maize (corn),Production,t,728982520.17
+2005,World,maize,56,Maize (corn),Production,t,714224246.36
+2006,World,maize,56,Maize (corn),Production,t,706821710.14
+2007,World,maize,56,Maize (corn),Production,t,793296448.82
+2008,World,maize,56,Maize (corn),Production,t,828108235.75
+2009,World,maize,56,Maize (corn),Production,t,822089489.69
+2010,World,maize,56,Maize (corn),Production,t,851980704.18
+2011,World,maize,56,Maize (corn),Production,t,886742984.56
+2012,World,maize,56,Maize (corn),Production,t,873744366.05
+2013,World,maize,56,Maize (corn),Production,t,1015521648.27
+2014,World,maize,56,Maize (corn),Production,t,1040230319.65
+2015,World,maize,56,Maize (corn),Production,t,1052811883.56
+2016,World,maize,56,Maize (corn),Production,t,1126408780.08
+2017,World,maize,56,Maize (corn),Production,t,1137672643.86
+2018,World,maize,56,Maize (corn),Production,t,1112875855.74
+2019,World,maize,56,Maize (corn),Production,t,1138850842.98
+2020,World,maize,56,Maize (corn),Production,t,1153946743.92
+2021,World,maize,56,Maize (corn),Production,t,1203326824.78
+2022,World,maize,56,Maize (corn),Production,t,1160145773.39
+2023,World,maize,56,Maize (corn),Production,t,1238582560.84
+2024,World,maize,56,Maize (corn),Production,t,1218205573.82
+1961,World,maize,56,Maize (corn),Yield,kg/ha,1942.3
+1962,World,maize,56,Maize (corn),Yield,kg/ha,1979.6
+1963,World,maize,56,Maize (corn),Yield,kg/ha,2031.1
+1964,World,maize,56,Maize (corn),Yield,kg/ha,1993.7
+1965,World,maize,56,Maize (corn),Yield,kg/ha,2123.7
+1966,World,maize,56,Maize (corn),Yield,kg/ha,2207.8
+1967,World,maize,56,Maize (corn),Yield,kg/ha,2423.6
+1968,World,maize,56,Maize (corn),Yield,kg/ha,2289.4
+1969,World,maize,56,Maize (corn),Yield,kg/ha,2420.6
+1970,World,maize,56,Maize (corn),Yield,kg/ha,2350.9
+1971,World,maize,56,Maize (corn),Yield,kg/ha,2653.4
+1972,World,maize,56,Maize (corn),Yield,kg/ha,2686.7
+1973,World,maize,56,Maize (corn),Yield,kg/ha,2721.7
+1974,World,maize,56,Maize (corn),Yield,kg/ha,2556.5
+1975,World,maize,56,Maize (corn),Yield,kg/ha,2813.2
+1976,World,maize,56,Maize (corn),Yield,kg/ha,2837.1
+1977,World,maize,56,Maize (corn),Yield,kg/ha,2966.8
+1978,World,maize,56,Maize (corn),Yield,kg/ha,3155.6
+1979,World,maize,56,Maize (corn),Yield,kg/ha,3384.7
+1980,World,maize,56,Maize (corn),Yield,kg/ha,3153.4
+1981,World,maize,56,Maize (corn),Yield,kg/ha,3493.3
+1982,World,maize,56,Maize (corn),Yield,kg/ha,3609.0
+1983,World,maize,56,Maize (corn),Yield,kg/ha,2945.2
+1984,World,maize,56,Maize (corn),Yield,kg/ha,3525.6
+1985,World,maize,56,Maize (corn),Yield,kg/ha,3720.2
+1986,World,maize,56,Maize (corn),Yield,kg/ha,3627.9
+1987,World,maize,56,Maize (corn),Yield,kg/ha,3486.3
+1988,World,maize,56,Maize (corn),Yield,kg/ha,3100.1
+1989,World,maize,56,Maize (corn),Yield,kg/ha,3618.6
+1990,World,maize,56,Maize (corn),Yield,kg/ha,3694.1
+1991,World,maize,56,Maize (corn),Yield,kg/ha,3700.0
+1992,World,maize,56,Maize (corn),Yield,kg/ha,3911.9
+1993,World,maize,56,Maize (corn),Yield,kg/ha,3629.5
+1994,World,maize,56,Maize (corn),Yield,kg/ha,4117.4
+1995,World,maize,56,Maize (corn),Yield,kg/ha,3805.8
+1996,World,maize,56,Maize (corn),Yield,kg/ha,4207.6
+1997,World,maize,56,Maize (corn),Yield,kg/ha,4153.5
+1998,World,maize,56,Maize (corn),Yield,kg/ha,4436.2
+1999,World,maize,56,Maize (corn),Yield,kg/ha,4427.2
+2000,World,maize,56,Maize (corn),Yield,kg/ha,4321.6
+2001,World,maize,56,Maize (corn),Yield,kg/ha,4477.9
+2002,World,maize,56,Maize (corn),Yield,kg/ha,4391.4
+2003,World,maize,56,Maize (corn),Yield,kg/ha,4461.6
+2004,World,maize,56,Maize (corn),Yield,kg/ha,4944.8
+2005,World,maize,56,Maize (corn),Yield,kg/ha,4819.9
+2006,World,maize,56,Maize (corn),Yield,kg/ha,4773.5
+2007,World,maize,56,Maize (corn),Yield,kg/ha,4981.4
+2008,World,maize,56,Maize (corn),Yield,kg/ha,5066.1
+2009,World,maize,56,Maize (corn),Yield,kg/ha,5153.0
+2010,World,maize,56,Maize (corn),Yield,kg/ha,5155.5
+2011,World,maize,56,Maize (corn),Yield,kg/ha,5137.0
+2012,World,maize,56,Maize (corn),Yield,kg/ha,4846.8
+2013,World,maize,56,Maize (corn),Yield,kg/ha,5434.5
+2014,World,maize,56,Maize (corn),Yield,kg/ha,5581.6
+2015,World,maize,56,Maize (corn),Yield,kg/ha,5524.0
+2016,World,maize,56,Maize (corn),Yield,kg/ha,5774.4
+2017,World,maize,56,Maize (corn),Yield,kg/ha,5750.7
+2018,World,maize,56,Maize (corn),Yield,kg/ha,5702.6
+2019,World,maize,56,Maize (corn),Yield,kg/ha,5802.4
+2020,World,maize,56,Maize (corn),Yield,kg/ha,5762.3
+2021,World,maize,56,Maize (corn),Yield,kg/ha,5830.3
+2022,World,maize,56,Maize (corn),Yield,kg/ha,5666.0
+2023,World,maize,56,Maize (corn),Yield,kg/ha,5867.3
+2024,World,maize,56,Maize (corn),Yield,kg/ha,5802.2
+1961,World,rice,27,Rice,Area harvested,ha,115365128.0
+1962,World,rice,27,Rice,Area harvested,ha,119452412.0
+1963,World,rice,27,Rice,Area harvested,ha,120151874.0
+1964,World,rice,27,Rice,Area harvested,ha,125056092.0
+1965,World,rice,27,Rice,Area harvested,ha,124828866.0
+1966,World,rice,27,Rice,Area harvested,ha,125680502.0
+1967,World,rice,27,Rice,Area harvested,ha,127537632.0
+1968,World,rice,27,Rice,Area harvested,ha,129264962.0
+1969,World,rice,27,Rice,Area harvested,ha,131137511.0
+1970,World,rice,27,Rice,Area harvested,ha,132873177.0
+1971,World,rice,27,Rice,Area harvested,ha,134513921.0
+1972,World,rice,27,Rice,Area harvested,ha,132197915.0
+1973,World,rice,27,Rice,Area harvested,ha,136572548.0
+1974,World,rice,27,Rice,Area harvested,ha,136887849.0
+1975,World,rice,27,Rice,Area harvested,ha,141729254.0
+1976,World,rice,27,Rice,Area harvested,ha,141860154.0
+1977,World,rice,27,Rice,Area harvested,ha,143663749.0
+1978,World,rice,27,Rice,Area harvested,ha,143503572.0
+1979,World,rice,27,Rice,Area harvested,ha,141118014.0
+1980,World,rice,27,Rice,Area harvested,ha,144412301.0
+1981,World,rice,27,Rice,Area harvested,ha,145047166.0
+1982,World,rice,27,Rice,Area harvested,ha,141574207.0
+1983,World,rice,27,Rice,Area harvested,ha,142829951.0
+1984,World,rice,27,Rice,Area harvested,ha,144242470.0
+1985,World,rice,27,Rice,Area harvested,ha,143739792.0
+1986,World,rice,27,Rice,Area harvested,ha,144470662.0
+1987,World,rice,27,Rice,Area harvested,ha,141324296.0
+1988,World,rice,27,Rice,Area harvested,ha,146402480.0
+1989,World,rice,27,Rice,Area harvested,ha,148932737.0
+1990,World,rice,27,Rice,Area harvested,ha,146960266.0
+1991,World,rice,27,Rice,Area harvested,ha,146206320.0
+1992,World,rice,27,Rice,Area harvested,ha,147709288.0
+1993,World,rice,27,Rice,Area harvested,ha,145406587.0
+1994,World,rice,27,Rice,Area harvested,ha,147114753.0
+1995,World,rice,27,Rice,Area harvested,ha,149239603.0
+1996,World,rice,27,Rice,Area harvested,ha,149922595.0
+1997,World,rice,27,Rice,Area harvested,ha,150984809.0
+1998,World,rice,27,Rice,Area harvested,ha,150448728.0
+1999,World,rice,27,Rice,Area harvested,ha,156633597.0
+2000,World,rice,27,Rice,Area harvested,ha,153854294.0
+2001,World,rice,27,Rice,Area harvested,ha,151726933.0
+2002,World,rice,27,Rice,Area harvested,ha,148730232.0
+2003,World,rice,27,Rice,Area harvested,ha,148538127.0
+2004,World,rice,27,Rice,Area harvested,ha,150805986.0
+2005,World,rice,27,Rice,Area harvested,ha,154294775.0
+2006,World,rice,27,Rice,Area harvested,ha,155329005.0
+2007,World,rice,27,Rice,Area harvested,ha,154067572.0
+2008,World,rice,27,Rice,Area harvested,ha,159266922.0
+2009,World,rice,27,Rice,Area harvested,ha,156923127.0
+2010,World,rice,27,Rice,Area harvested,ha,160482985.0
+2011,World,rice,27,Rice,Area harvested,ha,162665998.0
+2012,World,rice,27,Rice,Area harvested,ha,161407278.0
+2013,World,rice,27,Rice,Area harvested,ha,162752798.0
+2014,World,rice,27,Rice,Area harvested,ha,164094110.0
+2015,World,rice,27,Rice,Area harvested,ha,162062322.0
+2016,World,rice,27,Rice,Area harvested,ha,161404618.0
+2017,World,rice,27,Rice,Area harvested,ha,161867138.0
+2018,World,rice,27,Rice,Area harvested,ha,164740985.0
+2019,World,rice,27,Rice,Area harvested,ha,161088391.0
+2020,World,rice,27,Rice,Area harvested,ha,164466054.0
+2021,World,rice,27,Rice,Area harvested,ha,166731753.0
+2022,World,rice,27,Rice,Area harvested,ha,165032821.0
+2023,World,rice,27,Rice,Area harvested,ha,168922448.0
+2024,World,rice,27,Rice,Area harvested,ha,172414425.0
+1961,World,rice,27,Rice,Production,t,215646627.0
+1962,World,rice,27,Rice,Production,t,226456291.0
+1963,World,rice,27,Rice,Production,t,247119204.0
+1964,World,rice,27,Rice,Production,t,262928949.0
+1965,World,rice,27,Rice,Production,t,254059657.0
+1966,World,rice,27,Rice,Production,t,261181246.0
+1967,World,rice,27,Rice,Production,t,277386339.0
+1968,World,rice,27,Rice,Production,t,288624275.0
+1969,World,rice,27,Rice,Production,t,295584346.0
+1970,World,rice,27,Rice,Production,t,316345651.0
+1971,World,rice,27,Rice,Production,t,317712363.0
+1972,World,rice,27,Rice,Production,t,307289867.0
+1973,World,rice,27,Rice,Production,t,334928765.0
+1974,World,rice,27,Rice,Production,t,331970539.0
+1975,World,rice,27,Rice,Production,t,356963012.0
+1976,World,rice,27,Rice,Production,t,347686382.0
+1977,World,rice,27,Rice,Production,t,369481070.0
+1978,World,rice,27,Rice,Production,t,385208660.0
+1979,World,rice,27,Rice,Production,t,375251671.0
+1980,World,rice,27,Rice,Production,t,396871220.0
+1981,World,rice,27,Rice,Production,t,410075138.0
+1982,World,rice,27,Rice,Production,t,421948954.0
+1983,World,rice,27,Rice,Production,t,448016205.0
+1984,World,rice,27,Rice,Production,t,465342803.0
+1985,World,rice,27,Rice,Production,t,468164482.0
+1986,World,rice,27,Rice,Production,t,468675152.0
+1987,World,rice,27,Rice,Production,t,461439818.0
+1988,World,rice,27,Rice,Production,t,487457812.0
+1989,World,rice,27,Rice,Production,t,514421550.0
+1990,World,rice,27,Rice,Production,t,518570206.92
+1991,World,rice,27,Rice,Production,t,516418184.01
+1992,World,rice,27,Rice,Production,t,531068522.99
+1993,World,rice,27,Rice,Production,t,526878757.78
+1994,World,rice,27,Rice,Production,t,539655159.08
+1995,World,rice,27,Rice,Production,t,545516640.8
+1996,World,rice,27,Rice,Production,t,554840638.11
+1997,World,rice,27,Rice,Production,t,575534705.27
+1998,World,rice,27,Rice,Production,t,571217170.23
+1999,World,rice,27,Rice,Production,t,611926350.17
+2000,World,rice,27,Rice,Production,t,596690737.3
+2001,World,rice,27,Rice,Production,t,599497730.56
+2002,World,rice,27,Rice,Production,t,576264743.46
+2003,World,rice,27,Rice,Production,t,586033958.37
+2004,World,rice,27,Rice,Production,t,606577799.19
+2005,World,rice,27,Rice,Production,t,629620878.24
+2006,World,rice,27,Rice,Production,t,640781700.88
+2007,World,rice,27,Rice,Production,t,648842288.21
+2008,World,rice,27,Rice,Production,t,686875958.93
+2009,World,rice,27,Rice,Production,t,679898278.72
+2010,World,rice,27,Rice,Production,t,691542453.45
+2011,World,rice,27,Rice,Production,t,724232689.21
+2012,World,rice,27,Rice,Production,t,730384019.77
+2013,World,rice,27,Rice,Production,t,734485117.98
+2014,World,rice,27,Rice,Production,t,742553330.27
+2015,World,rice,27,Rice,Production,t,738286707.99
+2016,World,rice,27,Rice,Production,t,734901945.2
+2017,World,rice,27,Rice,Production,t,742154772.43
+2018,World,rice,27,Rice,Production,t,766667908.63
+2019,World,rice,27,Rice,Production,t,755088170.79
+2020,World,rice,27,Rice,Production,t,771604782.77
+2021,World,rice,27,Rice,Production,t,791062868.84
+2022,World,rice,27,Rice,Production,t,778637858.25
+2023,World,rice,27,Rice,Production,t,804744456.37
+2024,World,rice,27,Rice,Production,t,820223277.89
+1961,World,rice,27,Rice,Yield,kg/ha,1869.3
+1962,World,rice,27,Rice,Yield,kg/ha,1895.8
+1963,World,rice,27,Rice,Yield,kg/ha,2056.7
+1964,World,rice,27,Rice,Yield,kg/ha,2102.5
+1965,World,rice,27,Rice,Yield,kg/ha,2035.3
+1966,World,rice,27,Rice,Yield,kg/ha,2078.1
+1967,World,rice,27,Rice,Yield,kg/ha,2174.9
+1968,World,rice,27,Rice,Yield,kg/ha,2232.8
+1969,World,rice,27,Rice,Yield,kg/ha,2254.0
+1970,World,rice,27,Rice,Yield,kg/ha,2380.8
+1971,World,rice,27,Rice,Yield,kg/ha,2361.9
+1972,World,rice,27,Rice,Yield,kg/ha,2324.5
+1973,World,rice,27,Rice,Yield,kg/ha,2452.4
+1974,World,rice,27,Rice,Yield,kg/ha,2425.1
+1975,World,rice,27,Rice,Yield,kg/ha,2518.6
+1976,World,rice,27,Rice,Yield,kg/ha,2450.9
+1977,World,rice,27,Rice,Yield,kg/ha,2571.8
+1978,World,rice,27,Rice,Yield,kg/ha,2684.3
+1979,World,rice,27,Rice,Yield,kg/ha,2659.1
+1980,World,rice,27,Rice,Yield,kg/ha,2748.2
+1981,World,rice,27,Rice,Yield,kg/ha,2827.2
+1982,World,rice,27,Rice,Yield,kg/ha,2980.4
+1983,World,rice,27,Rice,Yield,kg/ha,3136.7
+1984,World,rice,27,Rice,Yield,kg/ha,3226.1
+1985,World,rice,27,Rice,Yield,kg/ha,3257.0
+1986,World,rice,27,Rice,Yield,kg/ha,3244.1
+1987,World,rice,27,Rice,Yield,kg/ha,3265.1
+1988,World,rice,27,Rice,Yield,kg/ha,3329.6
+1989,World,rice,27,Rice,Yield,kg/ha,3454.1
+1990,World,rice,27,Rice,Yield,kg/ha,3528.6
+1991,World,rice,27,Rice,Yield,kg/ha,3532.1
+1992,World,rice,27,Rice,Yield,kg/ha,3595.4
+1993,World,rice,27,Rice,Yield,kg/ha,3623.5
+1994,World,rice,27,Rice,Yield,kg/ha,3668.3
+1995,World,rice,27,Rice,Yield,kg/ha,3655.3
+1996,World,rice,27,Rice,Yield,kg/ha,3700.8
+1997,World,rice,27,Rice,Yield,kg/ha,3811.9
+1998,World,rice,27,Rice,Yield,kg/ha,3796.8
+1999,World,rice,27,Rice,Yield,kg/ha,3906.7
+2000,World,rice,27,Rice,Yield,kg/ha,3878.3
+2001,World,rice,27,Rice,Yield,kg/ha,3951.2
+2002,World,rice,27,Rice,Yield,kg/ha,3874.6
+2003,World,rice,27,Rice,Yield,kg/ha,3945.3
+2004,World,rice,27,Rice,Yield,kg/ha,4022.2
+2005,World,rice,27,Rice,Yield,kg/ha,4080.6
+2006,World,rice,27,Rice,Yield,kg/ha,4125.3
+2007,World,rice,27,Rice,Yield,kg/ha,4211.4
+2008,World,rice,27,Rice,Yield,kg/ha,4312.7
+2009,World,rice,27,Rice,Yield,kg/ha,4332.7
+2010,World,rice,27,Rice,Yield,kg/ha,4309.1
+2011,World,rice,27,Rice,Yield,kg/ha,4452.3
+2012,World,rice,27,Rice,Yield,kg/ha,4525.1
+2013,World,rice,27,Rice,Yield,kg/ha,4512.9
+2014,World,rice,27,Rice,Yield,kg/ha,4525.2
+2015,World,rice,27,Rice,Yield,kg/ha,4555.6
+2016,World,rice,27,Rice,Yield,kg/ha,4553.2
+2017,World,rice,27,Rice,Yield,kg/ha,4585.0
+2018,World,rice,27,Rice,Yield,kg/ha,4653.8
+2019,World,rice,27,Rice,Yield,kg/ha,4687.4
+2020,World,rice,27,Rice,Yield,kg/ha,4691.6
+2021,World,rice,27,Rice,Yield,kg/ha,4744.5
+2022,World,rice,27,Rice,Yield,kg/ha,4718.1
+2023,World,rice,27,Rice,Yield,kg/ha,4764.0
+2024,World,rice,27,Rice,Yield,kg/ha,4757.3
+1961,World,soybean,236,Soya beans,Area harvested,ha,23818820.0
+1962,World,soybean,236,Soya beans,Area harvested,ha,23822275.0
+1963,World,soybean,236,Soya beans,Area harvested,ha,24398949.0
+1964,World,soybean,236,Soya beans,Area harvested,ha,25681026.0
+1965,World,soybean,236,Soya beans,Area harvested,ha,25819966.0
+1966,World,soybean,236,Soya beans,Area harvested,ha,26534256.0
+1967,World,soybean,236,Soya beans,Area harvested,ha,28112290.0
+1968,World,soybean,236,Soya beans,Area harvested,ha,28874372.0
+1969,World,soybean,236,Soya beans,Area harvested,ha,28897038.0
+1970,World,soybean,236,Soya beans,Area harvested,ha,29525510.0
+1971,World,soybean,236,Soya beans,Area harvested,ha,30033769.0
+1972,World,soybean,236,Soya beans,Area harvested,ha,31724286.0
+1973,World,soybean,236,Soya beans,Area harvested,ha,37391240.0
+1974,World,soybean,236,Soya beans,Area harvested,ha,37390118.0
+1975,World,soybean,236,Soya beans,Area harvested,ha,38764952.0
+1976,World,soybean,236,Soya beans,Area harvested,ha,37167564.0
+1977,World,soybean,236,Soya beans,Area harvested,ha,42056753.0
+1978,World,soybean,236,Soya beans,Area harvested,ha,46392180.0
+1979,World,soybean,236,Soya beans,Area harvested,ha,50708188.0
+1980,World,soybean,236,Soya beans,Area harvested,ha,50646946.0
+1981,World,soybean,236,Soya beans,Area harvested,ha,50475793.0
+1982,World,soybean,236,Soya beans,Area harvested,ha,52384044.0
+1983,World,soybean,236,Soya beans,Area harvested,ha,49049878.0
+1984,World,soybean,236,Soya beans,Area harvested,ha,52939196.0
+1985,World,soybean,236,Soya beans,Area harvested,ha,53063617.0
+1986,World,soybean,236,Soya beans,Area harvested,ha,51896341.0
+1987,World,soybean,236,Soya beans,Area harvested,ha,52541951.0
+1988,World,soybean,236,Soya beans,Area harvested,ha,54861083.0
+1989,World,soybean,236,Soya beans,Area harvested,ha,58647478.0
+1990,World,soybean,236,Soya beans,Area harvested,ha,57209429.0
+1991,World,soybean,236,Soya beans,Area harvested,ha,54924995.0
+1992,World,soybean,236,Soya beans,Area harvested,ha,56124345.0
+1993,World,soybean,236,Soya beans,Area harvested,ha,59524887.0
+1994,World,soybean,236,Soya beans,Area harvested,ha,62476432.0
+1995,World,soybean,236,Soya beans,Area harvested,ha,62488236.0
+1996,World,soybean,236,Soya beans,Area harvested,ha,61287569.0
+1997,World,soybean,236,Soya beans,Area harvested,ha,66921125.0
+1998,World,soybean,236,Soya beans,Area harvested,ha,70967999.0
+1999,World,soybean,236,Soya beans,Area harvested,ha,72059456.0
+2000,World,soybean,236,Soya beans,Area harvested,ha,74307776.0
+2001,World,soybean,236,Soya beans,Area harvested,ha,76763012.0
+2002,World,soybean,236,Soya beans,Area harvested,ha,78930501.0
+2003,World,soybean,236,Soya beans,Area harvested,ha,83600947.0
+2004,World,soybean,236,Soya beans,Area harvested,ha,91629138.0
+2005,World,soybean,236,Soya beans,Area harvested,ha,92573297.0
+2006,World,soybean,236,Soya beans,Area harvested,ha,95329264.0
+2007,World,soybean,236,Soya beans,Area harvested,ha,90190122.0
+2008,World,soybean,236,Soya beans,Area harvested,ha,96427113.0
+2009,World,soybean,236,Soya beans,Area harvested,ha,99385097.0
+2010,World,soybean,236,Soya beans,Area harvested,ha,102902373.0
+2011,World,soybean,236,Soya beans,Area harvested,ha,103792075.0
+2012,World,soybean,236,Soya beans,Area harvested,ha,105470905.0
+2013,World,soybean,236,Soya beans,Area harvested,ha,111118698.0
+2014,World,soybean,236,Soya beans,Area harvested,ha,117564947.0
+2015,World,soybean,236,Soya beans,Area harvested,ha,120847639.0
+2016,World,soybean,236,Soya beans,Area harvested,ha,122082173.0
+2017,World,soybean,236,Soya beans,Area harvested,ha,125075204.0
+2018,World,soybean,236,Soya beans,Area harvested,ha,125582136.0
+2019,World,soybean,236,Soya beans,Area harvested,ha,123025039.0
+2020,World,soybean,236,Soya beans,Area harvested,ha,128375144.0
+2021,World,soybean,236,Soya beans,Area harvested,ha,129879697.0
+2022,World,soybean,236,Soya beans,Area harvested,ha,135167484.0
+2023,World,soybean,236,Soya beans,Area harvested,ha,137577525.0
+2024,World,soybean,236,Soya beans,Area harvested,ha,143175353.0
+1961,World,soybean,236,Soya beans,Production,t,26883158.0
+1962,World,soybean,236,Soya beans,Production,t,27120148.0
+1963,World,soybean,236,Soya beans,Production,t,28207071.0
+1964,World,soybean,236,Soya beans,Production,t,29079547.0
+1965,World,soybean,236,Soya beans,Production,t,31704923.0
+1966,World,soybean,236,Soya beans,Production,t,36412918.0
+1967,World,soybean,236,Soya beans,Production,t,37933319.0
+1968,World,soybean,236,Soya beans,Production,t,41420481.0
+1969,World,soybean,236,Soya beans,Production,t,41967347.0
+1970,World,soybean,236,Soya beans,Production,t,43696887.0
+1971,World,soybean,236,Soya beans,Production,t,45618769.0
+1972,World,soybean,236,Soya beans,Production,t,47257207.0
+1973,World,soybean,236,Soya beans,Production,t,59267889.0
+1974,World,soybean,236,Soya beans,Production,t,52639832.0
+1975,World,soybean,236,Soya beans,Production,t,64248541.0
+1976,World,soybean,236,Soya beans,Production,t,57399226.0
+1977,World,soybean,236,Soya beans,Production,t,73854802.0
+1978,World,soybean,236,Soya beans,Production,t,75449966.0
+1979,World,soybean,236,Soya beans,Production,t,88698341.0
+1980,World,soybean,236,Soya beans,Production,t,81040368.0
+1981,World,soybean,236,Soya beans,Production,t,88525040.0
+1982,World,soybean,236,Soya beans,Production,t,92121684.0
+1983,World,soybean,236,Soya beans,Production,t,79467061.0
+1984,World,soybean,236,Soya beans,Production,t,90752915.0
+1985,World,soybean,236,Soya beans,Production,t,101156845.0
+1986,World,soybean,236,Soya beans,Production,t,94446350.0
+1987,World,soybean,236,Soya beans,Production,t,100102463.0
+1988,World,soybean,236,Soya beans,Production,t,93521958.0
+1989,World,soybean,236,Soya beans,Production,t,107254261.0
+1990,World,soybean,236,Soya beans,Production,t,108456443.0
+1991,World,soybean,236,Soya beans,Production,t,102848995.24
+1992,World,soybean,236,Soya beans,Production,t,113986117.16
+1993,World,soybean,236,Soya beans,Production,t,115245084.38
+1994,World,soybean,236,Soya beans,Production,t,136356260.92
+1995,World,soybean,236,Soya beans,Production,t,126923181.76
+1996,World,soybean,236,Soya beans,Production,t,130173437.96
+1997,World,soybean,236,Soya beans,Production,t,144323164.33
+1998,World,soybean,236,Soya beans,Production,t,160125821.52
+1999,World,soybean,236,Soya beans,Production,t,157814078.83
+2000,World,soybean,236,Soya beans,Production,t,161312583.2
+2001,World,soybean,236,Soya beans,Production,t,177020742.82
+2002,World,soybean,236,Soya beans,Production,t,180950733.14
+2003,World,soybean,236,Soya beans,Production,t,190573528.04
+2004,World,soybean,236,Soya beans,Production,t,205548134.39
+2005,World,soybean,236,Soya beans,Production,t,214542760.54
+2006,World,soybean,236,Soya beans,Production,t,221552722.46
+2007,World,soybean,236,Soya beans,Production,t,219793274.78
+2008,World,soybean,236,Soya beans,Production,t,231223514.79
+2009,World,soybean,236,Soya beans,Production,t,223380778.78
+2010,World,soybean,236,Soya beans,Production,t,265092201.76
+2011,World,soybean,236,Soya beans,Production,t,261618175.76
+2012,World,soybean,236,Soya beans,Production,t,241376295.57
+2013,World,soybean,236,Soya beans,Production,t,277681481.43
+2014,World,soybean,236,Soya beans,Production,t,306288083.1
+2015,World,soybean,236,Soya beans,Production,t,323308186.88
+2016,World,soybean,236,Soya beans,Production,t,335977763.68
+2017,World,soybean,236,Soya beans,Production,t,357416289.38
+2018,World,soybean,236,Soya beans,Production,t,347660573.53
+2019,World,soybean,236,Soya beans,Production,t,334318491.65
+2020,World,soybean,236,Soya beans,Production,t,357351281.64
+2021,World,soybean,236,Soya beans,Production,t,373108914.37
+2022,World,soybean,236,Soya beans,Production,t,355756517.03
+2023,World,soybean,236,Soya beans,Production,t,370876094.01
+2024,World,soybean,236,Soya beans,Production,t,397671688.56
+1961,World,soybean,236,Soya beans,Yield,kg/ha,1128.7
+1962,World,soybean,236,Soya beans,Yield,kg/ha,1138.4
+1963,World,soybean,236,Soya beans,Yield,kg/ha,1156.1
+1964,World,soybean,236,Soya beans,Yield,kg/ha,1132.3
+1965,World,soybean,236,Soya beans,Yield,kg/ha,1227.9
+1966,World,soybean,236,Soya beans,Yield,kg/ha,1372.3
+1967,World,soybean,236,Soya beans,Yield,kg/ha,1349.4
+1968,World,soybean,236,Soya beans,Yield,kg/ha,1434.5
+1969,World,soybean,236,Soya beans,Yield,kg/ha,1452.3
+1970,World,soybean,236,Soya beans,Yield,kg/ha,1480.0
+1971,World,soybean,236,Soya beans,Yield,kg/ha,1518.9
+1972,World,soybean,236,Soya beans,Yield,kg/ha,1489.6
+1973,World,soybean,236,Soya beans,Yield,kg/ha,1585.1
+1974,World,soybean,236,Soya beans,Yield,kg/ha,1407.9
+1975,World,soybean,236,Soya beans,Yield,kg/ha,1657.4
+1976,World,soybean,236,Soya beans,Yield,kg/ha,1544.3
+1977,World,soybean,236,Soya beans,Yield,kg/ha,1756.1
+1978,World,soybean,236,Soya beans,Yield,kg/ha,1626.4
+1979,World,soybean,236,Soya beans,Yield,kg/ha,1749.2
+1980,World,soybean,236,Soya beans,Yield,kg/ha,1600.1
+1981,World,soybean,236,Soya beans,Yield,kg/ha,1753.8
+1982,World,soybean,236,Soya beans,Yield,kg/ha,1758.6
+1983,World,soybean,236,Soya beans,Yield,kg/ha,1620.1
+1984,World,soybean,236,Soya beans,Yield,kg/ha,1714.3
+1985,World,soybean,236,Soya beans,Yield,kg/ha,1906.3
+1986,World,soybean,236,Soya beans,Yield,kg/ha,1819.9
+1987,World,soybean,236,Soya beans,Yield,kg/ha,1905.2
+1988,World,soybean,236,Soya beans,Yield,kg/ha,1704.7
+1989,World,soybean,236,Soya beans,Yield,kg/ha,1828.8
+1990,World,soybean,236,Soya beans,Yield,kg/ha,1895.8
+1991,World,soybean,236,Soya beans,Yield,kg/ha,1872.5
+1992,World,soybean,236,Soya beans,Yield,kg/ha,2031.0
+1993,World,soybean,236,Soya beans,Yield,kg/ha,1936.1
+1994,World,soybean,236,Soya beans,Yield,kg/ha,2182.5
+1995,World,soybean,236,Soya beans,Yield,kg/ha,2031.2
+1996,World,soybean,236,Soya beans,Yield,kg/ha,2124.0
+1997,World,soybean,236,Soya beans,Yield,kg/ha,2156.6
+1998,World,soybean,236,Soya beans,Yield,kg/ha,2256.3
+1999,World,soybean,236,Soya beans,Yield,kg/ha,2190.1
+2000,World,soybean,236,Soya beans,Yield,kg/ha,2170.9
+2001,World,soybean,236,Soya beans,Yield,kg/ha,2306.1
+2002,World,soybean,236,Soya beans,Yield,kg/ha,2292.5
+2003,World,soybean,236,Soya beans,Yield,kg/ha,2279.6
+2004,World,soybean,236,Soya beans,Yield,kg/ha,2243.3
+2005,World,soybean,236,Soya beans,Yield,kg/ha,2317.5
+2006,World,soybean,236,Soya beans,Yield,kg/ha,2324.1
+2007,World,soybean,236,Soya beans,Yield,kg/ha,2437.0
+2008,World,soybean,236,Soya beans,Yield,kg/ha,2397.9
+2009,World,soybean,236,Soya beans,Yield,kg/ha,2247.6
+2010,World,soybean,236,Soya beans,Yield,kg/ha,2576.2
+2011,World,soybean,236,Soya beans,Yield,kg/ha,2520.6
+2012,World,soybean,236,Soya beans,Yield,kg/ha,2288.6
+2013,World,soybean,236,Soya beans,Yield,kg/ha,2499.0
+2014,World,soybean,236,Soya beans,Yield,kg/ha,2605.3
+2015,World,soybean,236,Soya beans,Yield,kg/ha,2675.3
+2016,World,soybean,236,Soya beans,Yield,kg/ha,2752.1
+2017,World,soybean,236,Soya beans,Yield,kg/ha,2857.6
+2018,World,soybean,236,Soya beans,Yield,kg/ha,2768.4
+2019,World,soybean,236,Soya beans,Yield,kg/ha,2717.5
+2020,World,soybean,236,Soya beans,Yield,kg/ha,2783.6
+2021,World,soybean,236,Soya beans,Yield,kg/ha,2872.7
+2022,World,soybean,236,Soya beans,Yield,kg/ha,2632.0
+2023,World,soybean,236,Soya beans,Yield,kg/ha,2695.8
+2024,World,soybean,236,Soya beans,Yield,kg/ha,2777.5
+1961,World,sugarcane,156,Sugar cane,Area harvested,ha,8910248.0
+1962,World,sugarcane,156,Sugar cane,Area harvested,ha,9021967.0
+1963,World,sugarcane,156,Sugar cane,Area harvested,ha,9036376.0
+1964,World,sugarcane,156,Sugar cane,Area harvested,ha,9327342.0
+1965,World,sugarcane,156,Sugar cane,Area harvested,ha,10163096.0
+1966,World,sugarcane,156,Sugar cane,Area harvested,ha,10375297.0
+1967,World,sugarcane,156,Sugar cane,Area harvested,ha,9949013.0
+1968,World,sugarcane,156,Sugar cane,Area harvested,ha,9586093.0
+1969,World,sugarcane,156,Sugar cane,Area harvested,ha,10046896.0
+1970,World,sugarcane,156,Sugar cane,Area harvested,ha,11113279.0
+1971,World,sugarcane,156,Sugar cane,Area harvested,ha,11055348.0
+1972,World,sugarcane,156,Sugar cane,Area harvested,ha,10871046.0
+1973,World,sugarcane,156,Sugar cane,Area harvested,ha,11149183.0
+1974,World,sugarcane,156,Sugar cane,Area harvested,ha,11932286.0
+1975,World,sugarcane,156,Sugar cane,Area harvested,ha,12198427.0
+1976,World,sugarcane,156,Sugar cane,Area harvested,ha,12575248.0
+1977,World,sugarcane,156,Sugar cane,Area harvested,ha,13029250.0
+1978,World,sugarcane,156,Sugar cane,Area harvested,ha,13690012.0
+1979,World,sugarcane,156,Sugar cane,Area harvested,ha,13733124.0
+1980,World,sugarcane,156,Sugar cane,Area harvested,ha,13284801.0
+1981,World,sugarcane,156,Sugar cane,Area harvested,ha,13686559.0
+1982,World,sugarcane,156,Sugar cane,Area harvested,ha,15055190.0
+1983,World,sugarcane,156,Sugar cane,Area harvested,ha,15380780.0
+1984,World,sugarcane,156,Sugar cane,Area harvested,ha,15635458.0
+1985,World,sugarcane,156,Sugar cane,Area harvested,ha,15947834.0
+1986,World,sugarcane,156,Sugar cane,Area harvested,ha,15826281.0
+1987,World,sugarcane,156,Sugar cane,Area harvested,ha,16310461.0
+1988,World,sugarcane,156,Sugar cane,Area harvested,ha,16390026.0
+1989,World,sugarcane,156,Sugar cane,Area harvested,ha,16535892.0
+1990,World,sugarcane,156,Sugar cane,Area harvested,ha,17079389.0
+1991,World,sugarcane,156,Sugar cane,Area harvested,ha,17694698.0
+1992,World,sugarcane,156,Sugar cane,Area harvested,ha,18038277.0
+1993,World,sugarcane,156,Sugar cane,Area harvested,ha,17244299.0
+1994,World,sugarcane,156,Sugar cane,Area harvested,ha,17544351.0
+1995,World,sugarcane,156,Sugar cane,Area harvested,ha,18436271.0
+1996,World,sugarcane,156,Sugar cane,Area harvested,ha,19320519.0
+1997,World,sugarcane,156,Sugar cane,Area harvested,ha,19466010.0
+1998,World,sugarcane,156,Sugar cane,Area harvested,ha,19499384.0
+1999,World,sugarcane,156,Sugar cane,Area harvested,ha,19510537.0
+2000,World,sugarcane,156,Sugar cane,Area harvested,ha,19310524.0
+2001,World,sugarcane,156,Sugar cane,Area harvested,ha,19498859.0
+2002,World,sugarcane,156,Sugar cane,Area harvested,ha,20164548.0
+2003,World,sugarcane,156,Sugar cane,Area harvested,ha,20451810.0
+2004,World,sugarcane,156,Sugar cane,Area harvested,ha,20018986.0
+2005,World,sugarcane,156,Sugar cane,Area harvested,ha,19569694.0
+2006,World,sugarcane,156,Sugar cane,Area harvested,ha,20479514.0
+2007,World,sugarcane,156,Sugar cane,Area harvested,ha,22584729.0
+2008,World,sugarcane,156,Sugar cane,Area harvested,ha,23974281.0
+2009,World,sugarcane,156,Sugar cane,Area harvested,ha,23588239.0
+2010,World,sugarcane,156,Sugar cane,Area harvested,ha,23554529.0
+2011,World,sugarcane,156,Sugar cane,Area harvested,ha,25425175.0
+2012,World,sugarcane,156,Sugar cane,Area harvested,ha,25931713.0
+2013,World,sugarcane,156,Sugar cane,Area harvested,ha,26795669.0
+2014,World,sugarcane,156,Sugar cane,Area harvested,ha,27002628.0
+2015,World,sugarcane,156,Sugar cane,Area harvested,ha,26440855.0
+2016,World,sugarcane,156,Sugar cane,Area harvested,ha,26517662.0
+2017,World,sugarcane,156,Sugar cane,Area harvested,ha,26147313.0
+2018,World,sugarcane,156,Sugar cane,Area harvested,ha,26391737.0
+2019,World,sugarcane,156,Sugar cane,Area harvested,ha,26979156.0
+2020,World,sugarcane,156,Sugar cane,Area harvested,ha,26111478.0
+2021,World,sugarcane,156,Sugar cane,Area harvested,ha,25887111.0
+2022,World,sugarcane,156,Sugar cane,Area harvested,ha,26114708.0
+2023,World,sugarcane,156,Sugar cane,Area harvested,ha,26862093.0
+2024,World,sugarcane,156,Sugar cane,Area harvested,ha,26743910.0
+1961,World,sugarcane,156,Sugar cane,Production,t,447873497.0
+1962,World,sugarcane,156,Sugar cane,Production,t,436735615.0
+1963,World,sugarcane,156,Sugar cane,Production,t,439799877.0
+1964,World,sugarcane,156,Sugar cane,Production,t,480640741.0
+1965,World,sugarcane,156,Sugar cane,Production,t,531147459.0
+1966,World,sugarcane,156,Sugar cane,Production,t,531492794.0
+1967,World,sugarcane,156,Sugar cane,Production,t,518890863.0
+1968,World,sugarcane,156,Sugar cane,Production,t,506091846.0
+1969,World,sugarcane,156,Sugar cane,Production,t,538255703.0
+1970,World,sugarcane,156,Sugar cane,Production,t,608616069.0
+1971,World,sugarcane,156,Sugar cane,Production,t,582105390.0
+1972,World,sugarcane,156,Sugar cane,Production,t,569105532.0
+1973,World,sugarcane,156,Sugar cane,Production,t,600227107.0
+1974,World,sugarcane,156,Sugar cane,Production,t,648516459.0
+1975,World,sugarcane,156,Sugar cane,Production,t,655815754.0
+1976,World,sugarcane,156,Sugar cane,Production,t,687207500.0
+1977,World,sugarcane,156,Sugar cane,Production,t,734858248.0
+1978,World,sugarcane,156,Sugar cane,Production,t,774416818.0
+1979,World,sugarcane,156,Sugar cane,Production,t,770245138.0
+1980,World,sugarcane,156,Sugar cane,Production,t,734489160.0
+1981,World,sugarcane,156,Sugar cane,Production,t,799604175.0
+1982,World,sugarcane,156,Sugar cane,Production,t,907067842.0
+1983,World,sugarcane,156,Sugar cane,Production,t,903684316.0
+1984,World,sugarcane,156,Sugar cane,Production,t,929768210.0
+1985,World,sugarcane,156,Sugar cane,Production,t,933213554.0
+1986,World,sugarcane,156,Sugar cane,Production,t,934719152.0
+1987,World,sugarcane,156,Sugar cane,Production,t,990319218.0
+1988,World,sugarcane,156,Sugar cane,Production,t,992982481.0
+1989,World,sugarcane,156,Sugar cane,Production,t,1017998753.0
+1990,World,sugarcane,156,Sugar cane,Production,t,1052997467.0
+1991,World,sugarcane,156,Sugar cane,Production,t,1086523541.0
+1992,World,sugarcane,156,Sugar cane,Production,t,1107567861.44
+1993,World,sugarcane,156,Sugar cane,Production,t,1020801159.4
+1994,World,sugarcane,156,Sugar cane,Production,t,1084390396.26
+1995,World,sugarcane,156,Sugar cane,Production,t,1163042936.93
+1996,World,sugarcane,156,Sugar cane,Production,t,1218714246.7
+1997,World,sugarcane,156,Sugar cane,Production,t,1246173613.02
+1998,World,sugarcane,156,Sugar cane,Production,t,1263826829.34
+1999,World,sugarcane,156,Sugar cane,Production,t,1282085247.2
+2000,World,sugarcane,156,Sugar cane,Production,t,1252958243.79
+2001,World,sugarcane,156,Sugar cane,Production,t,1257317244.77
+2002,World,sugarcane,156,Sugar cane,Production,t,1326715241.67
+2003,World,sugarcane,156,Sugar cane,Production,t,1371603592.16
+2004,World,sugarcane,156,Sugar cane,Production,t,1333058729.02
+2005,World,sugarcane,156,Sugar cane,Production,t,1306183515.08
+2006,World,sugarcane,156,Sugar cane,Production,t,1417229679.07
+2007,World,sugarcane,156,Sugar cane,Production,t,1602129797.27
+2008,World,sugarcane,156,Sugar cane,Production,t,1716381063.36
+2009,World,sugarcane,156,Sugar cane,Production,t,1673251383.29
+2010,World,sugarcane,156,Sugar cane,Production,t,1676608800.59
+2011,World,sugarcane,156,Sugar cane,Production,t,1792304247.3
+2012,World,sugarcane,156,Sugar cane,Production,t,1829505315.72
+2013,World,sugarcane,156,Sugar cane,Production,t,1904033386.02
+2014,World,sugarcane,156,Sugar cane,Production,t,1887758821.9
+2015,World,sugarcane,156,Sugar cane,Production,t,1873834031.48
+2016,World,sugarcane,156,Sugar cane,Production,t,1881739321.53
+2017,World,sugarcane,156,Sugar cane,Production,t,1837827108.43
+2018,World,sugarcane,156,Sugar cane,Production,t,1934052044.59
+2019,World,sugarcane,156,Sugar cane,Production,t,1962081657.57
+2020,World,sugarcane,156,Sugar cane,Production,t,1882175369.92
+2021,World,sugarcane,156,Sugar cane,Production,t,1866448924.42
+2022,World,sugarcane,156,Sugar cane,Production,t,1921167368.34
+2023,World,sugarcane,156,Sugar cane,Production,t,2017376426.93
+2024,World,sugarcane,156,Sugar cane,Production,t,1939782021.25
+1961,World,sugarcane,156,Sugar cane,Yield,kg/ha,50265.0
+1962,World,sugarcane,156,Sugar cane,Yield,kg/ha,48408.0
+1963,World,sugarcane,156,Sugar cane,Yield,kg/ha,48669.9
+1964,World,sugarcane,156,Sugar cane,Yield,kg/ha,51530.3
+1965,World,sugarcane,156,Sugar cane,Yield,kg/ha,52262.4
+1966,World,sugarcane,156,Sugar cane,Yield,kg/ha,51226.8
+1967,World,sugarcane,156,Sugar cane,Yield,kg/ha,52155.0
+1968,World,sugarcane,156,Sugar cane,Yield,kg/ha,52794.4
+1969,World,sugarcane,156,Sugar cane,Yield,kg/ha,53574.3
+1970,World,sugarcane,156,Sugar cane,Yield,kg/ha,54764.8
+1971,World,sugarcane,156,Sugar cane,Yield,kg/ha,52653.7
+1972,World,sugarcane,156,Sugar cane,Yield,kg/ha,52350.6
+1973,World,sugarcane,156,Sugar cane,Yield,kg/ha,53836.0
+1974,World,sugarcane,156,Sugar cane,Yield,kg/ha,54349.7
+1975,World,sugarcane,156,Sugar cane,Yield,kg/ha,53762.3
+1976,World,sugarcane,156,Sugar cane,Yield,kg/ha,54647.6
+1977,World,sugarcane,156,Sugar cane,Yield,kg/ha,56400.7
+1978,World,sugarcane,156,Sugar cane,Yield,kg/ha,56568.0
+1979,World,sugarcane,156,Sugar cane,Yield,kg/ha,56086.7
+1980,World,sugarcane,156,Sugar cane,Yield,kg/ha,55287.9
+1981,World,sugarcane,156,Sugar cane,Yield,kg/ha,58422.6
+1982,World,sugarcane,156,Sugar cane,Yield,kg/ha,60249.5
+1983,World,sugarcane,156,Sugar cane,Yield,kg/ha,58754.1
+1984,World,sugarcane,156,Sugar cane,Yield,kg/ha,59465.4
+1985,World,sugarcane,156,Sugar cane,Yield,kg/ha,58516.6
+1986,World,sugarcane,156,Sugar cane,Yield,kg/ha,59061.2
+1987,World,sugarcane,156,Sugar cane,Yield,kg/ha,60716.8
+1988,World,sugarcane,156,Sugar cane,Yield,kg/ha,60584.6
+1989,World,sugarcane,156,Sugar cane,Yield,kg/ha,61563.0
+1990,World,sugarcane,156,Sugar cane,Yield,kg/ha,61653.1
+1991,World,sugarcane,156,Sugar cane,Yield,kg/ha,61403.9
+1992,World,sugarcane,156,Sugar cane,Yield,kg/ha,61401.0
+1993,World,sugarcane,156,Sugar cane,Yield,kg/ha,59196.4
+1994,World,sugarcane,156,Sugar cane,Yield,kg/ha,61808.5
+1995,World,sugarcane,156,Sugar cane,Yield,kg/ha,63084.5
+1996,World,sugarcane,156,Sugar cane,Yield,kg/ha,63078.8
+1997,World,sugarcane,156,Sugar cane,Yield,kg/ha,64017.9
+1998,World,sugarcane,156,Sugar cane,Yield,kg/ha,64813.7
+1999,World,sugarcane,156,Sugar cane,Yield,kg/ha,65712.5
+2000,World,sugarcane,156,Sugar cane,Yield,kg/ha,64884.7
+2001,World,sugarcane,156,Sugar cane,Yield,kg/ha,64481.6
+2002,World,sugarcane,156,Sugar cane,Yield,kg/ha,65794.4
+2003,World,sugarcane,156,Sugar cane,Yield,kg/ha,67065.1
+2004,World,sugarcane,156,Sugar cane,Yield,kg/ha,66589.7
+2005,World,sugarcane,156,Sugar cane,Yield,kg/ha,66745.2
+2006,World,sugarcane,156,Sugar cane,Yield,kg/ha,69202.3
+2007,World,sugarcane,156,Sugar cane,Yield,kg/ha,70938.6
+2008,World,sugarcane,156,Sugar cane,Yield,kg/ha,71592.6
+2009,World,sugarcane,156,Sugar cane,Yield,kg/ha,70935.8
+2010,World,sugarcane,156,Sugar cane,Yield,kg/ha,71179.9
+2011,World,sugarcane,156,Sugar cane,Yield,kg/ha,70493.3
+2012,World,sugarcane,156,Sugar cane,Yield,kg/ha,70550.9
+2013,World,sugarcane,156,Sugar cane,Yield,kg/ha,71057.5
+2014,World,sugarcane,156,Sugar cane,Yield,kg/ha,69910.2
+2015,World,sugarcane,156,Sugar cane,Yield,kg/ha,70868.9
+2016,World,sugarcane,156,Sugar cane,Yield,kg/ha,70961.7
+2017,World,sugarcane,156,Sugar cane,Yield,kg/ha,70287.4
+2018,World,sugarcane,156,Sugar cane,Yield,kg/ha,73282.5
+2019,World,sugarcane,156,Sugar cane,Yield,kg/ha,72725.8
+2020,World,sugarcane,156,Sugar cane,Yield,kg/ha,72082.3
+2021,World,sugarcane,156,Sugar cane,Yield,kg/ha,72099.5
+2022,World,sugarcane,156,Sugar cane,Yield,kg/ha,73566.5
+2023,World,sugarcane,156,Sugar cane,Yield,kg/ha,75101.2
+2024,World,sugarcane,156,Sugar cane,Yield,kg/ha,72531.7
+1961,World,wheat,15,Wheat,Area harvested,ha,204209450.0
+1962,World,wheat,15,Wheat,Area harvested,ha,207554518.0
+1963,World,wheat,15,Wheat,Area harvested,ha,206130240.0
+1964,World,wheat,15,Wheat,Area harvested,ha,216539177.0
+1965,World,wheat,15,Wheat,Area harvested,ha,216979762.0
+1966,World,wheat,15,Wheat,Area harvested,ha,215766959.0
+1967,World,wheat,15,Wheat,Area harvested,ha,219749378.0
+1968,World,wheat,15,Wheat,Area harvested,ha,224875053.0
+1969,World,wheat,15,Wheat,Area harvested,ha,217750101.0
+1970,World,wheat,15,Wheat,Area harvested,ha,207979029.0
+1971,World,wheat,15,Wheat,Area harvested,ha,213924167.0
+1972,World,wheat,15,Wheat,Area harvested,ha,213762072.0
+1973,World,wheat,15,Wheat,Area harvested,ha,219374913.0
+1974,World,wheat,15,Wheat,Area harvested,ha,222117967.0
+1975,World,wheat,15,Wheat,Area harvested,ha,226617018.0
+1976,World,wheat,15,Wheat,Area harvested,ha,234418092.0
+1977,World,wheat,15,Wheat,Area harvested,ha,228577847.0
+1978,World,wheat,15,Wheat,Area harvested,ha,229635073.0
+1979,World,wheat,15,Wheat,Area harvested,ha,228381779.0
+1980,World,wheat,15,Wheat,Area harvested,ha,237251982.0
+1981,World,wheat,15,Wheat,Area harvested,ha,239165634.0
+1982,World,wheat,15,Wheat,Area harvested,ha,238480249.0
+1983,World,wheat,15,Wheat,Area harvested,ha,230291623.0
+1984,World,wheat,15,Wheat,Area harvested,ha,230771567.0
+1985,World,wheat,15,Wheat,Area harvested,ha,229999646.0
+1986,World,wheat,15,Wheat,Area harvested,ha,227751914.0
+1987,World,wheat,15,Wheat,Area harvested,ha,220554829.0
+1988,World,wheat,15,Wheat,Area harvested,ha,218377348.0
+1989,World,wheat,15,Wheat,Area harvested,ha,226787295.0
+1990,World,wheat,15,Wheat,Area harvested,ha,230752487.0
+1991,World,wheat,15,Wheat,Area harvested,ha,222929759.0
+1992,World,wheat,15,Wheat,Area harvested,ha,222122892.0
+1993,World,wheat,15,Wheat,Area harvested,ha,222502955.0
+1994,World,wheat,15,Wheat,Area harvested,ha,215015272.0
+1995,World,wheat,15,Wheat,Area harvested,ha,216030248.0
+1996,World,wheat,15,Wheat,Area harvested,ha,226744581.0
+1997,World,wheat,15,Wheat,Area harvested,ha,226003705.0
+1998,World,wheat,15,Wheat,Area harvested,ha,219945126.0
+1999,World,wheat,15,Wheat,Area harvested,ha,213215527.0
+2000,World,wheat,15,Wheat,Area harvested,ha,215117197.0
+2001,World,wheat,15,Wheat,Area harvested,ha,214304242.0
+2002,World,wheat,15,Wheat,Area harvested,ha,213696974.0
+2003,World,wheat,15,Wheat,Area harvested,ha,208970813.0
+2004,World,wheat,15,Wheat,Area harvested,ha,216291584.0
+2005,World,wheat,15,Wheat,Area harvested,ha,219561452.0
+2006,World,wheat,15,Wheat,Area harvested,ha,212422091.0
+2007,World,wheat,15,Wheat,Area harvested,ha,216468618.0
+2008,World,wheat,15,Wheat,Area harvested,ha,221567416.0
+2009,World,wheat,15,Wheat,Area harvested,ha,224547995.0
+2010,World,wheat,15,Wheat,Area harvested,ha,216705030.0
+2011,World,wheat,15,Wheat,Area harvested,ha,220839223.0
+2012,World,wheat,15,Wheat,Area harvested,ha,215329221.0
+2013,World,wheat,15,Wheat,Area harvested,ha,218456131.0
+2014,World,wheat,15,Wheat,Area harvested,ha,220817307.0
+2015,World,wheat,15,Wheat,Area harvested,ha,220860229.0
+2016,World,wheat,15,Wheat,Area harvested,ha,221601845.0
+2017,World,wheat,15,Wheat,Area harvested,ha,216304908.0
+2018,World,wheat,15,Wheat,Area harvested,ha,212621803.0
+2019,World,wheat,15,Wheat,Area harvested,ha,213812618.0
+2020,World,wheat,15,Wheat,Area harvested,ha,219849949.0
+2021,World,wheat,15,Wheat,Area harvested,ha,219346931.0
+2022,World,wheat,15,Wheat,Area harvested,ha,217546825.0
+2023,World,wheat,15,Wheat,Area harvested,ha,218736996.0
+2024,World,wheat,15,Wheat,Area harvested,ha,219518805.0
+1961,World,wheat,15,Wheat,Production,t,222357231.0
+1962,World,wheat,15,Wheat,Production,t,250319146.0
+1963,World,wheat,15,Wheat,Production,t,233339473.0
+1964,World,wheat,15,Wheat,Production,t,268791657.0
+1965,World,wheat,15,Wheat,Production,t,263645963.0
+1966,World,wheat,15,Wheat,Production,t,303785460.0
+1967,World,wheat,15,Wheat,Production,t,294295876.0
+1968,World,wheat,15,Wheat,Production,t,326843941.0
+1969,World,wheat,15,Wheat,Production,t,308640283.0
+1970,World,wheat,15,Wheat,Production,t,310740954.0
+1971,World,wheat,15,Wheat,Production,t,347525581.0
+1972,World,wheat,15,Wheat,Production,t,343001429.0
+1973,World,wheat,15,Wheat,Production,t,369334126.0
+1974,World,wheat,15,Wheat,Production,t,358825442.0
+1975,World,wheat,15,Wheat,Production,t,355806146.0
+1976,World,wheat,15,Wheat,Production,t,419868031.0
+1977,World,wheat,15,Wheat,Production,t,382276677.0
+1978,World,wheat,15,Wheat,Production,t,443844880.0
+1979,World,wheat,15,Wheat,Production,t,422999301.0
+1980,World,wheat,15,Wheat,Production,t,440187901.0
+1981,World,wheat,15,Wheat,Production,t,449633986.0
+1982,World,wheat,15,Wheat,Production,t,476768609.0
+1983,World,wheat,15,Wheat,Production,t,489555281.0
+1984,World,wheat,15,Wheat,Production,t,512330225.0
+1985,World,wheat,15,Wheat,Production,t,499527392.0
+1986,World,wheat,15,Wheat,Production,t,528685222.0
+1987,World,wheat,15,Wheat,Production,t,505075847.0
+1988,World,wheat,15,Wheat,Production,t,500656538.0
+1989,World,wheat,15,Wheat,Production,t,538206114.0
+1990,World,wheat,15,Wheat,Production,t,591330111.0
+1991,World,wheat,15,Wheat,Production,t,546668130.95
+1992,World,wheat,15,Wheat,Production,t,564987847.32
+1993,World,wheat,15,Wheat,Production,t,564402165.42
+1994,World,wheat,15,Wheat,Production,t,527005032.66
+1995,World,wheat,15,Wheat,Production,t,542396086.58
+1996,World,wheat,15,Wheat,Production,t,584210417.52
+1997,World,wheat,15,Wheat,Production,t,613345309.96
+1998,World,wheat,15,Wheat,Production,t,592888794.96
+1999,World,wheat,15,Wheat,Production,t,587465397.7
+2000,World,wheat,15,Wheat,Production,t,585479851.85
+2001,World,wheat,15,Wheat,Production,t,589579961.28
+2002,World,wheat,15,Wheat,Production,t,574751496.69
+2003,World,wheat,15,Wheat,Production,t,568138334.24
+2004,World,wheat,15,Wheat,Production,t,631654102.86
+2005,World,wheat,15,Wheat,Production,t,626720292.28
+2006,World,wheat,15,Wheat,Production,t,601878913.71
+2007,World,wheat,15,Wheat,Production,t,611107130.34
+2008,World,wheat,15,Wheat,Production,t,680105120.51
+2009,World,wheat,15,Wheat,Production,t,684659723.98
+2010,World,wheat,15,Wheat,Production,t,653707910.63
+2011,World,wheat,15,Wheat,Production,t,698000561.61
+2012,World,wheat,15,Wheat,Production,t,660022512.14
+2013,World,wheat,15,Wheat,Production,t,713672297.86
+2014,World,wheat,15,Wheat,Production,t,731940920.8
+2015,World,wheat,15,Wheat,Production,t,737763843.19
+2016,World,wheat,15,Wheat,Production,t,765075376.91
+2017,World,wheat,15,Wheat,Production,t,762082346.51
+2018,World,wheat,15,Wheat,Production,t,730694073.2
+2019,World,wheat,15,Wheat,Production,t,760643589.04
+2020,World,wheat,15,Wheat,Production,t,775796488.7
+2021,World,wheat,15,Wheat,Production,t,783124200.41
+2022,World,wheat,15,Wheat,Production,t,807987812.25
+2023,World,wheat,15,Wheat,Production,t,794567417.02
+2024,World,wheat,15,Wheat,Production,t,798481711.07
+1961,World,wheat,15,Wheat,Yield,kg/ha,1088.9
+1962,World,wheat,15,Wheat,Yield,kg/ha,1206.0
+1963,World,wheat,15,Wheat,Yield,kg/ha,1132.0
+1964,World,wheat,15,Wheat,Yield,kg/ha,1241.3
+1965,World,wheat,15,Wheat,Yield,kg/ha,1215.1
+1966,World,wheat,15,Wheat,Yield,kg/ha,1407.9
+1967,World,wheat,15,Wheat,Yield,kg/ha,1339.2
+1968,World,wheat,15,Wheat,Yield,kg/ha,1453.4
+1969,World,wheat,15,Wheat,Yield,kg/ha,1417.4
+1970,World,wheat,15,Wheat,Yield,kg/ha,1494.1
+1971,World,wheat,15,Wheat,Yield,kg/ha,1624.5
+1972,World,wheat,15,Wheat,Yield,kg/ha,1604.6
+1973,World,wheat,15,Wheat,Yield,kg/ha,1683.6
+1974,World,wheat,15,Wheat,Yield,kg/ha,1615.5
+1975,World,wheat,15,Wheat,Yield,kg/ha,1570.1
+1976,World,wheat,15,Wheat,Yield,kg/ha,1791.1
+1977,World,wheat,15,Wheat,Yield,kg/ha,1672.4
+1978,World,wheat,15,Wheat,Yield,kg/ha,1932.8
+1979,World,wheat,15,Wheat,Yield,kg/ha,1852.2
+1980,World,wheat,15,Wheat,Yield,kg/ha,1855.4
+1981,World,wheat,15,Wheat,Yield,kg/ha,1880.0
+1982,World,wheat,15,Wheat,Yield,kg/ha,1999.2
+1983,World,wheat,15,Wheat,Yield,kg/ha,2125.8
+1984,World,wheat,15,Wheat,Yield,kg/ha,2220.1
+1985,World,wheat,15,Wheat,Yield,kg/ha,2171.9
+1986,World,wheat,15,Wheat,Yield,kg/ha,2321.3
+1987,World,wheat,15,Wheat,Yield,kg/ha,2290.0
+1988,World,wheat,15,Wheat,Yield,kg/ha,2292.6
+1989,World,wheat,15,Wheat,Yield,kg/ha,2373.2
+1990,World,wheat,15,Wheat,Yield,kg/ha,2562.6
+1991,World,wheat,15,Wheat,Yield,kg/ha,2452.2
+1992,World,wheat,15,Wheat,Yield,kg/ha,2543.6
+1993,World,wheat,15,Wheat,Yield,kg/ha,2536.6
+1994,World,wheat,15,Wheat,Yield,kg/ha,2451.0
+1995,World,wheat,15,Wheat,Yield,kg/ha,2510.7
+1996,World,wheat,15,Wheat,Yield,kg/ha,2576.5
+1997,World,wheat,15,Wheat,Yield,kg/ha,2713.9
+1998,World,wheat,15,Wheat,Yield,kg/ha,2695.6
+1999,World,wheat,15,Wheat,Yield,kg/ha,2755.3
+2000,World,wheat,15,Wheat,Yield,kg/ha,2721.7
+2001,World,wheat,15,Wheat,Yield,kg/ha,2751.1
+2002,World,wheat,15,Wheat,Yield,kg/ha,2689.6
+2003,World,wheat,15,Wheat,Yield,kg/ha,2718.7
+2004,World,wheat,15,Wheat,Yield,kg/ha,2920.4
+2005,World,wheat,15,Wheat,Yield,kg/ha,2854.4
+2006,World,wheat,15,Wheat,Yield,kg/ha,2833.4
+2007,World,wheat,15,Wheat,Yield,kg/ha,2823.1
+2008,World,wheat,15,Wheat,Yield,kg/ha,3069.5
+2009,World,wheat,15,Wheat,Yield,kg/ha,3049.1
+2010,World,wheat,15,Wheat,Yield,kg/ha,3016.6
+2011,World,wheat,15,Wheat,Yield,kg/ha,3160.7
+2012,World,wheat,15,Wheat,Yield,kg/ha,3065.2
+2013,World,wheat,15,Wheat,Yield,kg/ha,3266.9
+2014,World,wheat,15,Wheat,Yield,kg/ha,3314.7
+2015,World,wheat,15,Wheat,Yield,kg/ha,3340.4
+2016,World,wheat,15,Wheat,Yield,kg/ha,3452.5
+2017,World,wheat,15,Wheat,Yield,kg/ha,3523.2
+2018,World,wheat,15,Wheat,Yield,kg/ha,3436.6
+2019,World,wheat,15,Wheat,Yield,kg/ha,3557.5
+2020,World,wheat,15,Wheat,Yield,kg/ha,3528.8
+2021,World,wheat,15,Wheat,Yield,kg/ha,3570.3
+2022,World,wheat,15,Wheat,Yield,kg/ha,3714.1
+2023,World,wheat,15,Wheat,Yield,kg/ha,3632.5
+2024,World,wheat,15,Wheat,Yield,kg/ha,3637.4
