@@ -1,7 +1,21 @@
 datasets:
-  roni: {url: "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/", parser: noaa_roni, frequency: monthly, units: index, expected_columns: [date, roni], license: NOAA public data; verify dataset terms}
+  roni: {url: "https://www.cpc.ncep.noaa.gov/data/indices/RONI.ascii.txt", parser: noaa_roni, frequency: monthly, units: index, expected_columns: [date, roni], license: NOAA public data; verify dataset terms}
   oni: {url: "https://www.cpc.ncep.noaa.gov/data/indices/oni.ascii.txt", parser: noaa_oni, frequency: monthly, units: degree_C, expected_columns: [date, oni], license: NOAA public data; verify dataset terms}
-  chirps_v3: {url: "https://www.chc.ucsb.edu/data/chirps3", parser: chirps, frequency: monthly, units: mm/month, expected_columns: [date, region, rainfall_mm], license: CHC data terms to verify}
+  chirps_v3: {url: "https://www.chc.ucsb.edu/data/chirps3", download_url_template: "https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/global/cogs/chirps-v3.0.{year}.{month}.cog", parser: chirps_v3_cutouts, frequency: monthly, units: mm/month, expected_columns: [date, region, rainfall_mm], raw_directory: "data/raw/chirps_v3_pakistan", first_month: "1981-01", last_month: "2026-10", license: "CC BY 4.0; cite CHC CHIRPS v3 DOI 10.15780/G2JQ0P"}
+  gpcc_v2025:
+    url: "https://opendata.dwd.de/climate_environment/GPCC/html/gpcc_precipitation_analysis_monthly_v2025_doi_download.html"
+    archive_base_url: "https://opendata.dwd.de/climate_environment/GPCC/GPCC_Precipitation_Analysis_Monthly/Version_2025/050_degree/"
+    parser: gpcc_v2025
+    frequency: monthly
+    units: mm/month
+    expected_columns: [date, region, rainfall_mm, rainfall_infill_mm, gauge_mean, gauge_sum, n_valid_cells, n_region_cells, missing_pct, unit, frequency]
+    raw_directory: "data/raw/gpcc_v2025"
+    first_month: "1981-01"
+    last_month: "2026-08"
+    grid_resolution_deg: 0.5
+    multiyear_packages: ["1981_1985", "1986_1990", "1991_1995", "1996_2000", "2001_2005", "2006_2010", "2011_2015", "2016_2020", "2021_2024"]
+    monthly_first_month: "2025-01"
+    license: "DWD GPCC Open Data; DOI 10.5676/DWD_GPCC/MONTHLY_V2025_050"
   faostat_crops: {url: "https://www.fao.org/faostat/en/", parser: faostat, frequency: annual, units: tonnes_and_tonnes_per_ha, expected_columns: [year, country, item, element, value], license: FAOSTAT terms to verify}
   world_bank_pink_sheet: {url: "https://www.worldbank.org/en/research/commodity-markets", parser: worldbank_pink_sheet, frequency: monthly, units: nominal_USD_per_unit, expected_columns: [date, wheat, rice, maize, soybeans, sugar, oil], license: World Bank terms to verify}
   world_bank_inflation: {url: "https://www.worldbank.org/en/brief/2025/05/04/inflation-database", parser: worldbank_inflation, frequency: annual_or_monthly, units: percent, expected_columns: [country, date, inflation], license: World Bank terms to verify}
@@ -9,4 +23,5 @@ datasets:
   sbp_easydata: {url: "https://easydata.sbp.org.pk/", parser: sbp, frequency: monthly, units: percent_and_PKR_per_USD, expected_columns: [date, series, value], license: SBP terms to verify}
   pakistan_crops: {url: "https://www.finance.gov.pk/survey/", parser: pakistan_crops, frequency: annual, units: tonnes, expected_columns: [year, crop, production], license: Government of Pakistan terms to verify}
   pakistan_floods: {url: "https://www.ndma.gov.pk/", parser: flood_events, frequency: event, units: event_indicator, expected_columns: [year, event, source], license: public-sector records; verify terms}
-  long_nino34: {url: "https://www.metoffice.gov.uk/hadobs/hadisst/", parser: hadisst_nino34, frequency: monthly, units: degree_C_anomaly, expected_columns: [date, nino34], license: HadISST terms to verify}
+  long_nino34: {url: "https://www.metoffice.gov.uk/hadobs/hadsst4/data/download.html", parser: hadsst_nino34, frequency: monthly, units: K_anomaly, expected_columns: [date, nino34_hadsst], license: Open Government Licence v3.0 as embedded in NetCDF metadata}
+  hadisst_overlap: {url: "https://hadleyserver.metoffice.gov.uk/hadobs/hadisst/data/HadISST_sst.nc.gz", parser: hadisst_validate, frequency: monthly, units: degree_C_anomaly, expected_columns: [date, sst], license: HadISST terms to verify}

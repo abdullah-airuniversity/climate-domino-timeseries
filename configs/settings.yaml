@@ -8,4 +8,5 @@ dates:
   start: "1850-01-01"
   end: "2026-11-24"
 random_seed: 473
+download_workers: 2
 climatology_base: [1981, 2010]

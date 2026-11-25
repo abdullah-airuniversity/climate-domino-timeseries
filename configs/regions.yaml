@@ -1,2 +1,16 @@
-regions: {}
-# Bounding boxes/boundary-file sources will be completed and validated in Phase 1.
+regions:
+  pakistan:
+    source_boundary: NaturalEarth-10m-admin1-states-provinces.zip
+    boundary_admin_field: admin
+    boundary_admin_value: Pakistan
+    subset_bounds_wgs84: [60.8, 23.6, 77.1, 37.1]
+    aggregation: area_weighted_cell_center
+    boundary_note: Natural Earth 10m de facto admin-1 polygons; whole Pakistan is union of all listed Pakistan admin-1 features.
+    subregions:
+      Punjab: [Punjab]
+      Sindh: [Sindh]
+      Balochistan: [Balochistan]
+      Khyber_Pakhtunkhwa: [Khyber Pakhtunkhwa, Federally Administered Tribal Areas]
+      Gilgit_Baltistan: [Gilgit-Baltistan]
+      Azad_Kashmir: [Azad Kashmir]
+      Islamabad: [Islamabad Capital Territory]

@@ -1,17 +1,22 @@
 .PHONY: test data features analysis models report app all
+ifeq ($(OS),Windows_NT)
+PYTHON ?= .venv/Scripts/python.exe
+else
+PYTHON ?= .venv/bin/python
+endif
 test:
-	python -m pytest -q -p no:cacheprovider
+	$(PYTHON) -m pytest -q -p no:cacheprovider
 data:
-	python run_all.py --through s02_clean_align
+	$(PYTHON) run_all.py --through s02_clean_align
 features:
-	python run_all.py --through s03_features
+	$(PYTHON) run_all.py --through s03_features
 analysis:
-	python run_all.py --through s08_global_module
+	$(PYTHON) run_all.py --through s08_global_module
 models:
-	python run_all.py --through s09_forecasting
+	$(PYTHON) run_all.py --through s09_forecasting
 report:
-	python run_all.py --through s12_build_report
+	$(PYTHON) run_all.py --through s12_build_report
 app:
-	python -m streamlit run dashboard/app.py
+	$(PYTHON) -m streamlit run dashboard/app.py
 all:
-	python run_all.py
+	$(PYTHON) run_all.py

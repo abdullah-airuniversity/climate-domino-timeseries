@@ -1,8 +1,8 @@
 crops:
-  - {name: wheat, faostat_item_code: null}
-  - {name: rice, faostat_item_code: null}
-  - {name: maize, faostat_item_code: null}
-  - {name: soybean, faostat_item_code: null}
-  - {name: sugarcane, faostat_item_code: null}
-  - {name: cotton, faostat_item_code: null}
-# Codes are deliberately unresolved until verified against the current FAOSTAT item registry.
+  - {name: wheat, faostat_item_code: 15, faostat_item_name: "Wheat"}
+  - {name: rice, faostat_item_code: 27, faostat_item_name: "Rice"}
+  - {name: maize, faostat_item_code: 56, faostat_item_name: "Maize (corn)"}
+  - {name: soybean, faostat_item_code: 236, faostat_item_name: "Soya beans"}
+  - {name: sugarcane, faostat_item_code: 156, faostat_item_name: "Sugar cane"}
+  - {name: cotton, faostat_item_code: 328, faostat_item_name: "Seed cotton, unginned"}
+# Item codes verified against data/raw/FAOSTAT-Production-Crops-Livestock-Normalized.zip on 2026-11-25.
