@@ -5,3 +5,47 @@ spi_scales: [1, 3, 6, 12]
 fdr_q: 0.05
 forecast_horizons: [1, 3, 6, 12]
 models: [naive, seasonal_naive, sarima, sarimax, var]
+
+eda:
+  dpi: 300
+  min_stl_months: 36
+  stl_period: 12
+  rainfall_seasons:
+    Kharif: [6, 7, 8, 9]
+    Rabi: [12, 1, 2, 3]
+  preceding_enso_months:
+    Kharif: [2, 3, 4, 5]
+    Rabi: [6, 7, 8, 9]
+  correlation_min_periods: 24
+  spi_display_range: 2.5
+  drought_spi_threshold: -1.0
+  heatmap_tick_months: 60
+  commodity_index_base: ["2010-01", "2010-12"]
+  monthly_variables: [roni, oni, nino34, rainfall_mm, spi_3, food_cpi_index, food_cpi_yoy_pct, food_cpi_sa_mom_pct, pkr_per_usd, policy_rate_pct, wheat_usd_mt, rice_usd_mt, maize_usd_mt, soybeans_usd_mt, sugar_usd_kg, brent_oil_usd_bbl]
+  annual_variables: [value, yield_anom_pct, pakistan_annual_rain_mm, pakistan_mean_spi_12, annual_mean_roni]
+  commodity_variables: [wheat_usd_mt, rice_usd_mt, maize_usd_mt, soybeans_usd_mt, sugar_usd_kg, brent_oil_usd_bbl]
+  stl_series:
+    - {name: "Pakistan food CPI YoY inflation", column: food_cpi_yoy_pct, unit: "% YoY", source_key: food_cpi}
+    - {name: "Pakistan national rainfall", column: rainfall_mm, unit: "mm/month", source_key: rainfall}
+  correlation_variables: [roni, oni, nino34, rainfall_mm, spi_3, food_cpi_yoy_pct, pkr_per_usd_yoy_pct, policy_rate_pct, wheat_yoy_pct, rice_yoy_pct, brent_oil_yoy_pct]
+  region_order: [Pakistan, Punjab, Sindh, Balochistan, Khyber_Pakhtunkhwa, Gilgit_Baltistan, Azad_Kashmir, Islamabad]
+  outlier_review:
+    monthly_variables: [food_cpi_yoy_pct, rain_anom_mm, spi_3, pkr_per_usd_yoy_pct, roni, policy_rate_pct]
+    annual_variables: [yield_anom_pct]
+    notes:
+      food_cpi_yoy_pct: "Extrema are retained; food_cpi_source records the WB/PBS source boundary."
+      rain_anom_mm: "Extrema are retained; 2022-08 is a configured flood-event month and is marked in the CPI timeline."
+      spi_3: "Standardized values within [-4, 4] are retained; no winsorization or clipping is applied."
+      pkr_per_usd_yoy_pct: "Derived from the official SBP monthly-average exchange-rate series without smoothing or interpolation."
+      roni: "ENSO index extrema are retained as observed; phase classification follows the configured threshold and persistence rule."
+      policy_rate_pct: "Monthly state uses the last announced SBP target rate; policy_rate_changed identifies decision months."
+      yield_anom_pct: "Calculated against the strictly prior five-year yield baseline; undefined leading years remain missing."
+  source_notes:
+    enso: "NOAA CPC RONI, ONI; HadSST4 Niño 3.4"
+    rainfall: "DWD GPCC Precipitation Analysis Monthly v2025, 0.5-degree grid; monthly values end 2026-08"
+    food_cpi: "World Bank monthly inflation database through 2025-03; PBS Monthly Reviews from 2025-04 through 2026-10"
+    commodities: "World Bank Commodity Markets Pink Sheet"
+    crops: "FAOSTAT Crops and livestock products, annual"
+    policy: "State Bank of Pakistan policy target-rate series"
+  flood_event_months: ["2010-08", "2022-08", "2025-08"]
+  figure_ids: [F-EDA-01, F-EDA-02, F-EDA-03, F-EDA-04, F-EDA-05, F-EDA-06, F-EDA-07, F-EDA-08, F-EDA-09, F-EDA-10]

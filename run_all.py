@@ -25,7 +25,7 @@ STAGES = [
     "s11_story_assets",
     "s12_build_report",
 ]
-ACTIVE_STAGES = {"s01_ingest", "s02_clean_align", "s03_features"}
+ACTIVE_STAGES = {"s01_ingest", "s02_clean_align", "s03_features", "s04_eda"}
 
 
 def main() -> int:

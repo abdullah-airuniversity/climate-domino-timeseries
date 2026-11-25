@@ -1,4 +1,4 @@
-.PHONY: test data features analysis models report app all
+.PHONY: test data features eda analysis models report app all
 ifeq ($(OS),Windows_NT)
 PYTHON ?= .venv/Scripts/python.exe
 else
@@ -10,6 +10,8 @@ data:
 	$(PYTHON) run_all.py --through s02_clean_align
 features:
 	$(PYTHON) run_all.py --through s03_features
+eda:
+	$(PYTHON) scripts/05_run_eda.py
 analysis:
 	$(PYTHON) run_all.py --through s08_global_module
 models:

@@ -120,3 +120,11 @@
 - Fixes made: registered H1–H11, including the Pakistan priority chain, controls and forecast leakage constraints, regional/global comparisons, structural breaks, multiple-testing families, and supplementary lunar replication.
 - Results boundary: no confirmatory association, causality/precedence, or forecast hypothesis tests have been run; this gate only establishes the pre-analysis registration.
 - Result: **PASSED (Gate 3)**. Phase 4 remains unstarted.
+
+## Phase 4: EDA and decomposition (2026-11-26)
+- Plan: summarize and visualize the validated monthly and annual datasets; inspect configured extrema; compute seasonal ENSO composites descriptively; produce STL decompositions without imputing gaps; register every EDA table and figure.
+- Checks run: `D:\climate-domino\.venv\Scripts\python.exe -m pytest -q -p no:cacheprovider` (PASS: 21 passed, 2 existing warnings); `D:\climate-domino\.venv\Scripts\python.exe run_all.py --dry-run` (PASS: all 13 stages listed in order); `D:\climate-domino\.venv\Scripts\python.exe run_all.py --through s04_eda` (PASS: prerequisites and EDA stage verified/skipped from current input fingerprints); `git diff --check` (PASS); figure outputs and metadata visually inspected.
+- Outputs: six EDA tables (`T-EDA-01`–`T-EDA-06`) and ten 300-dpi figures (`F-EDA-01`–`F-EDA-10`) registered in `results/registry.json`. Includes unit/frequency-aware summaries, rainfall season profiles and SPI heatmap, preceding-season RONI composites for Pakistan Kharif/Rabi, descriptive correlations, extremum review, and STL decompositions for food-CPI inflation and rainfall.
+- Descriptive observations only: Pakistan rainfall-anomaly and SPI-3 maxima occur in configured flood month 2022-08; maximum observed Pakistan food-CPI YoY in the analyzed panel is 48.65% in 2023-05. These checks flag observations for review and do not establish climate effects.
+- Fixes: corrected the data dictionary's SPI range to include the observed maximum (3.719); added EDA configuration, source/takeaway figure notes, registry fingerprint invalidation, reproducible tables/figures, and tests for decomposition gaps and output contracts.
+- Result: **PASSED (Gate 4)**. Two pre-existing runtime warnings remain (NumPy binary compatibility and rasterio affine deprecation). Phase 5 is unstarted; no confirmatory association or Granger tests have been run.

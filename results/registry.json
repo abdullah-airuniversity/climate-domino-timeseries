@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "stage_fingerprints": {
+    "s04_eda": "801dfc1d4cfeedd127695bb34519da5a797bc77927d77fd8778625317adcd4aa"
+  },
+  "results": {
+    "T-EDA-01": {
+      "id": "T-EDA-01",
+      "kind": "table",
+      "payload": "results/tables/eda_summary_statistics.csv",
+      "stage": "s04_eda",
+      "params": {
+        "description": "Descriptive statistics by frequency; annual crop values grouped by area, crop, and element."
+      },
+      "n": 43,
+      "period": {
+        "start": "1961",
+        "end": "2026-10-01"
+      }
+    },
+    "T-EDA-02": {
+      "id": "T-EDA-02",
+      "kind": "table",
+      "payload": "results/tables/rainfall_monthly_profile.csv",
+      "stage": "s04_eda",
+      "params": {
+        "description": "Regional calendar-month rainfall summaries."
+      },
+      "n": 96,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-08-01"
+      }
+    },
+    "T-EDA-03": {
+      "id": "T-EDA-03",
+      "kind": "table",
+      "payload": "results/tables/enso_seasonal_composites.csv",
+      "stage": "s04_eda",
+      "params": {
+        "description": "Descriptive seasonal rainfall anomaly composites by preceding-season RONI phase."
+      },
+      "n": 48,
+      "period": {
+        "start": "1981",
+        "end": "2026"
+      }
+    },
+    "T-EDA-04": {
+      "id": "T-EDA-04",
+      "kind": "table",
+      "payload": "results/tables/monthly_correlations.csv",
+      "stage": "s04_eda",
+      "params": {
+        "description": "Pairwise-complete monthly Pearson correlation matrix; descriptive only."
+      },
+      "n": 11,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "T-EDA-05": {
+      "id": "T-EDA-05",
+      "kind": "table",
+      "payload": "results/tables/stl_decompositions.csv",
+      "stage": "s04_eda",
+      "params": {
+        "description": "STL components for configured monthly series."
+      },
+      "n": 756,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "F-EDA-01": {
+      "id": "F-EDA-01",
+      "kind": "figure",
+      "payload": "results/figures/F-EDA-01.png",
+      "stage": "s04_eda",
+      "params": {
+        "series": "roni",
+        "source_note": "NOAA CPC RONI, ONI; HadSST4 Niño 3.4",
+        "takeaway": "RONI spans 1981-01 to 2026-09; shading distinguishes positive and negative monthly departures.",
+        "dpi": 300
+      },
+      "n": 549,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-09-01"
+      }
+    },
+    "F-EDA-02": {
+      "id": "F-EDA-02",
+      "kind": "figure",
+      "payload": "results/figures/F-EDA-02.png",
+      "stage": "s04_eda",
+      "params": {
+        "regions": [
+          "Pakistan",
+          "Punjab",
+          "Sindh",
+          "Balochistan",
+          "Khyber_Pakhtunkhwa",
+          "Gilgit_Baltistan",
+          "Azad_Kashmir",
+          "Islamabad"
+        ],
+        "source_note": "DWD GPCC Precipitation Analysis Monthly v2025, 0.5-degree grid; monthly values end 2026-08",
+        "takeaway": "In the GPCC sample, Pakistan's highest calendar-month mean rainfall is in Jul.",
+        "dpi": 300
+      },
+      "n": 96,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-08-01"
+      }
+    },
+    "F-EDA-03": {
+      "id": "F-EDA-03",
+      "kind": "figure",
+      "payload": "results/figures/F-EDA-03.png",
+      "stage": "s04_eda",
+      "params": {
+        "variable": "spi_3",
+        "source_note": "DWD GPCC Precipitation Analysis Monthly v2025, 0.5-degree grid; monthly values end 2026-08",
+        "takeaway": "The national SPI-3 series contains 88 observed months at or below -1; colors show regional timing.",
+        "dpi": 300
+      },
+      "n": 4384,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-08-01"
+      }
+    },
+    "F-EDA-04": {
+      "id": "F-EDA-04",
+      "kind": "figure",
+      "payload": "results/figures/F-EDA-04.png",
+      "stage": "s04_eda",
+      "params": {
+        "season_definitions": {
+          "Kharif": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "Rabi": [
+            12,
+            1,
+            2,
+            3
+          ]
+        },
+        "source_note": "DWD GPCC Precipitation Analysis Monthly v2025, 0.5-degree grid; monthly values end 2026-08; NOAA CPC RONI, ONI; HadSST4 Niño 3.4",
+        "takeaway": "Largest absolute composite is Rabi/La_Nina (-25.4 mm; n=11 seasons).",
+        "dpi": 300
+      },
+      "n": 48,
+      "period": {
+        "start": "1981",
+        "end": "2026"
+      }
+    },
+    "F-EDA-05": {
+      "id": "F-EDA-05",
+      "kind": "figure",
+      "payload": "results/figures/F-EDA-05.png",
+      "stage": "s04_eda",
+      "params": {
+        "series": "food_cpi_yoy_pct",
+        "source_note": "World Bank monthly inflation database through 2025-03; PBS Monthly Reviews from 2025-04 through 2026-10",
+        "takeaway": "The spliced food-CPI YoY series covers 2009-07–2026-10; source transition is documented in the panel; dotted lines mark 2010, 2022, and 2025 flood years.",
+        "dpi": 300
+      },
+      "n": 208,
+      "period": {
+        "start": "2009-07-01",
+        "end": "2026-10-01"
+      }
+    },
+    "F-EDA-06": {
+      "id": "F-EDA-06",
+      "kind": "figure",
+      "payload": "results/figures/F-EDA-06.png",
+      "stage": "s04_eda",
+      "params": {
+        "base_period": [
+          "2010-01",
+          "2010-12"
+        ],
+        "source_note": "World Bank Commodity Markets Pink Sheet",
+        "takeaway": "Indices use each commodity's mean price in 2010-01–2010-12; brent_oil_usd_bbl has the highest latest index among plotted series.",
+        "dpi": 300
+      },
+      "n": 550,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "F-EDA-07": {
+      "id": "F-EDA-07",
+      "kind": "figure",
+      "payload": "results/figures/F-EDA-07.png",
+      "stage": "s04_eda",
+      "params": {
+        "country": "Pakistan",
+        "element": "Yield",
+        "source_note": "FAOSTAT Crops and livestock products, annual",
+        "takeaway": "Annual crop series span 1961–2024; anomalies use the strictly trailing five-year yield baseline.",
+        "dpi": 300
+      },
+      "n": 768,
+      "period": {
+        "start": "1961",
+        "end": "2024"
+      }
+    },
+    "F-EDA-08": {
+      "id": "F-EDA-08",
+      "kind": "figure",
+      "payload": "results/figures/F-EDA-08.png",
+      "stage": "s04_eda",
+      "params": {
+        "variables": [
+          "roni",
+          "oni",
+          "nino34",
+          "rainfall_mm",
+          "spi_3",
+          "food_cpi_yoy_pct",
+          "pkr_per_usd_yoy_pct",
+          "policy_rate_pct",
+          "wheat_yoy_pct",
+          "rice_yoy_pct",
+          "brent_oil_yoy_pct"
+        ],
+        "source_note": "Sources: NOAA CPC RONI, ONI; HadSST4 Niño 3.4; DWD GPCC Precipitation Analysis Monthly v2025, 0.5-degree grid; monthly values end 2026-08; World Bank monthly inflation database through 2025-03; PBS Monthly Reviews from 2025-04 through 2026-10; World Bank Commodity Markets Pink Sheet; FAOSTAT Crops and livestock products, annual; State Bank of Pakistan policy target-rate series",
+        "takeaway": "Largest absolute pairwise correlation is oni vs nino34 (r=0.99); this is descriptive, not causal evidence.",
+        "dpi": 300
+      },
+      "n": 136,
+      "period": {
+        "start": "2015-05-01",
+        "end": "2026-08-01"
+      }
+    },
+    "F-EDA-09": {
+      "id": "F-EDA-09",
+      "kind": "figure",
+      "payload": "results/figures/F-EDA-09.png",
+      "stage": "s04_eda",
+      "params": {
+        "series": "food_cpi_yoy_pct",
+        "period": 12,
+        "source_note": "World Bank monthly inflation database through 2025-03; PBS Monthly Reviews from 2025-04 through 2026-10",
+        "takeaway": "STL separates trend, repeating 12-month seasonality, and remainder over 2009-07–2026-10; components are descriptive.",
+        "dpi": 300
+      },
+      "n": 208,
+      "period": {
+        "start": "2009-07-01",
+        "end": "2026-10-01"
+      }
+    },
+    "F-EDA-10": {
+      "id": "F-EDA-10",
+      "kind": "figure",
+      "payload": "results/figures/F-EDA-10.png",
+      "stage": "s04_eda",
+      "params": {
+        "series": "rainfall_mm",
+        "period": 12,
+        "source_note": "DWD GPCC Precipitation Analysis Monthly v2025, 0.5-degree grid; monthly values end 2026-08",
+        "takeaway": "STL separates trend, repeating 12-month seasonality, and remainder over 1981-01–2026-08; components are descriptive.",
+        "dpi": 300
+      },
+      "n": 548,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-08-01"
+      }
+    },
+    "T-EDA-06": {
+      "id": "T-EDA-06",
+      "kind": "table",
+      "payload": "results/tables/eda_extreme_observations.csv",
+      "stage": "s04_eda",
+      "params": {
+        "description": "Unmodified monthly/annual extrema with source-context review notes."
+      },
+      "n": 36,
+      "period": {
+        "start": "1961",
+        "end": "2026-10-01"
+      }
+    }
+  }
+}

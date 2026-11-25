@@ -2,7 +2,7 @@
 
 This document provides the canonical schema, source attribution, definition, units, valid ranges, missingness documentation, and leakage-prevention guarantees for the project's processed datasets.
 
-Last updated: 2026-11-25 (column definitions and missing-cell counts cross-checked against all processed Parquet artifacts).
+Last updated: 2026-11-25 (column definitions/missingness cross-checked; SPI display range updated after Phase 4 extremum review).
 
 ---
 
@@ -63,7 +63,7 @@ Last updated: 2026-11-25 (column definitions and missing-cell counts cross-check
 | `rain_anom_mm` | `float64` | mm departure | `[-150.0, 200.0]` | 2 (0.4%) | Monthly rainfall anomaly relative to 1981–2010 climatology. |
 | `rain_anom_pct` | `float64` | % departure | `[-100.0, 400.0]` | 2 (0.4%) | Monthly percentage departure from climatology. |
 | `rain_infill_anom_mm` | `float64` | mm departure | `[-150.0, 200.0]` | 2 (0.4%) | Infill rainfall departure from 1981–2010 infill climatology. |
-| `spi_1`, `spi_3`, `spi_6`, `spi_12` | `float64` | Standard deviations | `[-3.5, 3.5]` | 2, 4, 7, 13 | WMO-GWP Standardized Precipitation Index fitted with two-parameter Thom Gamma distribution over 1981–2010 base period. Initial months missing due to rolling window burn-in. |
+| `spi_1`, `spi_3`, `spi_6`, `spi_12` | `float64` | Standard deviations | `[-4.0, 4.0]` | 2, 4, 7, 13 | WMO-GWP Standardized Precipitation Index fitted with two-parameter Thom Gamma distribution over 1981–2010 base period. Initial months missing due to rolling window burn-in. |
 | `rain_mm_punjab` | `float64` | mm / month | ≥ 0 | 2 (0.4%) | Monthly area-weighted rainfall for Punjab province (GPCC v2025 0.5°). |
 | `rain_mm_sindh` | `float64` | mm / month | ≥ 0 | 2 (0.4%) | Monthly area-weighted rainfall for Sindh province (GPCC v2025 0.5°). |
 | `rain_mm_balochistan` | `float64` | mm / month | ≥ 0 | 2 (0.4%) | Monthly area-weighted rainfall for Balochistan province (GPCC v2025 0.5°). |
@@ -71,13 +71,13 @@ Last updated: 2026-11-25 (column definitions and missing-cell counts cross-check
 | `rain_mm_gilgit_baltistan` | `float64` | mm / month | ≥ 0 | 2 (0.4%) | Monthly area-weighted rainfall for Gilgit-Baltistan territory (GPCC v2025 0.5°). |
 | `rain_mm_azad_kashmir` | `float64` | mm / month | ≥ 0 | 2 (0.4%) | Monthly area-weighted rainfall for Azad Kashmir territory (GPCC v2025 0.5°). |
 | `rain_mm_islamabad` | `float64` | mm / month | ≥ 0 | 2 (0.4%) | Monthly area-weighted rainfall for Islamabad Capital Territory (GPCC v2025 0.5°). |
-| `spi_3_punjab` | `float64` | Standard deviations | `[-3.5, 3.5]` | 4 (0.7%) | 3-month SPI for Punjab province, fitted over 1981–2010 base period. |
-| `spi_3_sindh` | `float64` | Standard deviations | `[-3.5, 3.5]` | 4 (0.7%) | 3-month SPI for Sindh province, fitted over 1981–2010 base period. |
-| `spi_3_balochistan` | `float64` | Standard deviations | `[-3.5, 3.5]` | 4 (0.7%) | 3-month SPI for Balochistan province, fitted over 1981–2010 base period. |
-| `spi_3_khyber_pakhtunkhwa` | `float64` | Standard deviations | `[-3.5, 3.5]` | 4 (0.7%) | 3-month SPI for Khyber Pakhtunkhwa province, fitted over 1981–2010 base period. |
-| `spi_3_gilgit_baltistan` | `float64` | Standard deviations | `[-3.5, 3.5]` | 4 (0.7%) | 3-month SPI for Gilgit-Baltistan territory, fitted over 1981–2010 base period. |
-| `spi_3_azad_kashmir` | `float64` | Standard deviations | `[-3.5, 3.5]` | 4 (0.7%) | 3-month SPI for Azad Kashmir territory, fitted over 1981–2010 base period. |
-| `spi_3_islamabad` | `float64` | Standard deviations | `[-3.5, 3.5]` | 4 (0.7%) | 3-month SPI for Islamabad Capital Territory, fitted over 1981–2010 base period. |
+| `spi_3_punjab` | `float64` | Standard deviations | `[-4.0, 4.0]` | 4 (0.7%) | 3-month SPI for Punjab province, fitted over 1981–2010 base period. |
+| `spi_3_sindh` | `float64` | Standard deviations | `[-4.0, 4.0]` | 4 (0.7%) | 3-month SPI for Sindh province, fitted over 1981–2010 base period. |
+| `spi_3_balochistan` | `float64` | Standard deviations | `[-4.0, 4.0]` | 4 (0.7%) | 3-month SPI for Balochistan province, fitted over 1981–2010 base period. |
+| `spi_3_khyber_pakhtunkhwa` | `float64` | Standard deviations | `[-4.0, 4.0]` | 4 (0.7%) | 3-month SPI for Khyber Pakhtunkhwa province, fitted over 1981–2010 base period. |
+| `spi_3_gilgit_baltistan` | `float64` | Standard deviations | `[-4.0, 4.0]` | 4 (0.7%) | 3-month SPI for Gilgit-Baltistan territory, fitted over 1981–2010 base period. |
+| `spi_3_azad_kashmir` | `float64` | Standard deviations | `[-4.0, 4.0]` | 4 (0.7%) | 3-month SPI for Azad Kashmir territory, fitted over 1981–2010 base period. |
+| `spi_3_islamabad` | `float64` | Standard deviations | `[-4.0, 4.0]` | 4 (0.7%) | 3-month SPI for Islamabad Capital Territory, fitted over 1981–2010 base period. |
 | `flood_dummy` | `float64` | Indicator | `0.0`, `1.0` | 504 (91.6%) | Monthly indicator for major historical flood events: `1.0` during August 2010, August 2022, and August 2025; `0.0` for all other August months; NaN outside monsoon flood event windows. |
 
 ---
