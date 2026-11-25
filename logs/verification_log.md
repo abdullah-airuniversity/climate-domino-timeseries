@@ -112,3 +112,11 @@
 - Checks run: focused Phase 2/3 tests initially exposed a test-helper assumption that all dictionary tables had six columns (FAIL); fixed the helper to identify the missingness field from each table header. Focused tests then passed (`6 passed`); final full suite passed (`17 passed, 2 warnings in 175.15s`). `run_all.py --dry-run` passed and listed all 13 stages. `git diff --check` passed.
 - Fixes made: data dictionary now lists all 19 fields and observed missing-cell counts for `pakistan_rainfall_spi_monthly.parquet`; tests compare each documented missing count against all three processed Parquet artifacts, enforce monthly cadence, and enforce unique annual keys. The 2 warnings are the existing NumPy binary-compatibility runtime warning and rasterio affine deprecation warning.
 - Result: **PASSED (Phase 2 follow-up gate)**.
+
+
+## Phase 3: preregistered hypotheses (2026-11-25)
+- Plan: register the project hypotheses, exact primary outcomes/tests, expected directions, lag windows, multiplicity families, and analysis exclusions before running confirmatory hypothesis analyses.
+- Checks run: `HYPOTHESES.md` committed first at `8e9fb7dce3017a97a9557dac0b121021f9bb05fc` (`gate-3: preregister analysis hypotheses`). The preregistration integrity test passed; the full suite passed (`17 passed, 2 warnings in 175.15s`); ordered pipeline dry-run passed.
+- Fixes made: registered H1–H11, including the Pakistan priority chain, controls and forecast leakage constraints, regional/global comparisons, structural breaks, multiple-testing families, and supplementary lunar replication.
+- Results boundary: no confirmatory association, causality/precedence, or forecast hypothesis tests have been run; this gate only establishes the pre-analysis registration.
+- Result: **PASSED (Gate 3)**. Phase 4 remains unstarted.
