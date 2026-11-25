@@ -3,8 +3,8 @@
 | Phase | Status | Gate note |
 |---|---|---|
 | 0 Setup and literature | passed | 13 verified sources recorded; skeleton tests and ordered dry-run pass; gate-N commit recorded in Git. |
-| 1 Data acquisition and manifest | not started | Starts only after Gate 0. |
-| 2 Cleaning, alignment, features | not started |  |
+| 1 Data acquisition and manifest | passed | GPCC v2025 0.5° rainfall (`1981-01`–`2026-08`, 29 `.nc.gz` + MD5 sidecars) acquired and verified; 184 CHIRPS v3 windows preserved separately. Official PBS monthly reviews and `pakistan_monthly_food_cpi.csv` (`2025-04`–`2026-10`, Base `2015-16=100`) validated against source files and World Bank `2025-03` boundary. Scope decisions logged in `DECISIONS.md`; `data/MANIFEST.md` regenerated; `pytest` and `run_all.py --dry-run` pass. |
+| 2 Cleaning, alignment, features | passed | `s02_clean_align` and `s03_features` built all 6 interim tables and the required Gate 2 Parquet master files (`data/processed/monthly_master.parquet` [550 rows, 74 columns] and `data/processed/annual_master.parquet` [768 rows]). Canonical data dictionary at `docs/DATA_DICTIONARY.md` documents every column and missing count for the monthly, annual, and regional rainfall/SPI Parquet artifacts; automated checks compare those counts with the files, verify monthly cadence and annual keys, and check the causal crop baseline. Full suite: 17 passed (2 existing warnings); ordered dry-run passes. Phase 3 preregistration is being verified. |
 | 3 Pre-registered hypotheses | not started | Must be committed before tests. |
 | 4 EDA and decomposition | not started |  |
 | 5 Stationarity, lag and association analysis | not started |  |

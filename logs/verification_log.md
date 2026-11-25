@@ -11,3 +11,104 @@
 - Fixes made: installed GNU Make 4.4.1 under the current user profile; disabled pytest's optional cache provider in the Makefile to avoid an unwritable cache warning; documented GNU Make prerequisite.
 - Remaining issues: no Phase 0 blockers. Data-dependent stages remain gated until Phase 1 onward.
 - Result: PASSED.
+
+## Phase 1: data acquisition and manifest
+- Plan: acquire and inventory source datasets, create source-specific parsers/contracts, verify period/shape/known episodes, and record blocked sources before any feature engineering.
+- Checks run: parser smoke checks on NOAA RONI/ONI/monthly Niño 3.4, World Bank Pink Sheet and inflation workbook, PBS CPI chart and Oct 2026 item-price workbook, and FAOSTAT normalized crops; NetCDF schema/date inspection for Met Office HadSST4; `make test` (PASS, 6 tests); raw-file SHA-256 manifest generation.
+- Fixes made: corrected PBS repeated-URL handling (the Feb 2024 archive pointer resolves to a PDF labeled March 2024); removed the false February duplicate after verifying its bytes matched March; fixed gzip magic validation; added a monthly HadSST4 Niño 3.4 area-mean parser; retained explicit missing observations in World Bank inflation data; corrected the Pink Sheet column-name contract test; changed Makefile targets to use the project virtual environment on Windows/macOS/Linux after the first test attempt selected a system Python without xarray.
+- Results from source checks: RONI/ONI cover Jan 1950–Sep 2026; NOAA detrended Niño 3.4 covers Dec 1949–Oct 2026; Pink Sheet covers Jan 1960–Oct 2026 (802 months, 71 series); PBS chart covers Feb 2024–Oct 2026 (33 months); World Bank inflation monthly sheets end Mar 2025; FAOSTAT normalized crop table covers 1961–2024 (4,209,110 rows); HadSST4 proxy covers Jan 1850–Oct 2026 with 216 missing regional months retained.
+- Remaining issues/blockers: CHIRPS v3 regional extraction has not been obtained; SBP series download is blocked by portal/API access in this environment; PBS archive index has nine missing/misassigned months (one duplicate URL plus eight HTTP 404s). Exact file contracts and URLs are in `DATA_BLOCKERS.md`. These prevent Gate 1, so no Phase 2 work began. A NetCDF extension emitted one binary-compatibility RuntimeWarning during pytest although all tests passed; it did not reproduce with RuntimeWarning treated as an error and needs environment review.
+- Result: BLOCKED. No Phase 1 commit made because its gate did not pass.
+
+## Phase 1: continued acquisition after user supplied files
+- Checks run: focused Phase 1 source suite `pytest -q tests/test_phase1_sources.py` (PASS, 6 tests); parsed user-supplied SBP EasyData CSV and confirmed 194 event-date observations over three separate rate series, with Policy Target Rate records spanning 2015-05-25–2026-10-26; parsed user-supplied PBS February 2025 monthly SPI annex PDF and confirmed the month/title and 51 item rows; parsed official SBP FX workbook (838 monthly observations, 1957-01–2026-10); cross-checked its latest 70 monthly values against a third-party SBP-attributed copy (within rounding tolerance); loaded PBS-derived public repository inventory and checked monthly city-item coverage; regenerated raw SHA-256 manifest.
+- Fixes made: added source-specific manifest entries for user files, official SBP FX, boundary archive and secondary-host validation files; distinguished policy decision dates from monthly frequency; updated blockers to accurately mark the acquired rate and FX data and the unacquired primary CPI series; removed an incomplete CHIRPS raster request artifact.
+- Recovery checks: PBS alternative indexed path for December 2022 returned HTTP 404 on 2026-11-25. Public PBS-transcription repository lists the same broken source URLs and its monthly extracted item-price records cover 2025-07–2026-06 only; it does not recover missing months. No mirror values were substituted. The PBS February 2025 file user supplied matches the archive's expected month but does not fill the gaps.
+- Remaining issues/blockers: official CHIRPS v3 regional monthly table is still not obtained; primary monthly Pakistan food CPI is incomplete beyond World Bank Mar 2025 and secondary hosted records are explicitly segregated; nine PBS item-price annexure months remain missing/misassigned. Direct pytest emitted a NumPy binary-compatibility RuntimeWarning on HadSST import and a pytest cache permission warning; all 6 tests passed. Phase 1 gate remains BLOCKED and no Phase 2 work began.
+- Follow-up checks: `make test` (PASS, 9 tests; one NumPy binary-compatibility RuntimeWarning remains); `python run_all.py --dry-run` (PASS, all 13 stages in order); explicit Phase 1 missing-input contract test (PASS: reports required CHIRPS file and columns). First run of the new test failed only because its assertion assumed POSIX path separators; changed it to assert the portable filename and reran successfully. Manifest now records acquisition date, source, license note, units/frequency, date coverage, row/missingness, known quirks and raw SHA-256 for each raw file.
+
+## Phase 1: official CHIRPS v3 regional extraction resumed
+- Plan: use official monthly CHIRPS v3 COG HTTP range reads, retain lossless source-grid Pakistan windows in `data/raw/chirps_v3_pakistan/`, and compute Natural Earth area-weighted regional means only after acquisition.
+- Checks run: HEAD checks for 1981-01, 2000-01, 2022-07, 2026-10 COG URLs (all HTTP 200); WMS-versus-COG pixel comparison on 2026-10 (WMS output was not value-equivalent and was rejected); COG cutout smoke acquisition for 1981-01 and 2026-10 (PASS, each 326×270); Pakistan/Natural Earth aggregate contract test (PASS, 8 regions, nonnegative rainfall, no missing grid pixels in the two tested months); targeted CHIRPS tests (2 PASS).
+- Fixes made: replaced the obsolete manual CSV blocker with an official COG source URL template, added Pakistan boundary configuration, pinned rasterio/shapely/pyshp dependencies, added lossless COG-window downloader and Natural Earth area-weighted aggregation, and added an explicit raw-file gate.
+- Remaining issues/blockers: only two of the 550 configured monthly Pakistan windows are currently acquired; full archive download is underway. Nine PBS annexure gaps remain, as does a primary monthly Pakistan food-CPI series beyond the World Bank March 2025 endpoint. No Phase 2 work has started.
+- Result: IN PROGRESS; Gate 1 not passed.
+- Result: BLOCKED. No Phase 1 commit made because its gate did not pass.
+
+## Phase 1: archive recovery and full-suite recheck (2026-11-25)
+- Checks run: `make test` (PASS, 10 tests; the existing NumPy binary-compatibility warning remains); `python run_all.py --dry-run` (PASS, all 13 stages in order); CHIRPS archive count check (123 of 550 configured windows present at the check); Wayback PDF-mimetype recovery check for seven archive links (no PDF snapshots; HTTP-200 captures were HTML soft-error pages).
+- Fixes made: documented archive-recovery evidence and the live CHIRPS count in `DATA_BLOCKERS.md`.
+- Remaining issues/blockers: CHIRPS acquisition is still running; primary monthly Pakistan food CPI beyond the World Bank March 2025 endpoint is not acquired; nine PBS CPI item-price annexure months remain unresolved. No Phase 2 work started.
+- Result: IN PROGRESS; Gate 1 not passed.
+
+## Phase 1: resilient CHIRPS resume and additional PBS recovery (2026-11-25)
+- Checks run: validated all 183 saved CHIRPS TIFFs after interrupting the slow two-worker run (PASS: dimensions, EPSG:4326, one band, readable); resumed at six workers, observed no throughput improvement and stopped it; resumed at two workers. Latest archive count at this log update: 184/550. Focused CHIRPS tests (PASS, 2); AST syntax checks for the revised downloader and ingest stage (PASS); `git diff --check` (PASS apart from the expected CRLF conversion notice for the edited Markdown file).
+- Fixes made: downloader now validates existing windows before skipping, repairs invalid partial files, rejects nonpositive worker counts, and includes month/source context in failures; ingest stage now wraps acquisition exceptions with the month and URL. A direct `py_compile` attempt could not create `__pycache__` in the restricted scripts folder; equivalent AST syntax checks passed without writing files.
+- Recovery: official PBS alternate December 2022 monthly-review PDF URL was directly requested and returned HTTP 404 HTML; search-index text was not ingested as data. PBS annexure holes remain unresolved.
+- Remaining issues/blockers at that checkpoint: CHIRPS official COG server was slow; primary monthly Pakistan food CPI beyond World Bank Mar 2025 and nine annexure months remain unresolved. The later source-timeout checkpoint below records the final safe stop. Phase 2 remains unstarted.
+- Result at that checkpoint: IN PROGRESS; Gate 1 not passed.
+
+## Phase 1: official source timeout and safe stop (2026-11-25)
+- Checks run: direct official-host connectivity probe for the next COG (`.../chirps-v3.0.1996.03.cog`) timed out after 21 seconds with no TCP connection; local integrity scan passed for all 184 downloaded GeoTIFFs; regenerated `data/MANIFEST.md` and confirmed 184 CHIRPS rows; full suite earlier passed 10 tests and focused CHIRPS tests passed 2 tests.
+- Fixes made: stopped the stalled downloader without deleting raw files; manifest now includes each of the 184 acquired monthly windows; documented exact source timeout and safe resume behavior.
+- Remaining issues/blockers: 366 CHIRPS monthly windows not acquired because the official host is unreachable from this environment; PBS primary food CPI extension and nine annexure-month gaps remain. No Phase 2 work started.
+- Result: BLOCKED; Gate 1 not passed.
+- Gate recheck: `make test` (PASS, 10 tests; one existing NumPy binary-compatibility warning); `python run_all.py --dry-run` (PASS, all 13 stages in order); `git diff --check` (PASS with a line-ending conversion notice only).
+
+## Phase 1: user-provided recovery scripts run (2026-11-25)
+- Checks run: syntax/import checks passed for both root scripts; `download_chirps.py --test` attempted only 1996-03 and failed to connect to `data.chc.ucsb.edu`, saved no raster, and wrote the exact URL/error to `data/raw/chirps_v3_pakistan/chirps_log.csv`; `download_pbs.py` scanned 565 official document links, verified month text and saved the Jan/Feb 2023 51-item PBS PDFs, while seven months remained NOT FOUND; raw manifest regenerated with 184 CHIRPS records and the two new PBS PDF records.
+- Fixes made: added source URLs, hashes, source coverage and terms notes for the two recovered PBS PDFs in `data/MANIFEST.md`; updated blockers to distinguish recovered months from the seven still absent.
+- Remaining issues/blockers: CHIRPS remains 184/550 due host connection timeout; seven PBS annexure months remain unavailable; official monthly Pakistan food CPI after World Bank Mar 2025 is still missing. No Phase 2 work started.
+- Result: BLOCKED; Gate 1 not passed.
+- Gate recheck after these downloads: `make test` (PASS, 10 tests; one NumPy binary-compatibility warning); `python run_all.py --dry-run` (PASS, all 13 stages in order); `git diff --check` (PASS with line-ending conversion notice only).
+
+## Phase 1: PBS monthly food CPI recovered; rainfall alternative evaluated (2026-11-25)
+- Checks run: local PBS food-CPI CSV contract (PASS: 38 rows, 19 monthly dates from 2025-04 to 2026-10, two series, no missing cells/duplicate date-series keys, all rows have official URLs and base year); 19 corresponding PBS review documents present. GPCC DWD archive connectivity and one-month prototype (PASS: 2026-08 monthly global 0.5° NetCDF; official MD5 matches; 720 × 360 cells; units mm/month; 933 finite values within Pakistan bounding window). GPCC data and sidecar added to raw manifest. CHIRPS host still timed out on a one-month test.
+- Fixes made: manifest generation now includes each PBS monthly review, the food-CPI extract, and GPCC prototype source URL, coverage, terms, and SHA256. Updated blocker and status notes to mark food-CPI extension recovered.
+- Decisions pending: GPCC v2025 is a promising official replacement for inaccessible CHIRPS v3, but adoption changes the proposal's rainfall product and resolution. Do not proceed to Phase 2 until this decision is written in `DECISIONS.md` and the replacement loader/coverage contract is verified. Seven historical PBS item-price annexure months remain unavailable.
+- Result: BLOCKED; Gate 1 not passed.
+- Verification recheck: `make test` (PASS, 10 tests; one NumPy binary-compatibility warning); `python run_all.py --dry-run` (PASS, all stages listed); `git diff --check` (PASS with line-ending notice only).
+
+
+## Phase 1: GPCC v2025 full acquisition, PBS food-CPI validation, and Gate 1 pass (2026-11-25)
+- Commands run:
+  - `D:\climate-domino\.venv\Scripts\python.exe D:\climate-domino\scripts\04_download_gpcc.py --workers 1` (PASS: 29 GPCC v2025 0.5° `.nc.gz` packages + 29 DWD MD5 sidecars covering `1981-01`–`2026-08`, `0.535 GiB`, all MD5 checksums verified).
+  - `D:\climate-domino\.venv\Scripts\python.exe D:\climate-domino\scripts\02_build_manifest.py` (PASS: regenerated `data/MANIFEST.md` with SHA-256 and metadata for all raw files including 29 GPCC archives + 29 MD5 sidecars, 19 PBS monthly reviews, `pakistan_monthly_food_cpi.csv`, and 184 preserved CHIRPS windows).
+  - `D:\climate-domino\.venv\Scripts\python.exe -m pytest -q -p no:cacheprovider` (PASS: `11 passed, 2 warnings in 141.89s`; covers `test_gpcc_ingest_gate_and_regional_contract` across all 548 months × 8 regions and `test_pbs_monthly_food_cpi_extension_and_wb_overlap` against all 19 `.pdf`/`.docx` source reviews and `WorldBank-Inflation-data.xlsx` `2025-03` = `278.34`).
+  - `D:\climate-domino\.venv\Scripts\python.exe D:\climate-domino\run_all.py --dry-run` (PASS: all 13 stages listed in order).
+- Fixes made:
+  - Configured `gpcc_v2025` in `configs/datasets.yaml`, implemented `src/climate_domino/data/sources/gpcc.py` (`precip` primary, `precip_infill` separate sensitivity field, `gauge`/`gauge_int` metadata preserved, Natural Earth `cos(lat)` area-weighted aggregation with `all_touched=True` fallback for Islamabad), and updated `pipelines/s01_ingest.py` to gate on GPCC v2025.
+  - Added reproducible PBS Monthly Review extraction (`extract_pbs_monthly_review_food_cpi`, `parse_pbs_monthly_food_cpi_csv`) in `src/climate_domino/data/sources/pbs.py` and fixed `.docx` Table 1 column indexing offset (`cells[2:]` weight column).
+  - Logged CHIRPS → GPCC source change (`2026-08` end date, `0.05°` → `0.5°` tradeoff) and omission of the 7 unavailable PBS item-price annexures (`2022-07`–`2022-12`, `2024-02`) in `DECISIONS.md` and `DATA_BLOCKERS.md`.
+- Remaining issues: 7 historical PBS item-price annexure PDFs (`2022-07`–`2022-12`, `2024-02`) remain unavailable on `www.pbs.gov.pk` and are omitted from item-level analysis per `DECISIONS.md`; CHIRPS `data.chc.ucsb.edu` remains unreachable (184 existing windows preserved separately).
+- Result: **PASSED (Gate 1)**. Phase 2 remains unstarted.
+
+## Phase 2: cleaning, alignment, and feature engineering (2026-11-25)
+- Commands run:
+  - `D:\climate-domino\.venv\Scripts\python.exe D:\climate-domino\run_all.py --through s03_features --force` (PASS: executed `s01_ingest`, `s02_clean_align`, and `s03_features` cleanly).
+  - `D:\climate-domino\.venv\Scripts\python.exe -m pytest -q -p no:cacheprovider` (PASS: `15 passed, 2 warnings in 107.31s`, including 4 new Phase 2 contract tests in `tests/test_phase2_features.py`).
+  - `D:\climate-domino\.venv\Scripts\python.exe D:\climate-domino\run_all.py --dry-run` (PASS: all 13 stages listed in order).
+- Outputs built:
+  - `data/interim/`: `gpcc_pakistan_monthly.csv` (`4,384` rows), `enso_monthly.csv` (`2,122` rows), `worldbank_commodities_monthly.csv` (`802` rows), `pakistan_macro_monthly.csv` (`838` rows, explicit `food_cpi_source` transition at `2025-04`, carry-forward `policy_rate_pct` from `2015-05`), `crops_annual.csv` (`2,304` rows, verified FAOSTAT item codes in `configs/crops.yaml`), `pakistan_floods_events.csv` (`46` rows).
+  - `data/processed/`: `pakistan_rainfall_spi_monthly.csv` (`4,384` rows; 1981–2010 anomalies + WMO-GWP Gamma `spi_1`, `spi_3`, `spi_6`, `spi_12`), `crops_annual_features.csv` (`768` rows; causal 5-year trailing `yield_anom_pct`), `pakistan_monthly_panel.csv` (`550` rows, `1981-01-01`–`2026-10-01`, `60` columns including ENSO regimes, deterministic `18.613`-yr lunar nodal phase, commodities, FX, food CPI MoM/YoY/SA, policy rate, and flood indicator).
+- Result: **PASSED (Gate 2)**. Phase 3 (pre-registered hypotheses) remains unstarted.
+
+## Phase 2: Parquet deliverables and Gate 2 compliance (2026-11-25)
+- Deliverables verified:
+  - Installed `pyarrow==26.0.1` and updated `pyproject.toml` and `requirements.txt`.
+  - Re-ran `s03_features` to generate the exact required Gate 2 Parquet master files:
+    - `data/processed/monthly_master.parquet` (`287,966` bytes, `550` monthly rows `1981-01-01`–`2026-10-01`, `74` columns: national & provincial rainfall/SPI, ENSO regimes, deterministic 18.613-yr lunar nodal phase, global commodities, SBP FX, food CPI MoM/YoY/SA with explicit `food_cpi_source`, carry-forward `policy_rate_pct`, and flood events).
+    - `data/processed/annual_master.parquet` (`27,713` bytes, `768` rows `1961`–`2024`: Pakistan & World crop production/yield/anomalies across 6 crops, joined with annual flood events, annual Pakistan rainfall totals, mean SPI-12, and mean annual RONI).
+    - `data/processed/pakistan_rainfall_spi_monthly.parquet` (`400,037` bytes, `4,384` rows: 1981–2010 anomalies + WMO-GWP Gamma `spi_1`, `spi_3`, `spi_6`, `spi_12` for all 8 regions).
+  - Cleaned up interim feature CSVs in `data/processed/` so only the declared Parquet deliverables reside there.
+- Tests & Checks run:
+  - `D:\climate-domino\.venv\Scripts\python.exe -m pytest -q -p no:cacheprovider` (PASS: `15 passed, 2 warnings in 89.07s`).
+  - `D:\climate-domino\.venv\Scripts\python.exe D:\climate-domino\run_all.py --dry-run` (PASS: all 13 stages in order).
+- Result: **PASSED (Gate 2)**. The Parquet gate-contract gap is fully resolved. Phase 3 remains unstarted.
+
+
+## Phase 2: missingness-contract completion (2026-11-25)
+- Plan: strengthen the Gate 2 checks so all processed Parquet columns, expected missingness, and index/key contracts are checked against the data dictionary and artifacts.
+- Checks run: focused Phase 2/3 tests initially exposed a test-helper assumption that all dictionary tables had six columns (FAIL); fixed the helper to identify the missingness field from each table header. Focused tests then passed (`6 passed`); final full suite passed (`17 passed, 2 warnings in 175.15s`). `run_all.py --dry-run` passed and listed all 13 stages. `git diff --check` passed.
+- Fixes made: data dictionary now lists all 19 fields and observed missing-cell counts for `pakistan_rainfall_spi_monthly.parquet`; tests compare each documented missing count against all three processed Parquet artifacts, enforce monthly cadence, and enforce unique annual keys. The 2 warnings are the existing NumPy binary-compatibility runtime warning and rasterio affine deprecation warning.
+- Result: **PASSED (Phase 2 follow-up gate)**.
