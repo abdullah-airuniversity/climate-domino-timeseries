@@ -222,3 +222,14 @@
 - Fixes made: updated `STORY_ID` from `R-STORY-01` to `S-STORY-01` (`kind = "scalar"`) in `pipelines/s11_story_assets.py` to satisfy `register_result` ID rules (`T-`, `F-`, `S-`).
 - Remaining limitations: narrative is strictly bounded to existing registered artifacts; Phase 12 (dashboard) and Phase 13 (report/final audit) remain unstarted.
 - Result: **PASSED (Gate 11).**
+
+## Phase 12: Streamlit dashboard (2026-11-26)
+- Plan: build a strictly read-only 7-page Streamlit + Plotly dashboard (`dashboard/app.py`, `dashboard/components/data_loader.py`, `dashboard/pages/p01_story.py`–`p07_global_map.py`) reading `results/registry.json` and `data/processed/` without importing `pipelines/`, `notebooks/`, or report internals, and failing gracefully if optional artifacts are absent.
+- Checks run:
+  - Visual browser verification (`http://localhost:8501` via `streamlit run dashboard/app.py --server.headless true`): all 7 sidebar pages (`1. Story`, `2. Explorer`, `3. Moon Clock`, `4. Domino Simulator`, `5. Forecast`, `6. Findings`, `7. Global Map`) rendered with 0 Streamlit errors or tracebacks.
+  - Headless `streamlit.testing.v1.AppTest` + AST boundary + missing-data tests (`tests/test_phase12_dashboard.py`): PASS (`4 passed`).
+  - Full `pytest -q -p no:cacheprovider`, `run_all.py --dry-run`, and `git diff --check`: PASS (49 passed).
+- Key features: (1) Interactive Explorer (`monthly_master.parquet`) with ENSO shading, flood lines, and SPI-3 drought markers; (2) Moon Clock (`T-LUN-02`–`04`, `T-LUN-06`) and Domino Simulator (`T-IRF-01`/`02`) with explicit model-based non-prediction warnings; (3) Forecast (`T-FCST-01`–`03`, `05`) always displaying naive and seasonal-naive baselines alongside SARIMA/SARIMAX, Findings (`S-STORY-01` + tables), and Global Map (`T-GLB-01`, `03`, `04`).
+- Fixes made: added `dashboard/pages/p06_findings.py` and package `__init__.py` files after initial collection error; moved the horizontal legend on Page 5 (`p05_forecast.py`) below the x-axis (`y=-0.18`) after visual browser check caught a title/legend overlap.
+- Remaining limitations: `Global Map` uses rectangular box centroids (`T-GLB-01`) rather than polygon choropleths; `Domino Simulator` scales linear VAR(6) IRFs whose underlying residual diagnostics reject (`T-VAR-02`). Phase 13 remains unstarted.
+- Result: **PASSED (Gate 12).**

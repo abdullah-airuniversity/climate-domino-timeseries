@@ -49,3 +49,9 @@
 
 1. **Registry-only synthesis:** `report/story.md` (registered as `S-STORY-01`) draws exclusively from existing registered artifacts in `results/registry.json` and verified citations in `report/references.bib`. No unregistered statistics or post-hoc recalculations were added.
 2. **Unavailable / untested scope:** Item-level perishable-versus-staple pass-through timing (H5) is marked `Unavailable` in the Chain Scorecard due to the seven missing PBS monthly annexures logged in Phase 1/Phase 7. Structural break interaction tests (H10 at `2008-01` and `2022-01`) are marked `Not formally tested` because neither boundary meets the pre-registered `>= 60` observations per regime rule for food CPI YoY (`2009-07`–`2026-10`).
+
+# Phase 12 dashboard decisions (2026-11-26)
+
+1. **Dependencies:** installed and pinned `streamlit==1.67.0` and `plotly==7.2.0` in `pyproject.toml` and `requirements.txt`.
+2. **Read-only architecture:** `dashboard/` reads only `results/registry.json`, registered payloads, and `data/processed/monthly_master.parquet` via `dashboard/components/data_loader.py`, with AST tests enforcing no imports from `pipelines`, `notebooks`, or `climate_domino.reporting`.
+3. **Global Map coordinates:** derived regional scatter markers from the configured `T-GLB-01` `regional_boxes` bounds (with Pakistan placed at national centroid `(69.3, 30.4)`), clearly labeled as exploratory approximate boxes.
