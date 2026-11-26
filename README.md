@@ -9,4 +9,4 @@ Python 3.11+. GNU Make is required for the project targets in `Makefile`. From t
 `configs/` holds settings and dataset metadata; `src/climate_domino/` holds library code; `pipelines/` orchestrates stages; `data/raw/` is immutable; `results/` contains registered outputs; `report/` contains the final narrative.
 
 ## Reproducibility
-Use `python run_all.py` to execute approved stages in order. Stages currently establish contracts and intentionally block data-dependent work until Phase 0 passes. See STATUS.md, DATA_BLOCKERS.md, and logs/verification_log.md.
+Use `python run_all.py` to execute the data, feature, analysis, story, and report-audit stages in order. The Streamlit dashboard reads the registered outputs. To rebuild from locally available raw data, install the pinned dependencies and run the ordered pipeline; missing manual sources remain explicitly documented in DATA_BLOCKERS.md. See STATUS.md and logs/verification_log.md for gate results.

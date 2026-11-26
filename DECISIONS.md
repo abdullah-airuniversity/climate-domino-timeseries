@@ -55,3 +55,9 @@
 1. **Dependencies:** installed and pinned `streamlit==1.67.0` and `plotly==7.2.0` in `pyproject.toml` and `requirements.txt`.
 2. **Read-only architecture:** `dashboard/` reads only `results/registry.json`, registered payloads, and `data/processed/monthly_master.parquet` via `dashboard/components/data_loader.py`, with AST tests enforcing no imports from `pipelines`, `notebooks`, or `climate_domino.reporting`.
 3. **Global Map coordinates:** derived regional scatter markers from the configured `T-GLB-01` `regional_boxes` bounds (with Pakistan placed at national centroid `(69.3, 30.4)`), clearly labeled as exploratory approximate boxes.
+
+# Phase 13 report and final-audit decisions (2026-11-27)
+
+1. **Report format:** produce `report/report.md` as the primary report because the user explicitly directed that the report not use LaTeX. No LaTeX or Overleaf files are generated. Figures are embedded from registered PNGs using relative links to `results/figures/`; bibliography remains in the verified `report/references.bib` file.
+2. **Traceability:** add `pipelines/s12_build_report.py` as the final ordered report audit stage and `report/report_audit.json` as its output. It checks section presence, expands result-ID ranges, validates result IDs and payload files against the registry, verifies required bibliography keys, and cross-checks selected headline numbers against registered tables. This automated check does not replace human claim review.
+3. **Raw-data immutability:** the final ordered run revalidates existing stage fingerprints and uses cached outputs; it does not force ingestion or re-download raw files. A clean-from-zero output rebuild was not attempted because forced ingestion can write raw source paths and raw files are immutable.
