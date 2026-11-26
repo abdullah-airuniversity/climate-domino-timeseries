@@ -25,7 +25,7 @@ STAGES = [
     "s11_story_assets",
     "s12_build_report",
 ]
-ACTIVE_STAGES = {"s01_ingest", "s02_clean_align", "s03_features", "s04_eda", "s05_stationarity_lag_granger", "s06_var_irf"}
+ACTIVE_STAGES = {"s01_ingest", "s02_clean_align", "s03_features", "s04_eda", "s05_stationarity_lag_granger", "s06_var_irf", "s07_pakistan_modules"}
 
 
 def main() -> int:
@@ -43,7 +43,7 @@ def main() -> int:
         if stage_name == "s00_setup_literature":
             continue
         if stage_name not in ACTIVE_STAGES:
-            raise SystemExit(f"Stage {stage_name} is gated until Phase 3 pre-registered hypotheses pass.")
+            raise SystemExit(f"Stage {stage_name} is gated until its prerequisite phase gate passes.")
         mod = importlib.import_module(f"pipelines.{stage_name}")
         if args.force or not mod.check(settings):
             print(f"Running {stage_name}...")

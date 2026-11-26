@@ -144,6 +144,24 @@
 - Limitations: the stationarity diagnostics disagree for some series; the primary transform is recorded per series and ambiguous/nonstationary cases use first differences. Bivariate Granger models do not condition on the full project control set and are predictive-precedence tests only. CCF confidence bands and p-values use approximate independent-residual formulas after prewhitening; placebo outputs are diagnostics, not inferential p-values. No causal claim is supported.
 - Result: **PASSED (Gate 5)**. Phase 6 remains unstarted.
 
+## Phase 7: Pakistan case-study modules (2026-11-26)
+- Plan: implement the pre-registered Pakistan seasonal ENSO/rainfall tests (H1–H3), regional SPI-3 drought episodes including 1998–2002, episode-based drought/wet-rainfall warning tables (H4), annual yield comparisons by drought/flood/annual-mean ENSO, and event-centered CPI benchmarks around configured flood months. Use only processed source artifacts; preserve small-sample and source-coverage limits.
+- Checks run:
+  - `tests/test_phase7_pakistan.py`: PASS (`2 passed`), covering configured seasonal predictor/outcome windows and missing-month drought episode boundaries.
+  - Full suite: PASS (`33 passed in 77.18s`, no warnings).
+  - `run_all.py --dry-run`: PASS; all 13 stages listed in order.
+  - `run_all.py --through s07_pakistan_modules`: PASS; s01–s06 verified and skipped, s07 output contract passed.
+  - Phase 7 post-run check: PASS; all 10 registered tables and 3 300-dpi figures exist, table keys and FDR-family count checks pass, and registry fingerprint matches current inputs/configuration.
+- Outputs: ten tables `T-PAK-01`–`T-PAK-10`, three figures `F-PAK-01`–`F-PAK-03`, and scalar `S-PAK-01`; registry updated. Pakistan monthly processed inputs include PBS/World Bank CPI through `2026-10`, GPCC rainfall/SPI through `2026-08`; annual FAOSTAT yield coverage ends `2024`.
+- Findings (association language only):
+  - Preceding RONI seasonal slopes: 5 of 16 region-season tests pass BH-FDR at q=0.05; 3 of 8 season-interaction tests pass BH-FDR. This suggests heterogeneous associations, not a uniform Pakistan response.
+  - ENSO El Niño/La Niña mirror contrasts: 0 of 16 pass BH-FDR. Regional-slope heterogeneity omnibus: Rabi q=0.0097 and Kharif q=0.5966; clustered covariance rank is 6 of 7 planned restrictions, so report the Rabi result cautiously. Region-specific slope p-values use BH correction across 16 region-season tests.
+  - Pakistan drought-event extraction returns 351 region-episodes at SPI-3 ≤ -1 from `1981-06` to `2026-02`, including 51 episode records overlapping 1998–2002. ENSO early-warning comparisons have 0 of 8 BH-adjusted tests below 0.05. Annual crop comparisons also have 0 of 18 adjusted tests below 0.05; drought-year n=4 and flood-year n=2 per crop, so these are low-power/descriptive.
+  - Flood CPI comparisons are seasonal-naive benchmarks, not causal counterfactual effects. The 2010 event has only one pre-event seasonal-naive residual and no estimable uncertainty interval. Later event windows are available but co-shocks remain uncontrolled.
+- Fixes made: corrected t-test confidence interval parsing; corrected regional design matrix row alignment; replaced an over-counted seasonal ENSO episode key with contiguous phase-episode identifiers; used rank-aware clustered-covariance omnibus inference and reported its effective degrees of freedom; added BH correction to regional slope follow-ups; included the first fully observed Kharif season (1981).
+- Remaining issues: item-level PBS pass-through tests cannot be done for missing historical annexures and are not claimed. Warning episodes can have overlapping future rainfall windows. 2025 flood event label is a documented monsoon event indicator, not a single hydrological flood definition. Crop and 2010 counterfactual uncertainty is constrained by short event histories. The global module, forecasting, lunar, story, dashboard, and final report remain incomplete.
+- Result: **PASSED (Gate 7 with small-sample and benchmark limitations documented).**
+
 ## Phase 6: Pakistan VAR and impulse responses (2026-11-26)
 - Plan: validate a headline-CPI model series from existing World Bank/PBS inputs; align the core Pakistan monthly chain without filling gaps; select stationary transformations and VAR order by AIC with BIC sensitivity; diagnose stability, residual whiteness, and normality; compute orthogonalized and generalized IRFs with block-bootstrap intervals, FEVD, and ordering sensitivity.
 - Checks run: `D:\climate-domino\.venv\Scripts\python.exe -m pytest -q -p no:cacheprovider` (PASS: 31 passed, no warnings); focused Phase 6 tests (PASS: 5 passed); `run_all.py --through s06_var_irf` (PASS, stage subsequently verified/skipped); `run_all.py --dry-run` (PASS, all 13 stages); `git diff --check` (PASS); both IRF figures visually inspected and their PNG DPI/source/takeaway metadata checked.

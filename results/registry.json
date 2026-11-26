@@ -3,7 +3,8 @@
   "stage_fingerprints": {
     "s04_eda": "801dfc1d4cfeedd127695bb34519da5a797bc77927d77fd8778625317adcd4aa",
     "s05_stationarity_lag_granger": "146940855c85f134f54b1edb62fcf1165fc350f183b88b2971436da4c2fe9713",
-    "s06_var_irf": "9385ca3055e51ad82bd003c6a4ffa509a3cd90d9a828c196f3b2efe4f8ee92a7"
+    "s06_var_irf": "9385ca3055e51ad82bd003c6a4ffa509a3cd90d9a828c196f3b2efe4f8ee92a7",
+    "s07_pakistan_modules": "adb1ce99eac8cbb7444ebe2e6bbca93e538cd8cd2a004f44aa203aa1e1e01480"
   },
   "results": {
     "T-EDA-01": {
@@ -709,6 +710,228 @@
       "period": {
         "start": "2015-06-01",
         "end": "2026-08-01"
+      }
+    },
+    "T-PAK-01": {
+      "id": "T-PAK-01",
+      "kind": "table",
+      "payload": "results/tables/pakistan_seasonal_rainfall_panel.csv",
+      "stage": "s07_pakistan_modules",
+      "params": {
+        "description": "Pakistan Phase 7 analysis; association and seasonal-naive benchmark only.",
+        "source_note": "DWD GPCC v2025; NOAA CPC RONI; FAOSTAT; PBS and World Bank CPI",
+        "fdr_q": 0.05
+      },
+      "n": 720,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "T-PAK-02": {
+      "id": "T-PAK-02",
+      "kind": "table",
+      "payload": "results/tables/pakistan_h1_seasonal_enso_slopes.csv",
+      "stage": "s07_pakistan_modules",
+      "params": {
+        "description": "Pakistan Phase 7 analysis; association and seasonal-naive benchmark only.",
+        "source_note": "DWD GPCC v2025; NOAA CPC RONI; FAOSTAT; PBS and World Bank CPI",
+        "fdr_q": 0.05
+      },
+      "n": 16,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "T-PAK-03": {
+      "id": "T-PAK-03",
+      "kind": "table",
+      "payload": "results/tables/pakistan_h1_season_interactions.csv",
+      "stage": "s07_pakistan_modules",
+      "params": {
+        "description": "Pakistan Phase 7 analysis; association and seasonal-naive benchmark only.",
+        "source_note": "DWD GPCC v2025; NOAA CPC RONI; FAOSTAT; PBS and World Bank CPI",
+        "fdr_q": 0.05
+      },
+      "n": 8,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "T-PAK-04": {
+      "id": "T-PAK-04",
+      "kind": "table",
+      "payload": "results/tables/pakistan_h2_phase_asymmetry.csv",
+      "stage": "s07_pakistan_modules",
+      "params": {
+        "description": "Pakistan Phase 7 analysis; association and seasonal-naive benchmark only.",
+        "source_note": "DWD GPCC v2025; NOAA CPC RONI; FAOSTAT; PBS and World Bank CPI",
+        "fdr_q": 0.05
+      },
+      "n": 16,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "T-PAK-05": {
+      "id": "T-PAK-05",
+      "kind": "table",
+      "payload": "results/tables/pakistan_h3_regional_heterogeneity.csv",
+      "stage": "s07_pakistan_modules",
+      "params": {
+        "description": "Pakistan Phase 7 analysis; association and seasonal-naive benchmark only.",
+        "source_note": "DWD GPCC v2025; NOAA CPC RONI; FAOSTAT; PBS and World Bank CPI",
+        "fdr_q": 0.05
+      },
+      "n": 16,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "T-PAK-06": {
+      "id": "T-PAK-06",
+      "kind": "table",
+      "payload": "results/tables/pakistan_spi3_drought_events.csv",
+      "stage": "s07_pakistan_modules",
+      "params": {
+        "description": "Pakistan Phase 7 analysis; association and seasonal-naive benchmark only.",
+        "source_note": "DWD GPCC v2025; NOAA CPC RONI; FAOSTAT; PBS and World Bank CPI",
+        "fdr_q": 0.05
+      },
+      "n": 351,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "T-PAK-07": {
+      "id": "T-PAK-07",
+      "kind": "table",
+      "payload": "results/tables/pakistan_enso_early_warning_episodes.csv",
+      "stage": "s07_pakistan_modules",
+      "params": {
+        "description": "Pakistan Phase 7 analysis; association and seasonal-naive benchmark only.",
+        "source_note": "DWD GPCC v2025; NOAA CPC RONI; FAOSTAT; PBS and World Bank CPI",
+        "fdr_q": 0.05
+      },
+      "n": 59,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "T-PAK-08": {
+      "id": "T-PAK-08",
+      "kind": "table",
+      "payload": "results/tables/pakistan_enso_early_warning_metrics.csv",
+      "stage": "s07_pakistan_modules",
+      "params": {
+        "description": "Pakistan Phase 7 analysis; association and seasonal-naive benchmark only.",
+        "source_note": "DWD GPCC v2025; NOAA CPC RONI; FAOSTAT; PBS and World Bank CPI",
+        "fdr_q": 0.05
+      },
+      "n": 8,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "T-PAK-09": {
+      "id": "T-PAK-09",
+      "kind": "table",
+      "payload": "results/tables/pakistan_crop_yield_associations.csv",
+      "stage": "s07_pakistan_modules",
+      "params": {
+        "description": "Pakistan Phase 7 analysis; association and seasonal-naive benchmark only.",
+        "source_note": "DWD GPCC v2025; NOAA CPC RONI; FAOSTAT; PBS and World Bank CPI",
+        "fdr_q": 0.05
+      },
+      "n": 18,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "T-PAK-10": {
+      "id": "T-PAK-10",
+      "kind": "table",
+      "payload": "results/tables/pakistan_flood_counterfactual.csv",
+      "stage": "s07_pakistan_modules",
+      "params": {
+        "description": "Pakistan Phase 7 analysis; association and seasonal-naive benchmark only.",
+        "source_note": "DWD GPCC v2025; NOAA CPC RONI; FAOSTAT; PBS and World Bank CPI",
+        "fdr_q": 0.05
+      },
+      "n": 72,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "F-PAK-01": {
+      "id": "F-PAK-01",
+      "kind": "figure",
+      "payload": "results/figures/F-PAK-01.png",
+      "stage": "s07_pakistan_modules",
+      "params": {
+        "source_note": "DWD GPCC v2025 monthly rainfall; NOAA CPC RONI; PBS/World Bank CPI",
+        "takeaway": "Continuous SPI-3 drought episodes use 351 region-event records; the 1998\u20132002 overlap is flagged in the table.",
+        "dpi": 300
+      },
+      "n": null,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "F-PAK-02": {
+      "id": "F-PAK-02",
+      "kind": "figure",
+      "payload": "results/figures/F-PAK-02.png",
+      "stage": "s07_pakistan_modules",
+      "params": {
+        "source_note": "DWD GPCC v2025 monthly rainfall; NOAA CPC RONI; PBS/World Bank CPI",
+        "takeaway": "Exact binomial intervals are wide when episode counts are small; contingency metrics and corrected tests are in the registered table.",
+        "dpi": 300
+      },
+      "n": null,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "F-PAK-03": {
+      "id": "F-PAK-03",
+      "kind": "figure",
+      "payload": "results/figures/F-PAK-03.png",
+      "stage": "s07_pakistan_modules",
+      "params": {
+        "source_note": "DWD GPCC v2025 monthly rainfall; NOAA CPC RONI; PBS/World Bank CPI",
+        "takeaway": "Seasonal-naive lines are descriptive benchmarks; overlapping macro shocks prevent interpreting deviations as flood effects.",
+        "dpi": 300
+      },
+      "n": null,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "S-PAK-01": {
+      "id": "S-PAK-01",
+      "kind": "scalar",
+      "payload": "{'wet_thresholds_mm': {3: 32.33119189629315, 6: 48.254071238520226}}",
+      "stage": "s07_pakistan_modules",
+      "params": {
+        "threshold_basis": "1981-2010 Pakistan rainfall anomaly sums"
+      },
+      "n": 59,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
       }
     }
   }

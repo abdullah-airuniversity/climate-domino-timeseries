@@ -89,3 +89,29 @@ phase6:
     - [roni, rain_anom_mm, food_cpi_yoy_pct, headline_cpi_yoy_pct, brent_oil_yoy_pct, pkr_per_usd_yoy_pct, policy_rate_pct]
   sensitivity_responses: [rain_anom_mm, food_cpi_yoy_pct, headline_cpi_yoy_pct, policy_rate_pct]
   exploratory_controls_as_exogenous: [pkr_per_usd_yoy_pct, brent_oil_yoy_pct]
+
+phase7:
+  enso_threshold: 0.5
+  regions: [Pakistan, Punjab, Sindh, Balochistan, Khyber_Pakhtunkhwa, Gilgit_Baltistan, Azad_Kashmir, Islamabad]
+  crops: [wheat, rice, maize, soybean, sugarcane, cotton]
+  rainfall_seasons:
+    Kharif: [6, 7, 8, 9]
+    Rabi: [12, 1, 2, 3]
+  preceding_enso_months:
+    Kharif: [2, 3, 4, 5]
+    Rabi: [6, 7, 8, 9]
+  hac_lags: 2
+  fdr_q: 0.05
+  min_enso_episodes_per_phase: 5
+  drought_spi3_threshold: -1.0
+  drought_spi12_threshold: -1.0
+  warning_windows_months: [3, 6]
+  wet_threshold_standard_deviations: 1.0
+  climatology_base_period: [1981, 2010]
+  historical_drought_period: [1998, 2002]
+  flood_event_months: ["2010-08", "2022-08", "2025-08"]
+  flood_event_horizon_months: 12
+  flood_counterfactual_lag_months: 12
+  flood_bootstrap_replications: 2000
+  flood_bootstrap_block_months: 12
+  forecast_variables: [food_cpi_yoy_pct, headline_cpi_yoy_pct]
