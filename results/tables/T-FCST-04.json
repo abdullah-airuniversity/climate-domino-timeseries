@@ -1,0 +1,52 @@
+{
+  "target": "food_cpi_yoy_pct",
+  "first_target": "2009-07-01 00:00:00",
+  "last_target": "2026-10-01 00:00:00",
+  "common_sample_start": "2009-07-01 00:00:00",
+  "common_sample_end": "2026-09-01 00:00:00",
+  "n_common": 207,
+  "initial_training_months": 120,
+  "n_origins": 76,
+  "origin_start": "2019-06-01 00:00:00",
+  "origin_end": "2025-09-01 00:00:00",
+  "horizons": [
+    1,
+    3,
+    6,
+    12
+  ],
+  "models": [
+    "naive",
+    "seasonal_naive",
+    "sarima",
+    "sarimax_climate_controls"
+  ],
+  "sarima_order": [
+    1,
+    0,
+    0
+  ],
+  "seasonal_order": [
+    1,
+    0,
+    0,
+    12
+  ],
+  "future_exog": "one-month-lagged predictors held at latest available value at origin; no realized future exog",
+  "climate_columns": [
+    "roni",
+    "rain_anom_mm",
+    "spi_3"
+  ],
+  "control_columns": [
+    "pkr_per_usd_yoy_pct",
+    "brent_oil_yoy_pct",
+    "wheat_yoy_pct",
+    "rice_yoy_pct"
+  ],
+  "var_excluded": "Phase 6 diagnostics rejected residual whiteness and normality",
+  "fit_failures": 0,
+  "rolling_origin_rule": "expanding monthly window, common origins; target outcomes after train_end",
+  "dm_hac_rule": "Newey-West HAC maxlags=min(configured cap, horizon-1, n-1)",
+  "shock_rule": "test target month SPI-3 <= -1.0 or configured flood dummy positive"
+}

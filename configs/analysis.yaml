@@ -131,3 +131,21 @@ phase8:
   rainfall_unit: mm/month
   commodity_variables: [wheat_usd_mt, rice_usd_mt, maize_usd_mt, soybeans_usd_mt, sugar_usd_kg]
   crops: [wheat, rice, maize, soybean, sugarcane, cotton]
+
+
+phase9:
+  target: food_cpi_yoy_pct
+  climate_predictors: [roni, rain_anom_mm, spi_3]
+  control_predictors: [pkr_per_usd_yoy_pct, brent_oil_yoy_pct, wheat_yoy_pct, rice_yoy_pct]
+  shock_spi_column: spi_3
+  flood_column: flood_dummy
+  shock_spi_threshold: -1.0
+  initial_train_months: 120
+  min_origins: 36
+  horizons: [1, 3, 6, 12]
+  sarima_order: [1, 0, 0]
+  sarima_seasonal_order: [1, 0, 0, 12]
+  maxiter: 40
+  interval_alpha: 0.05
+  dm_hac_lags: 11
+  figure_dpi: 300

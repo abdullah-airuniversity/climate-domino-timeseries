@@ -5,7 +5,8 @@
     "s05_stationarity_lag_granger": "b181cc2ac855110f8ca45e29be9fe5efb84c6bc726bf09c68203a2d09b7b3d3f",
     "s06_var_irf": "9385ca3055e51ad82bd003c6a4ffa509a3cd90d9a828c196f3b2efe4f8ee92a7",
     "s07_pakistan_modules": "adb1ce99eac8cbb7444ebe2e6bbca93e538cd8cd2a004f44aa203aa1e1e01480",
-    "s08_global_module": "4f90176e51ae2201d0809f92960451233492b198cd00491afd78f22379b509e4"
+    "s08_global_module": "4f90176e51ae2201d0809f92960451233492b198cd00491afd78f22379b509e4",
+    "s09_forecasting": "dfe97f59e8336318dbe8011b2f907469336e02a8097031acaffb9ba010b2bea2"
   },
   "results": {
     "T-EDA-01": {
@@ -2536,6 +2537,111 @@
       "period": {
         "start": "1981",
         "end": "2026"
+      }
+    },
+    "T-FCST-01": {
+      "id": "T-FCST-01",
+      "kind": "table",
+      "payload": "results\\tables\\T-FCST-01.csv",
+      "stage": "s09_forecasting",
+      "params": {
+        "config": "analysis.yaml:phase9",
+        "source_sha256": "40c96344d5a055c2cccb9467b36ed4436e19c323037d26c3fc0195bbb8e31d08"
+      },
+      "n": 1216,
+      "period": {
+        "start": "2009-07-01",
+        "end": "2026-09-01"
+      }
+    },
+    "T-FCST-02": {
+      "id": "T-FCST-02",
+      "kind": "table",
+      "payload": "results\\tables\\T-FCST-02.csv",
+      "stage": "s09_forecasting",
+      "params": {
+        "config": "analysis.yaml:phase9",
+        "source_sha256": "40c96344d5a055c2cccb9467b36ed4436e19c323037d26c3fc0195bbb8e31d08"
+      },
+      "n": 16,
+      "period": {
+        "start": "2009-07-01",
+        "end": "2026-09-01"
+      }
+    },
+    "T-FCST-03": {
+      "id": "T-FCST-03",
+      "kind": "table",
+      "payload": "results\\tables\\T-FCST-03.csv",
+      "stage": "s09_forecasting",
+      "params": {
+        "config": "analysis.yaml:phase9",
+        "source_sha256": "40c96344d5a055c2cccb9467b36ed4436e19c323037d26c3fc0195bbb8e31d08"
+      },
+      "n": 8,
+      "period": {
+        "start": "2009-07-01",
+        "end": "2026-09-01"
+      }
+    },
+    "T-FCST-04": {
+      "id": "T-FCST-04",
+      "kind": "table",
+      "payload": "results\\tables\\T-FCST-04.csv",
+      "stage": "s09_forecasting",
+      "params": {
+        "config": "analysis.yaml:phase9",
+        "source_sha256": "40c96344d5a055c2cccb9467b36ed4436e19c323037d26c3fc0195bbb8e31d08"
+      },
+      "n": 10,
+      "period": {
+        "start": "2009-07-01",
+        "end": "2026-09-01"
+      }
+    },
+    "T-FCST-05": {
+      "id": "T-FCST-05",
+      "kind": "table",
+      "payload": "results\\tables\\T-FCST-05.csv",
+      "stage": "s09_forecasting",
+      "params": {
+        "config": "analysis.yaml:phase9",
+        "source_sha256": "40c96344d5a055c2cccb9467b36ed4436e19c323037d26c3fc0195bbb8e31d08"
+      },
+      "n": 32,
+      "period": {
+        "start": "2009-07-01",
+        "end": "2026-09-01"
+      }
+    },
+    "F-FCST-01": {
+      "id": "F-FCST-01",
+      "kind": "figure",
+      "payload": "results\\figures\\F-FCST-01.png",
+      "stage": "s09_forecasting",
+      "params": {
+        "config": "analysis.yaml:phase9",
+        "source_sha256": "40c96344d5a055c2cccb9467b36ed4436e19c323037d26c3fc0195bbb8e31d08"
+      },
+      "n": null,
+      "period": {
+        "start": "2009-07-01",
+        "end": "2026-09-01"
+      }
+    },
+    "F-FCST-02": {
+      "id": "F-FCST-02",
+      "kind": "figure",
+      "payload": "results\\figures\\F-FCST-02.png",
+      "stage": "s09_forecasting",
+      "params": {
+        "config": "analysis.yaml:phase9",
+        "source_sha256": "40c96344d5a055c2cccb9467b36ed4436e19c323037d26c3fc0195bbb8e31d08"
+      },
+      "n": null,
+      "period": {
+        "start": "2009-07-01",
+        "end": "2026-09-01"
       }
     }
   }
