@@ -7,7 +7,8 @@
     "s07_pakistan_modules": "adb1ce99eac8cbb7444ebe2e6bbca93e538cd8cd2a004f44aa203aa1e1e01480",
     "s08_global_module": "4f90176e51ae2201d0809f92960451233492b198cd00491afd78f22379b509e4",
     "s09_forecasting": "f7708af3eba3ffdd9fbc2ff2082a5de7f1370ac20ef28447c99f6510367312df",
-    "s10_lunar": "1f04d5b8bee29de7edbeb48e98414b36969d9ce4e94f02f10b4f2dc482f2940e"
+    "s10_lunar": "1f04d5b8bee29de7edbeb48e98414b36969d9ce4e94f02f10b4f2dc482f2940e",
+    "s11_story_assets": "f6c71251fe2c1621bf3d225c7d18b6d54780ebbf1f1aff2da0595f0d00ff0910"
   },
   "results": {
     "T-EDA-01": {
@@ -2815,6 +2816,32 @@
       "period": {
         "start": "1871",
         "end": "2026"
+      }
+    },
+    "S-STORY-01": {
+      "id": "S-STORY-01",
+      "kind": "scalar",
+      "payload": "report\\story.md",
+      "stage": "s11_story_assets",
+      "params": {
+        "description": "Traceable Phase 11 narrative synthesis, chain scorecard, H1-H11 summary, case studies, and verdict.",
+        "cited_result_ids_count": 46,
+        "cited_bib_keys": [
+          "adnan2016pakistanprecip",
+          "curtis2008enso",
+          "iizumi2014cropyields",
+          "ray2007tidalconnection",
+          "sbp2016fxpass",
+          "sbp2026climate",
+          "stahle1998soi",
+          "virk2026extremeprecip",
+          "yasuda2018moonenso"
+        ]
+      },
+      "n": null,
+      "period": {
+        "start": "1706",
+        "end": "2026-10"
       }
     }
   }
