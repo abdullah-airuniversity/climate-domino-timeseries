@@ -1,4 +1,4 @@
-.PHONY: test data features eda associations analysis models report app all
+.PHONY: test data features eda associations var analysis models report app all
 ifeq ($(OS),Windows_NT)
 PYTHON ?= .venv/Scripts/python.exe
 else
@@ -14,6 +14,8 @@ eda:
 	$(PYTHON) scripts/05_run_eda.py
 associations:
 	$(PYTHON) scripts/06_run_associations.py
+var:
+	$(PYTHON) scripts/07_run_var.py
 analysis:
 	$(PYTHON) run_all.py --through s08_global_module
 models:

@@ -64,3 +64,28 @@ phase5:
     - {id: L-WHEAT-FOOD, predictor: wheat_yoy_pct, outcome: food_cpi_yoy_pct}
     - {id: L-RICE-FOOD, predictor: rice_yoy_pct, outcome: food_cpi_yoy_pct}
     - {id: L-FOOD-RATE, predictor: food_cpi_yoy_pct, outcome: policy_rate_pct}
+
+phase6:
+  alpha: 0.05
+  maxlags: 6
+  irf_horizon_months: 12
+  residual_bootstrap_replications: 250
+  residual_bootstrap_block_length_months: 12
+  residual_bootstrap_min_success_fraction: 0.8
+  residual_whiteness_lags: 12
+  headline_cpi_overlap_max_abs_difference_pp: 0.25
+  variables: [roni, rain_anom_mm, food_cpi_yoy_pct, headline_cpi_yoy_pct, policy_rate_pct, pkr_per_usd_yoy_pct, brent_oil_yoy_pct]
+  variable_units:
+    roni: "°C RONI"
+    rain_anom_mm: "mm/month"
+    food_cpi_yoy_pct: "percentage points/month"
+    headline_cpi_yoy_pct: "percentage points/month"
+    policy_rate_pct: "percentage points/month"
+    pkr_per_usd_yoy_pct: "percent YoY PKR/USD change"
+    brent_oil_yoy_pct: "percent YoY Brent price change"
+  baseline_order: [roni, rain_anom_mm, food_cpi_yoy_pct, headline_cpi_yoy_pct, policy_rate_pct, pkr_per_usd_yoy_pct, brent_oil_yoy_pct]
+  alternative_orders:
+    - [rain_anom_mm, roni, food_cpi_yoy_pct, headline_cpi_yoy_pct, pkr_per_usd_yoy_pct, policy_rate_pct, brent_oil_yoy_pct]
+    - [roni, rain_anom_mm, food_cpi_yoy_pct, headline_cpi_yoy_pct, brent_oil_yoy_pct, pkr_per_usd_yoy_pct, policy_rate_pct]
+  sensitivity_responses: [rain_anom_mm, food_cpi_yoy_pct, headline_cpi_yoy_pct, policy_rate_pct]
+  exploratory_controls_as_exogenous: [pkr_per_usd_yoy_pct, brent_oil_yoy_pct]

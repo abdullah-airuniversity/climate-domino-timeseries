@@ -8,7 +8,7 @@
 | 3 Pre-registered hypotheses | passed | `HYPOTHESES.md` covers H1–H11 with outcomes, tests, directions, windows, multiplicity rules, and exclusions; preregistration commit `8e9fb7dce3017a97a9557dac0b121021f9bb05fc` precedes integrity/full-suite verification. No confirmatory hypothesis analysis has been run. |
 | 4 EDA and decomposition | passed | Six registered tables and ten 300-dpi figures; configured outlier review, seasonal descriptive composites, and STL decompositions. The two original runtime warnings were fixed during Phase 5 prep; the latest full suite passed without warnings. |
 | 5 Stationarity, lag and association analysis | passed | ADF/KPSS for 10 variables; 125 prewhitened lag tests with per-link BH-FDR; 15 circular-shift diagnostics; five AIC-primary/BIC-sensitivity Granger links. Full suite 26 passed without warnings. Association and Granger limitations are documented in the verification log. |
-| 6 VAR and impulse response | not started |  |
+| 6 VAR and impulse response | passed | Pakistan 7-variable VAR, AIC/BIC selection, stability checks, residual diagnostics, orthogonalized/generalized IRFs with 12-month moving-block bootstrap, FEVD, and two ordering sensitivities are registered. 31 tests pass without warnings. Residual whiteness/normality are rejected and documented as material interpretation limits; global VAR unavailable for lack of aligned global rainfall. |
 | 7 Pakistan modules | not started |  |
 | 8 Global module | not started |  |
 | 9 Forecasting | not started |  |

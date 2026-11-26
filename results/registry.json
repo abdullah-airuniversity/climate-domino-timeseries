@@ -2,7 +2,8 @@
   "schema_version": 1,
   "stage_fingerprints": {
     "s04_eda": "801dfc1d4cfeedd127695bb34519da5a797bc77927d77fd8778625317adcd4aa",
-    "s05_stationarity_lag_granger": "146940855c85f134f54b1edb62fcf1165fc350f183b88b2971436da4c2fe9713"
+    "s05_stationarity_lag_granger": "146940855c85f134f54b1edb62fcf1165fc350f183b88b2971436da4c2fe9713",
+    "s06_var_irf": "9385ca3055e51ad82bd003c6a4ffa509a3cd90d9a828c196f3b2efe4f8ee92a7"
   },
   "results": {
     "T-EDA-01": {
@@ -372,6 +373,342 @@
       "period": {
         "start": "1981-01-01",
         "end": "2026-10-01"
+      }
+    },
+    "T-VAR-01": {
+      "id": "T-VAR-01",
+      "kind": "table",
+      "payload": "results/tables/pakistan_var_coefficients.csv",
+      "stage": "s06_var_irf",
+      "params": {
+        "description": "Pakistan VAR estimation artifact; dynamic associations are model-based and not causal identification.",
+        "sample_start": "2015-06-01",
+        "sample_end": "2026-08-01",
+        "aic_lag": 6,
+        "bic_lag": 1,
+        "variables": [
+          "roni",
+          "rain_anom_mm",
+          "food_cpi_yoy_pct",
+          "headline_cpi_yoy_pct",
+          "policy_rate_pct",
+          "pkr_per_usd_yoy_pct",
+          "brent_oil_yoy_pct"
+        ],
+        "bootstrap_method": "circular moving-block residual bootstrap; block=12 months; unstable draws excluded=1"
+      },
+      "n": 301,
+      "period": {
+        "start": "2015-06-01",
+        "end": "2026-08-01"
+      }
+    },
+    "T-VAR-02": {
+      "id": "T-VAR-02",
+      "kind": "table",
+      "payload": "results/tables/pakistan_var_diagnostics.csv",
+      "stage": "s06_var_irf",
+      "params": {
+        "description": "Pakistan VAR estimation artifact; dynamic associations are model-based and not causal identification.",
+        "sample_start": "2015-06-01",
+        "sample_end": "2026-08-01",
+        "aic_lag": 6,
+        "bic_lag": 1,
+        "variables": [
+          "roni",
+          "rain_anom_mm",
+          "food_cpi_yoy_pct",
+          "headline_cpi_yoy_pct",
+          "policy_rate_pct",
+          "pkr_per_usd_yoy_pct",
+          "brent_oil_yoy_pct"
+        ],
+        "bootstrap_method": "circular moving-block residual bootstrap; block=12 months; unstable draws excluded=1"
+      },
+      "n": 3,
+      "period": {
+        "start": "2015-06-01",
+        "end": "2026-08-01"
+      }
+    },
+    "T-VAR-03": {
+      "id": "T-VAR-03",
+      "kind": "table",
+      "payload": "results/tables/pakistan_var_lag_selection.csv",
+      "stage": "s06_var_irf",
+      "params": {
+        "description": "Pakistan VAR estimation artifact; dynamic associations are model-based and not causal identification.",
+        "sample_start": "2015-06-01",
+        "sample_end": "2026-08-01",
+        "aic_lag": 6,
+        "bic_lag": 1,
+        "variables": [
+          "roni",
+          "rain_anom_mm",
+          "food_cpi_yoy_pct",
+          "headline_cpi_yoy_pct",
+          "policy_rate_pct",
+          "pkr_per_usd_yoy_pct",
+          "brent_oil_yoy_pct"
+        ],
+        "bootstrap_method": "circular moving-block residual bootstrap; block=12 months; unstable draws excluded=1"
+      },
+      "n": 56,
+      "period": {
+        "start": "2015-06-01",
+        "end": "2026-08-01"
+      }
+    },
+    "T-VAR-04": {
+      "id": "T-VAR-04",
+      "kind": "table",
+      "payload": "results/tables/pakistan_headline_cpi_provenance.csv",
+      "stage": "s06_var_irf",
+      "params": {
+        "description": "Pakistan VAR estimation artifact; dynamic associations are model-based and not causal identification.",
+        "sample_start": "2015-06-01",
+        "sample_end": "2026-08-01",
+        "aic_lag": 6,
+        "bic_lag": 1,
+        "variables": [
+          "roni",
+          "rain_anom_mm",
+          "food_cpi_yoy_pct",
+          "headline_cpi_yoy_pct",
+          "policy_rate_pct",
+          "pkr_per_usd_yoy_pct",
+          "brent_oil_yoy_pct"
+        ],
+        "bootstrap_method": "circular moving-block residual bootstrap; block=12 months; unstable draws excluded=1"
+      },
+      "n": 1,
+      "period": {
+        "start": "2015-06-01",
+        "end": "2026-08-01"
+      }
+    },
+    "T-IRF-01": {
+      "id": "T-IRF-01",
+      "kind": "table",
+      "payload": "results/tables/pakistan_orthogonalized_irf.csv",
+      "stage": "s06_var_irf",
+      "params": {
+        "description": "Pakistan VAR estimation artifact; dynamic associations are model-based and not causal identification.",
+        "sample_start": "2015-06-01",
+        "sample_end": "2026-08-01",
+        "aic_lag": 6,
+        "bic_lag": 1,
+        "variables": [
+          "roni",
+          "rain_anom_mm",
+          "food_cpi_yoy_pct",
+          "headline_cpi_yoy_pct",
+          "policy_rate_pct",
+          "pkr_per_usd_yoy_pct",
+          "brent_oil_yoy_pct"
+        ],
+        "bootstrap_method": "circular moving-block residual bootstrap; block=12 months; unstable draws excluded=1"
+      },
+      "n": 637,
+      "period": {
+        "start": "2015-06-01",
+        "end": "2026-08-01"
+      }
+    },
+    "T-IRF-02": {
+      "id": "T-IRF-02",
+      "kind": "table",
+      "payload": "results/tables/pakistan_generalized_irf.csv",
+      "stage": "s06_var_irf",
+      "params": {
+        "description": "Pakistan VAR estimation artifact; dynamic associations are model-based and not causal identification.",
+        "sample_start": "2015-06-01",
+        "sample_end": "2026-08-01",
+        "aic_lag": 6,
+        "bic_lag": 1,
+        "variables": [
+          "roni",
+          "rain_anom_mm",
+          "food_cpi_yoy_pct",
+          "headline_cpi_yoy_pct",
+          "policy_rate_pct",
+          "pkr_per_usd_yoy_pct",
+          "brent_oil_yoy_pct"
+        ],
+        "bootstrap_method": "circular moving-block residual bootstrap; block=12 months; unstable draws excluded=1"
+      },
+      "n": 637,
+      "period": {
+        "start": "2015-06-01",
+        "end": "2026-08-01"
+      }
+    },
+    "T-IRF-03": {
+      "id": "T-IRF-03",
+      "kind": "table",
+      "payload": "results/tables/pakistan_irf_ordering_sensitivity.csv",
+      "stage": "s06_var_irf",
+      "params": {
+        "description": "Pakistan VAR estimation artifact; dynamic associations are model-based and not causal identification.",
+        "sample_start": "2015-06-01",
+        "sample_end": "2026-08-01",
+        "aic_lag": 6,
+        "bic_lag": 1,
+        "variables": [
+          "roni",
+          "rain_anom_mm",
+          "food_cpi_yoy_pct",
+          "headline_cpi_yoy_pct",
+          "policy_rate_pct",
+          "pkr_per_usd_yoy_pct",
+          "brent_oil_yoy_pct"
+        ],
+        "bootstrap_method": "circular moving-block residual bootstrap; block=12 months; unstable draws excluded=1"
+      },
+      "n": 48,
+      "period": {
+        "start": "2015-06-01",
+        "end": "2026-08-01"
+      }
+    },
+    "T-FEVD-01": {
+      "id": "T-FEVD-01",
+      "kind": "table",
+      "payload": "results/tables/pakistan_fevd.csv",
+      "stage": "s06_var_irf",
+      "params": {
+        "description": "Pakistan VAR estimation artifact; dynamic associations are model-based and not causal identification.",
+        "sample_start": "2015-06-01",
+        "sample_end": "2026-08-01",
+        "aic_lag": 6,
+        "bic_lag": 1,
+        "variables": [
+          "roni",
+          "rain_anom_mm",
+          "food_cpi_yoy_pct",
+          "headline_cpi_yoy_pct",
+          "policy_rate_pct",
+          "pkr_per_usd_yoy_pct",
+          "brent_oil_yoy_pct"
+        ],
+        "bootstrap_method": "circular moving-block residual bootstrap; block=12 months; unstable draws excluded=1"
+      },
+      "n": 588,
+      "period": {
+        "start": "2015-06-01",
+        "end": "2026-08-01"
+      }
+    },
+    "T-VAR-05": {
+      "id": "T-VAR-05",
+      "kind": "table",
+      "payload": "results/tables/pakistan_var_model_matrix.csv",
+      "stage": "s06_var_irf",
+      "params": {
+        "description": "Pakistan VAR estimation artifact; dynamic associations are model-based and not causal identification.",
+        "sample_start": "2015-06-01",
+        "sample_end": "2026-08-01",
+        "aic_lag": 6,
+        "bic_lag": 1,
+        "variables": [
+          "roni",
+          "rain_anom_mm",
+          "food_cpi_yoy_pct",
+          "headline_cpi_yoy_pct",
+          "policy_rate_pct",
+          "pkr_per_usd_yoy_pct",
+          "brent_oil_yoy_pct"
+        ],
+        "bootstrap_method": "circular moving-block residual bootstrap; block=12 months; unstable draws excluded=1"
+      },
+      "n": 135,
+      "period": {
+        "start": "2015-06-01",
+        "end": "2026-08-01"
+      }
+    },
+    "F-IRF-01": {
+      "id": "F-IRF-01",
+      "kind": "figure",
+      "payload": "results/figures/F-IRF-01.png",
+      "stage": "s06_var_irf",
+      "params": {
+        "source_note": "NOAA CPC, GPCC v2025, World Bank, PBS, SBP",
+        "takeaway": "Displayed 95% moving-block bootstrap intervals for RONI responses of rainfall, food CPI, headline CPI, and policy rates include zero at all horizons.",
+        "dpi": 300,
+        "method": "orthogonalized",
+        "bootstrap_replications": 249
+      },
+      "n": 637,
+      "period": {
+        "start": "2015-06-01",
+        "end": "2026-08-01"
+      }
+    },
+    "F-IRF-02": {
+      "id": "F-IRF-02",
+      "kind": "figure",
+      "payload": "results/figures/F-IRF-02.png",
+      "stage": "s06_var_irf",
+      "params": {
+        "source_note": "NOAA CPC, GPCC v2025, World Bank, PBS, SBP",
+        "takeaway": "Displayed 95% moving-block bootstrap intervals for RONI responses of rainfall, food CPI, headline CPI, and policy rates include zero at all horizons.",
+        "dpi": 300,
+        "method": "generalized",
+        "bootstrap_replications": 249
+      },
+      "n": 637,
+      "period": {
+        "start": "2015-06-01",
+        "end": "2026-08-01"
+      }
+    },
+    "S-VAR-01": {
+      "id": "S-VAR-01",
+      "kind": "scalar",
+      "payload": "results/models/pakistan_var_aic.pkl",
+      "stage": "s06_var_irf",
+      "params": {
+        "model": "statsmodels VAR",
+        "lag_selection_primary": "AIC",
+        "lag_aic": 6,
+        "lag_bic_sensitivity": 1,
+        "random_seed": 473,
+        "bootstrap_replications": 249,
+        "unstable_bootstrap_draws_excluded": 1
+      },
+      "n": 135,
+      "period": {
+        "start": "2015-06-01",
+        "end": "2026-08-01"
+      }
+    },
+    "T-VAR-06": {
+      "id": "T-VAR-06",
+      "kind": "table",
+      "payload": "results/tables/pakistan_var_equation_residual_diagnostics.csv",
+      "stage": "s06_var_irf",
+      "params": {
+        "description": "Pakistan VAR estimation artifact; dynamic associations are model-based and not causal identification.",
+        "sample_start": "2015-06-01",
+        "sample_end": "2026-08-01",
+        "aic_lag": 6,
+        "bic_lag": 1,
+        "variables": [
+          "roni",
+          "rain_anom_mm",
+          "food_cpi_yoy_pct",
+          "headline_cpi_yoy_pct",
+          "policy_rate_pct",
+          "pkr_per_usd_yoy_pct",
+          "brent_oil_yoy_pct"
+        ],
+        "bootstrap_method": "circular moving-block residual bootstrap; block=12 months; unstable draws excluded=1"
+      },
+      "n": 19,
+      "period": {
+        "start": "2015-06-01",
+        "end": "2026-08-01"
       }
     }
   }
