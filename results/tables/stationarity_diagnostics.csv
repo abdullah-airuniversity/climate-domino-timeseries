@@ -1,0 +1,11 @@
+series,n,first_date,last_date,adf_statistic,adf_pvalue,adf_lags,kpss_statistic,kpss_pvalue,kpss_lags,kpss_pvalue_bound,alpha,adf_reject_unit_root,kpss_reject_stationarity,interpretation,recommended_transform,transform_used_for_lag_tests
+roni,549,1981-01-01,2026-09-01,-5.751367131095679,5.95587944562416e-07,19,0.26932621134699786,0.1,15,p_greater_than_table_max,0.05,True,False,evidence_consistent_with_stationarity,level,level
+rain_anom_mm,548,1981-01-01,2026-08-01,-19.69597036612239,0.0,0,0.22806965084696434,0.1,3,p_greater_than_table_max,0.05,True,False,evidence_consistent_with_stationarity,level,level
+spi_3,546,1981-03-01,2026-08-01,-7.363327414921415,9.375528308959413e-11,6,0.1646336569433985,0.1,9,p_greater_than_table_max,0.05,True,False,evidence_consistent_with_stationarity,level,level
+food_cpi_yoy_pct,208,2009-07-01,2026-10-01,-2.6363328242649984,0.08571807571121282,12,0.2201229716283591,0.1,9,p_greater_than_table_max,0.05,False,False,tests_disagree_or_are_inconclusive,sensitivity_level_and_first_difference,first_difference
+food_cpi_sa_mom_pct,183,2011-08-01,2026-10-01,-10.773708252033385,2.3487931559072264e-19,0,0.528352598816279,0.03528094621254976,4,within_lookup_table,0.05,True,True,tests_disagree_or_are_inconclusive,sensitivity_level_and_first_difference,first_difference
+pkr_per_usd_yoy_pct,550,1981-01-01,2026-10-01,-4.56364377586031,0.00015063769672351117,16,0.07735980861815792,0.1,15,p_greater_than_table_max,0.05,True,False,evidence_consistent_with_stationarity,level,level
+wheat_yoy_pct,550,1981-01-01,2026-10-01,-5.558577338708361,1.5604798800464456e-06,17,0.09456434787021657,0.1,14,p_greater_than_table_max,0.05,True,False,evidence_consistent_with_stationarity,level,level
+rice_yoy_pct,550,1981-01-01,2026-10-01,-4.8817546065612785,3.784126103967406e-05,13,0.10538964004090699,0.1,14,p_greater_than_table_max,0.05,True,False,evidence_consistent_with_stationarity,level,level
+brent_oil_yoy_pct,550,1981-01-01,2026-10-01,-4.979244499755723,2.4390846187175046e-05,12,0.18913203346705382,0.1,14,p_greater_than_table_max,0.05,True,False,evidence_consistent_with_stationarity,level,level
+policy_rate_pct,138,2015-05-01,2026-10-01,-2.212473424674897,0.20174951107885658,5,1.0457537165187991,0.01,6,p_less_than_table_min,0.05,False,True,evidence_consistent_with_nonstationarity,first_difference,first_difference

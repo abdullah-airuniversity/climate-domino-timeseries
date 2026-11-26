@@ -17,7 +17,7 @@ import pandas as pd
 import requests
 import xarray as xr
 from rasterio.features import geometry_mask
-from rasterio.transform import from_origin
+from affine import Affine
 
 GRID_RESOLUTION_DEG = 0.5
 
@@ -213,11 +213,15 @@ def aggregate_gpcc_regions(
     if lats[0] < lats[-1]:
         ds = ds.sortby("lat", ascending=False)
         lats = ds["lat"].values.astype(np.float64)
-    transform = from_origin(
+    # Construct the north-up grid transform directly. rasterio.transform.from_origin
+    # uses deprecated Affine multiplication in the pinned rasterio release.
+    transform = Affine(
+        GRID_RESOLUTION_DEG,
+        0.0,
         float(lons[0]) - GRID_RESOLUTION_DEG / 2.0,
+        0.0,
+        -GRID_RESOLUTION_DEG,
         float(lats[0]) + GRID_RESOLUTION_DEG / 2.0,
-        GRID_RESOLUTION_DEG,
-        GRID_RESOLUTION_DEG,
     )
     shape_hw = (len(lats), len(lons))
     area_weights = np.broadcast_to(np.cos(np.deg2rad(lats))[:, None], shape_hw)

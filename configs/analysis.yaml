@@ -49,3 +49,18 @@ eda:
     policy: "State Bank of Pakistan policy target-rate series"
   flood_event_months: ["2010-08", "2022-08", "2025-08"]
   figure_ids: [F-EDA-01, F-EDA-02, F-EDA-03, F-EDA-04, F-EDA-05, F-EDA-06, F-EDA-07, F-EDA-08, F-EDA-09, F-EDA-10]
+
+phase5:
+  alpha: 0.05
+  fdr_q: 0.05
+  max_lag_months: 24
+  prewhiten_max_ar: 12
+  granger_max_lag_months: 12
+  placebo_shift_months: [12, 24, 36]
+  variables: [roni, rain_anom_mm, spi_3, food_cpi_yoy_pct, food_cpi_sa_mom_pct, pkr_per_usd_yoy_pct, wheat_yoy_pct, rice_yoy_pct, brent_oil_yoy_pct, policy_rate_pct]
+  links:
+    - {id: L-ENSO-RAIN, predictor: roni, outcome: rain_anom_mm}
+    - {id: L-SPI-FOOD, predictor: spi_3, outcome: food_cpi_yoy_pct}
+    - {id: L-WHEAT-FOOD, predictor: wheat_yoy_pct, outcome: food_cpi_yoy_pct}
+    - {id: L-RICE-FOOD, predictor: rice_yoy_pct, outcome: food_cpi_yoy_pct}
+    - {id: L-FOOD-RATE, predictor: food_cpi_yoy_pct, outcome: policy_rate_pct}

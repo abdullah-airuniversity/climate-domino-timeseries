@@ -1,7 +1,8 @@
 {
   "schema_version": 1,
   "stage_fingerprints": {
-    "s04_eda": "801dfc1d4cfeedd127695bb34519da5a797bc77927d77fd8778625317adcd4aa"
+    "s04_eda": "801dfc1d4cfeedd127695bb34519da5a797bc77927d77fd8778625317adcd4aa",
+    "s05_stationarity_lag_granger": "146940855c85f134f54b1edb62fcf1165fc350f183b88b2971436da4c2fe9713"
   },
   "results": {
     "T-EDA-01": {
@@ -81,7 +82,7 @@
       "stage": "s04_eda",
       "params": {
         "series": "roni",
-        "source_note": "NOAA CPC RONI, ONI; HadSST4 Niño 3.4",
+        "source_note": "NOAA CPC RONI, ONI; HadSST4 Ni\u00f1o 3.4",
         "takeaway": "RONI spans 1981-01 to 2026-09; shading distinguishes positive and negative monthly departures.",
         "dpi": 300
       },
@@ -154,7 +155,7 @@
             3
           ]
         },
-        "source_note": "DWD GPCC Precipitation Analysis Monthly v2025, 0.5-degree grid; monthly values end 2026-08; NOAA CPC RONI, ONI; HadSST4 Niño 3.4",
+        "source_note": "DWD GPCC Precipitation Analysis Monthly v2025, 0.5-degree grid; monthly values end 2026-08; NOAA CPC RONI, ONI; HadSST4 Ni\u00f1o 3.4",
         "takeaway": "Largest absolute composite is Rabi/La_Nina (-25.4 mm; n=11 seasons).",
         "dpi": 300
       },
@@ -172,7 +173,7 @@
       "params": {
         "series": "food_cpi_yoy_pct",
         "source_note": "World Bank monthly inflation database through 2025-03; PBS Monthly Reviews from 2025-04 through 2026-10",
-        "takeaway": "The spliced food-CPI YoY series covers 2009-07–2026-10; source transition is documented in the panel; dotted lines mark 2010, 2022, and 2025 flood years.",
+        "takeaway": "The spliced food-CPI YoY series covers 2009-07\u20132026-10; source transition is documented in the panel; dotted lines mark 2010, 2022, and 2025 flood years.",
         "dpi": 300
       },
       "n": 208,
@@ -192,7 +193,7 @@
           "2010-12"
         ],
         "source_note": "World Bank Commodity Markets Pink Sheet",
-        "takeaway": "Indices use each commodity's mean price in 2010-01–2010-12; brent_oil_usd_bbl has the highest latest index among plotted series.",
+        "takeaway": "Indices use each commodity's mean price in 2010-01\u20132010-12; brent_oil_usd_bbl has the highest latest index among plotted series.",
         "dpi": 300
       },
       "n": 550,
@@ -210,7 +211,7 @@
         "country": "Pakistan",
         "element": "Yield",
         "source_note": "FAOSTAT Crops and livestock products, annual",
-        "takeaway": "Annual crop series span 1961–2024; anomalies use the strictly trailing five-year yield baseline.",
+        "takeaway": "Annual crop series span 1961\u20132024; anomalies use the strictly trailing five-year yield baseline.",
         "dpi": 300
       },
       "n": 768,
@@ -238,7 +239,7 @@
           "rice_yoy_pct",
           "brent_oil_yoy_pct"
         ],
-        "source_note": "Sources: NOAA CPC RONI, ONI; HadSST4 Niño 3.4; DWD GPCC Precipitation Analysis Monthly v2025, 0.5-degree grid; monthly values end 2026-08; World Bank monthly inflation database through 2025-03; PBS Monthly Reviews from 2025-04 through 2026-10; World Bank Commodity Markets Pink Sheet; FAOSTAT Crops and livestock products, annual; State Bank of Pakistan policy target-rate series",
+        "source_note": "Sources: NOAA CPC RONI, ONI; HadSST4 Ni\u00f1o 3.4; DWD GPCC Precipitation Analysis Monthly v2025, 0.5-degree grid; monthly values end 2026-08; World Bank monthly inflation database through 2025-03; PBS Monthly Reviews from 2025-04 through 2026-10; World Bank Commodity Markets Pink Sheet; FAOSTAT Crops and livestock products, annual; State Bank of Pakistan policy target-rate series",
         "takeaway": "Largest absolute pairwise correlation is oni vs nino34 (r=0.99); this is descriptive, not causal evidence.",
         "dpi": 300
       },
@@ -257,7 +258,7 @@
         "series": "food_cpi_yoy_pct",
         "period": 12,
         "source_note": "World Bank monthly inflation database through 2025-03; PBS Monthly Reviews from 2025-04 through 2026-10",
-        "takeaway": "STL separates trend, repeating 12-month seasonality, and remainder over 2009-07–2026-10; components are descriptive.",
+        "takeaway": "STL separates trend, repeating 12-month seasonality, and remainder over 2009-07\u20132026-10; components are descriptive.",
         "dpi": 300
       },
       "n": 208,
@@ -275,7 +276,7 @@
         "series": "rainfall_mm",
         "period": 12,
         "source_note": "DWD GPCC Precipitation Analysis Monthly v2025, 0.5-degree grid; monthly values end 2026-08",
-        "takeaway": "STL separates trend, repeating 12-month seasonality, and remainder over 1981-01–2026-08; components are descriptive.",
+        "takeaway": "STL separates trend, repeating 12-month seasonality, and remainder over 1981-01\u20132026-08; components are descriptive.",
         "dpi": 300
       },
       "n": 548,
@@ -295,6 +296,81 @@
       "n": 36,
       "period": {
         "start": "1961",
+        "end": "2026-10-01"
+      }
+    },
+    "T-ST-01": {
+      "id": "T-ST-01",
+      "kind": "table",
+      "payload": "results/tables/stationarity_diagnostics.csv",
+      "stage": "s05_stationarity_lag_granger",
+      "params": {
+        "description": "ADF and KPSS unit-root/stationarity diagnostics for monthly variables; disagreements are explicit and determine the conservative first-difference primary transform.",
+        "fdr_q": 0.05
+      },
+      "n": 10,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "T-LAG-01": {
+      "id": "T-LAG-01",
+      "kind": "table",
+      "payload": "results/tables/cross_correlation_lags.csv",
+      "stage": "s05_stationarity_lag_granger",
+      "params": {
+        "description": "Prewhitened cross-correlations at lags 0-24 months; approximate Student-t p-values receive Benjamini-Hochberg adjustment within each 25-lag link family. Confidence bands are approximate.",
+        "fdr_q": 0.05
+      },
+      "n": 125,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "T-LAG-02": {
+      "id": "T-LAG-02",
+      "kind": "table",
+      "payload": "results/tables/cross_correlation_placebos.csv",
+      "stage": "s05_stationarity_lag_granger",
+      "params": {
+        "description": "Descriptive circular-shift placebo peaks at predeclared 12, 24, and 36 month shifts; these rows are diagnostics, not inferential p-values.",
+        "fdr_q": 0.05
+      },
+      "n": 15,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "T-GR-01": {
+      "id": "T-GR-01",
+      "kind": "table",
+      "payload": "results/tables/granger_tests.csv",
+      "stage": "s05_stationarity_lag_granger",
+      "params": {
+        "description": "Bivariate Granger predictive-precedence tests on transformed stationary series; AIC lag is primary, BIC is sensitivity, and both five-link p-value families receive BH adjustment. This is not causal identification.",
+        "fdr_q": 0.05
+      },
+      "n": 5,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "T-LAG-03": {
+      "id": "T-LAG-03",
+      "kind": "table",
+      "payload": "results/tables/cross_correlation_peak_summary.csv",
+      "stage": "s05_stationarity_lag_granger",
+      "params": {
+        "description": "Largest absolute prewhitened cross-correlation selected over lags 0-24 for each link, with approximate confidence band and within-link BH-adjusted p-value.",
+        "fdr_q": 0.05
+      },
+      "n": 5,
+      "period": {
+        "start": "1981-01-01",
         "end": "2026-10-01"
       }
     }

@@ -1,0 +1,16 @@
+shift_months,peak_lag_months,peak_abs_correlation,n,link_id,predictor,outcome
+12,0,0.0781044541423515,543,L-ENSO-RAIN,roni,rain_anom_mm
+24,8,0.0631510161506632,535,L-ENSO-RAIN,roni,rain_anom_mm
+36,8,0.054493516754676424,535,L-ENSO-RAIN,roni,rain_anom_mm
+12,9,0.20310167315668498,197,L-SPI-FOOD,spi_3,food_cpi_yoy_pct
+24,0,0.15186736918817823,206,L-SPI-FOOD,spi_3,food_cpi_yoy_pct
+36,24,0.25199156370709697,182,L-SPI-FOOD,spi_3,food_cpi_yoy_pct
+12,1,0.5603503491399473,207,L-WHEAT-FOOD,wheat_yoy_pct,food_cpi_yoy_pct
+24,0,0.24505446274190132,208,L-WHEAT-FOOD,wheat_yoy_pct,food_cpi_yoy_pct
+36,12,0.15402459996944515,196,L-WHEAT-FOOD,wheat_yoy_pct,food_cpi_yoy_pct
+12,24,0.3935671215749238,184,L-RICE-FOOD,rice_yoy_pct,food_cpi_yoy_pct
+24,12,0.2605953191259242,196,L-RICE-FOOD,rice_yoy_pct,food_cpi_yoy_pct
+36,0,0.2471885737218805,208,L-RICE-FOOD,rice_yoy_pct,food_cpi_yoy_pct
+12,7,0.26784904840206253,120,L-FOOD-RATE,food_cpi_yoy_pct,policy_rate_pct
+24,9,0.2430018569896908,118,L-FOOD-RATE,food_cpi_yoy_pct,policy_rate_pct
+36,21,0.1932235024485393,116,L-FOOD-RATE,food_cpi_yoy_pct,policy_rate_pct
