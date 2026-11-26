@@ -10,7 +10,7 @@
 | 5 Stationarity, lag and association analysis | passed | ADF/KPSS for 10 variables; 125 prewhitened lag tests with per-link BH-FDR; 15 circular-shift diagnostics; five AIC-primary/BIC-sensitivity Granger links. Full suite 26 passed without warnings. Association and Granger limitations are documented in the verification log. |
 | 6 VAR and impulse response | passed | Pakistan 7-variable VAR, AIC/BIC selection, stability checks, residual diagnostics, orthogonalized/generalized IRFs with 12-month moving-block bootstrap, FEVD, and two ordering sensitivities are registered. 31 tests pass without warnings. Residual whiteness/normality are rejected and documented as material interpretation limits; global VAR unavailable for lack of aligned global rainfall. |
 | 7 Pakistan modules | passed | Seasonal ENSO/rainfall analysis, SPI-3 drought episodes, ENSO warning contingency, annual crop comparisons, and flood CPI benchmark event studies are registered. Full suite 33 passed; ordered prerequisites and s07 contract passed. Limitations are recorded in DECISIONS.md and the verification log. Gate-7 commit created. |
-| 8 Global module | not started |  |
+| 8 Global module | passed | Global GPCC regional analysis (7 configured boxes + Pakistan national boundary), episode-level ENSO composites plus a separately labeled season-row sensitivity, FAOSTAT World yield comparisons, and oil-controlled World Bank commodity lags are registered. 37 tests pass; ordered prerequisites and s08 contract pass. Global tests are exploratory; global VAR lacks a defensible monthly inflation aggregate. |
 | 9 Forecasting | not started |  |
 | 10 Lunar analysis | not started |  |
 | 11 Story and insights | not started |  |

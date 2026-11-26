@@ -1,0 +1,11 @@
+region,season,n_seasons,n_elnino_units,n_lanina_units,n_neutral_units,kruskal_statistic,pvalue,inference_unit,status,pvalue_bh,fdr_family_tests
+Argentina_Pampas,Summer,45,10,8,11,13.19611285266457,0.0013630145840900518,enso_episode,episode_level_estimable,0.013630145840900517,10
+Australia_East,Summer,45,10,8,11,6.442131661442019,0.039912495618415034,enso_episode,episode_level_estimable,0.09978123904603758,10
+Horn_of_Africa,Belg,45,12,10,9,0.5878360215053817,0.7453375986068902,enso_episode,episode_level_estimable,0.9294596513739173,10
+Horn_of_Africa,Deyr,45,6,6,10,4.570750988142294,0.10173585372332589,enso_episode,episode_level_estimable,0.16955975620554317,10
+India,Monsoon,44,9,10,11,0.18540241120885526,0.9114658004861705,enso_episode,episode_level_estimable,0.9294596513739173,10
+Indonesia,Wet,45,8,7,10,11.080087912087905,0.003926354247512571,enso_episode,episode_level_estimable,0.016858769060547094,10
+Pakistan,Kharif,44,9,10,11,0.2859693711306761,0.8667673428456864,enso_episode,episode_level_estimable,0.9294596513739173,10
+Pakistan,Rabi,45,10,8,11,5.530909090909091,0.0629474803531212,enso_episode,episode_level_estimable,0.1258949607062424,10
+Southern_Africa,Summer,45,8,7,10,10.573714285714303,0.0050576307181641285,enso_episode,episode_level_estimable,0.016858769060547094,10
+US_Corn_Belt,Growing,44,12,10,9,0.14630376344085505,0.9294596513739172,enso_episode,episode_level_estimable,0.9294596513739173,10

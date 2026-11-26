@@ -115,3 +115,19 @@ phase7:
   flood_bootstrap_replications: 2000
   flood_bootstrap_block_months: 12
   forecast_variables: [food_cpi_yoy_pct, headline_cpi_yoy_pct]
+
+phase8:
+  rainfall_anomaly_baseline: [1981, 2010]
+  enso_threshold: 0.5
+  enso_lead_months: 6
+  fdr_q: 0.05
+  commodity_max_lag_months: 12
+  commodity_max_ar_lags: 12
+  commodity_hac_lags: 12
+  oil_control_variable: brent_oil_yoy_pct
+  crop_trailing_baseline_years: 5
+  minimum_enso_episodes_per_phase: 3
+  figure_dpi: 300
+  rainfall_unit: mm/month
+  commodity_variables: [wheat_usd_mt, rice_usd_mt, maize_usd_mt, soybeans_usd_mt, sugar_usd_kg]
+  crops: [wheat, rice, maize, soybean, sugarcane, cotton]

@@ -1,4 +1,35 @@
 regions:
+  global_comparison:
+    boundary_method: configured_rectangular_boxes_cell_centers_cos_lat_weighted
+    source_note: "Pakistan uses the existing national-boundary aggregate; all other regions use approximate analysis boxes, not administrative or crop-area boundaries. GPCC v2025 0.5-degree gauge grid."
+    regions:
+      India:
+        bounds: [68, 8, 89, 30]
+        seasons: [{name: Monsoon, months: [6, 7, 8, 9], wraps_year: false}]
+      Australia_East:
+        bounds: [140, -39, 154, -22]
+        seasons: [{name: Summer, months: [12, 1, 2, 3], wraps_year: true}]
+      Southern_Africa:
+        bounds: [15, -35, 35, -22]
+        seasons: [{name: Summer, months: [11, 12, 1, 2, 3], wraps_year: true}]
+      Horn_of_Africa:
+        bounds: [38, -5, 51, 12]
+        seasons:
+          - {name: Belg, months: [3, 4, 5], wraps_year: false}
+          - {name: Deyr, months: [10, 11, 12], wraps_year: false}
+      Indonesia:
+        bounds: [95, -11, 141, 6]
+        seasons: [{name: Wet, months: [11, 12, 1, 2, 3], wraps_year: true}]
+      Argentina_Pampas:
+        bounds: [-65, -40, -57, -28]
+        seasons: [{name: Summer, months: [12, 1, 2, 3], wraps_year: true}]
+      US_Corn_Belt:
+        bounds: [-104, 36, -80, 44]
+        seasons: [{name: Growing, months: [4, 5, 6, 7, 8, 9], wraps_year: false}]
+      Pakistan:
+        seasons:
+          - {name: Kharif, months: [6, 7, 8, 9], wraps_year: false}
+          - {name: Rabi, months: [12, 1, 2, 3], wraps_year: true}
   pakistan:
     source_boundary: NaturalEarth-10m-admin1-states-provinces.zip
     boundary_admin_field: admin

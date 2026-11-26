@@ -288,3 +288,57 @@ def aggregate_gpcc_regions(
                 "frequency": "monthly",
             })
     return pd.DataFrame(rows).sort_values(["date", "region"]).reset_index(drop=True)
+
+
+def aggregate_gpcc_global_boxes(
+    nc_gz_paths: Iterable[Path],
+    region_config: dict[str, dict[str, object]],
+) -> pd.DataFrame:
+    """Extract area-weighted GPCC rainfall for configured lon/lat boxes.
+
+    The boxes are analysis regions, not administrative or crop-area boundaries.
+    Output rainfall is in mm/month with observed land-cell coverage retained.
+    """
+    rows: list[dict[str, object]] = []
+    paths = sorted(Path(path) for path in nc_gz_paths)
+    if not paths or not region_config:
+        raise ValueError("global GPCC extraction requires archives and configured regions")
+    for archive in paths:
+        with gzip.open(archive, "rb") as source, tempfile.NamedTemporaryFile(suffix=".nc", delete=False) as target:
+            shutil.copyfileobj(source, target)
+            temp_path = Path(target.name)
+        try:
+            with xr.open_dataset(temp_path) as ds:
+                if ds["precip"].attrs.get("units") != "mm/month":
+                    raise ValueError(f"Unexpected GPCC units in {archive.name}")
+                lon = ds.lon.values.astype(float)
+                lat = ds.lat.values.astype(float)
+                times = pd.DatetimeIndex(ds.time.values)
+                for name, definition in region_config.items():
+                    min_lon, min_lat, max_lon, max_lat = map(float, definition["bounds"])
+                    lon_ix = np.flatnonzero((lon >= min_lon) & (lon <= max_lon))
+                    lat_ix = np.flatnonzero((lat >= min_lat) & (lat <= max_lat))
+                    if not len(lon_ix) or not len(lat_ix):
+                        raise ValueError(f"Configured box for {name} has no GPCC grid centers")
+                    values = ds["precip"].isel(lon=lon_ix, lat=lat_ix).load().values.astype(float)
+                    lat_weights = np.cos(np.deg2rad(lat[lat_ix]))[:, None]
+                    land_mask = np.isfinite(values).any(axis=0)
+                    n_land = int(land_mask.sum())
+                    if n_land == 0:
+                        raise ValueError(f"No observed GPCC land cells within {name} box")
+                    for i, time in enumerate(times):
+                        grid = values[i]
+                        valid = land_mask & np.isfinite(grid) & (grid >= 0)
+                        n_valid = int(valid.sum())
+                        rain = float(np.average(grid[valid], weights=np.broadcast_to(lat_weights, grid.shape)[valid])) if n_valid else np.nan
+                        rows.append({"date": pd.Timestamp(time.year, time.month, 1), "region": name,
+                                     "rainfall_mm": rain, "n_land_cells": n_land, "n_valid_cells": n_valid,
+                                     "coverage_pct": 100.0 * n_valid / n_land if n_land else np.nan,
+                                     "unit": "mm/month", "frequency": "monthly",
+                                     "source_archive": archive.name})
+        finally:
+            temp_path.unlink(missing_ok=True)
+    output = pd.DataFrame(rows).sort_values(["region", "date"]).reset_index(drop=True)
+    if output.duplicated(["region", "date"]).any():
+        raise ValueError("global GPCC extraction contains duplicate region-months")
+    return output

@@ -12,8 +12,13 @@ def _prewhiten_pair(x: pd.Series, y: pd.Series, max_ar: int = 12) -> tuple[np.nd
     pair = pd.concat([x.rename("x"), y.rename("y")], axis=1).dropna()
     if len(pair) < max(36, 3 * max_ar) or not pair.index.is_monotonic_increasing:
         raise ValueError("need at least 36 paired regular observations for prewhitening")
-    if isinstance(pair.index, pd.DatetimeIndex) and not pair.index.to_period("M").is_unique:
-        raise ValueError("duplicate monthly observations")
+    if isinstance(pair.index, pd.DatetimeIndex):
+        if not pair.index.to_period("M").is_unique:
+            raise ValueError("duplicate monthly observations")
+        expected = pd.date_range(pair.index.min(), pair.index.max(), freq="MS")
+        if not pair.index.equals(expected):
+            raise ValueError("prewhitening requires complete monthly observations; internal gaps are not treated as adjacent months")
+        pair.index = pd.DatetimeIndex(pair.index, freq="MS")
     best = (np.inf, 0)
     for lag in range(0, min(max_ar, max(1, len(pair) // 5)) + 1):
         if lag == 0:

@@ -1,0 +1,11 @@
+region,season,n_seasons,n_elnino_units,n_lanina_units,n_neutral_units,kruskal_statistic,pvalue,inference_unit,status,pvalue_bh,fdr_family_tests
+Argentina_Pampas,Summer,45,12,14,19,11.528684028912863,0.003137459087479481,season_row_sensitivity,nonindependent_season_row_sensitivity,0.010458196958264937,10
+Australia_East,Summer,45,12,14,19,9.129228869274641,0.010413893669480027,season_row_sensitivity,nonindependent_season_row_sensitivity,0.02603473417370007,10
+Horn_of_Africa,Belg,45,13,19,13,2.1461010385495456,0.341963757664975,season_row_sensitivity,nonindependent_season_row_sensitivity,0.48851965380710716,10
+Horn_of_Africa,Deyr,45,9,11,25,3.688703850095152,0.15812776633454292,season_row_sensitivity,nonindependent_season_row_sensitivity,0.26354627722423823,10
+India,Monsoon,44,11,17,16,0.12690811861932616,0.9385172344399301,season_row_sensitivity,nonindependent_season_row_sensitivity,0.9385172344399301,10
+Indonesia,Wet,45,11,12,22,15.190513833992071,0.0005028307543265021,season_row_sensitivity,nonindependent_season_row_sensitivity,0.005028307543265021,10
+Pakistan,Kharif,44,11,17,16,1.0772322152001266,0.5835552715365719,season_row_sensitivity,nonindependent_season_row_sensitivity,0.7294440894207149,10
+Pakistan,Rabi,45,12,14,19,6.631299262649378,0.036310452506434616,season_row_sensitivity,nonindependent_season_row_sensitivity,0.07262090501286923,10
+Southern_Africa,Summer,45,11,12,22,13.771497584541066,0.001022250415492564,season_row_sensitivity,nonindependent_season_row_sensitivity,0.005111252077462819,10
+US_Corn_Belt,Growing,44,14,18,12,0.3260942760942669,0.8495511412889857,season_row_sensitivity,nonindependent_season_row_sensitivity,0.9385172344399301,10
