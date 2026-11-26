@@ -1,0 +1,76 @@
+{
+  "historical_nino34_source": "NOAA PSL HadISST-based long Ni\u00f1o 3.4 anomaly, 1981-2010 base",
+  "nino_monthly_first_valid": "1870-01-01",
+  "nino_monthly_last_valid": "2026-09-01",
+  "nino_monthly_rows": 1884,
+  "nino_monthly_missing": 3,
+  "djf_first_valid_year": 1871,
+  "djf_last_valid_year": 2026,
+  "registered_in_sample_start": 1867,
+  "actual_in_sample_start": 1871,
+  "in_sample_end": 2015,
+  "in_sample_years": 145,
+  "effective_cycles_in_sample": 7.790254123462097,
+  "out_of_sample": {
+    "oos_start_year": 2016,
+    "oos_end_year": 2026,
+    "n_years": 11,
+    "n_effective_cycles": 0.5909847955729867,
+    "n_targeted_bin_years": 5,
+    "mean_target_bins_c": 0.03466666666666664,
+    "mean_remaining_bins_c": 0.12222222222222218,
+    "elnino_bin_mean_c": 0.5577777777777777,
+    "lanina_bin_mean_c": -0.75,
+    "registered_direction_score_c": 1.3077777777777777,
+    "inference": "descriptive only; fewer than one effective nodal cycle"
+  },
+  "proxy": {
+    "sample_start_year": 1706,
+    "sample_end_year": 1866,
+    "n_years": 161,
+    "n_effective_cycles": 8.649868371568258,
+    "mean_soi_el_nino_bins": -3.2324399999999995,
+    "mean_soi_lanina_bins": 0.38057692307692315,
+    "registered_direction_score_soi": 3.6130169230769225
+  },
+  "roni_first_djf_year": 1950,
+  "roni_last_djf_year": 2026,
+  "roni_djf_rows": 77,
+  "surrogate_replications": 5000,
+  "random_seeds": {
+    "nino34": 473,
+    "proxy": 474
+  },
+  "tested_individual_tide_year_bins": [
+    1,
+    10,
+    13,
+    3,
+    12,
+    16
+  ],
+  "individual_bin_tests_n": 6,
+  "all_primary_family_statistics_n": 8,
+  "primary_six_bins_vs_other_effect_c": -0.013951837212706757,
+  "primary_six_bins_vs_other_p": 0.9072185562887423,
+  "primary_six_bins_vs_other_q_bh_all8": 0.9072185562887423,
+  "registered_direction_score_c": 0.4572463768115942,
+  "registered_direction_p_surrogate_one_sided": 0.010997800439912017,
+  "astronomy": {
+    "node_longitude_period_years": 18.613260145821386,
+    "standstill_interval_mean_years": 18.626026715127608,
+    "standstill_interval_sd_years": 0.22220632440788599,
+    "n_ascending_node_events": 2241,
+    "n_major_standstills": 9,
+    "declination_sampling_hours": 6
+  },
+  "node_standstill_period_abs_difference_years": 0.012766569306222664,
+  "standstill_reference_checks": {
+    "1987": true,
+    "2006": true,
+    "2025": true
+  },
+  "astronomy_method": "PyEphem 4.2.1 geocentric ecliptic node crossings and geocentric declination maxima; configured six-hour grid",
+  "intervals": "No interpolation of missing SST months; phase-randomized surrogate null bands are not confidence intervals",
+  "interpretation": "possible association only; deterministic tide phase is not Granger-tested and is not used to forecast ENSO"
+}

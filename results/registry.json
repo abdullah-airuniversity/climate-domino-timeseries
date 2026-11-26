@@ -6,7 +6,8 @@
     "s06_var_irf": "9385ca3055e51ad82bd003c6a4ffa509a3cd90d9a828c196f3b2efe4f8ee92a7",
     "s07_pakistan_modules": "adb1ce99eac8cbb7444ebe2e6bbca93e538cd8cd2a004f44aa203aa1e1e01480",
     "s08_global_module": "4f90176e51ae2201d0809f92960451233492b198cd00491afd78f22379b509e4",
-    "s09_forecasting": "dfe97f59e8336318dbe8011b2f907469336e02a8097031acaffb9ba010b2bea2"
+    "s09_forecasting": "f7708af3eba3ffdd9fbc2ff2082a5de7f1370ac20ef28447c99f6510367312df",
+    "s10_lunar": "1f04d5b8bee29de7edbeb48e98414b36969d9ce4e94f02f10b4f2dc482f2940e"
   },
   "results": {
     "T-EDA-01": {
@@ -2642,6 +2643,178 @@
       "period": {
         "start": "2009-07-01",
         "end": "2026-09-01"
+      }
+    },
+    "T-LUN-01": {
+      "id": "T-LUN-01",
+      "kind": "table",
+      "payload": "results\\tables\\lunar_nino34_annual.csv",
+      "stage": "s10_lunar",
+      "params": {
+        "config": "analysis.yaml:phase10",
+        "seed": 473,
+        "surrogates": 5000
+      },
+      "n": 157,
+      "period": {
+        "start": "1871",
+        "end": "2026"
+      }
+    },
+    "T-LUN-02": {
+      "id": "T-LUN-02",
+      "kind": "table",
+      "payload": "results\\tables\\lunar_nino34_tideyear_composites.csv",
+      "stage": "s10_lunar",
+      "params": {
+        "config": "analysis.yaml:phase10",
+        "seed": 473,
+        "surrogates": 5000
+      },
+      "n": 19,
+      "period": {
+        "start": "1871",
+        "end": "2026"
+      }
+    },
+    "T-LUN-03": {
+      "id": "T-LUN-03",
+      "kind": "table",
+      "payload": "results\\tables\\lunar_surrogate_tests.csv",
+      "stage": "s10_lunar",
+      "params": {
+        "config": "analysis.yaml:phase10",
+        "seed": 473,
+        "surrogates": 5000
+      },
+      "n": 16,
+      "period": {
+        "start": "1871",
+        "end": "2026"
+      }
+    },
+    "T-LUN-04": {
+      "id": "T-LUN-04",
+      "kind": "table",
+      "payload": "results\\tables\\lunar_analysis_summary.json",
+      "stage": "s10_lunar",
+      "params": {
+        "config": "analysis.yaml:phase10",
+        "seed": 473,
+        "surrogates": 5000
+      },
+      "n": 75,
+      "period": {
+        "start": "1871",
+        "end": "2026"
+      }
+    },
+    "T-LUN-05": {
+      "id": "T-LUN-05",
+      "kind": "table",
+      "payload": "results\\tables\\lunar_ascending_nodes.csv",
+      "stage": "s10_lunar",
+      "params": {
+        "config": "analysis.yaml:phase10",
+        "seed": 473,
+        "surrogates": 5000
+      },
+      "n": 2241,
+      "period": {
+        "start": "1871",
+        "end": "2026"
+      }
+    },
+    "T-LUN-06": {
+      "id": "T-LUN-06",
+      "kind": "table",
+      "payload": "results\\tables\\lunar_major_standstills.csv",
+      "stage": "s10_lunar",
+      "params": {
+        "config": "analysis.yaml:phase10",
+        "seed": 473,
+        "surrogates": 5000
+      },
+      "n": 9,
+      "period": {
+        "start": "1871",
+        "end": "2026"
+      }
+    },
+    "T-LUN-07": {
+      "id": "T-LUN-07",
+      "kind": "table",
+      "payload": "results\\tables\\lunar_roni_composites.csv",
+      "stage": "s10_lunar",
+      "params": {
+        "config": "analysis.yaml:phase10",
+        "seed": 473,
+        "surrogates": 5000
+      },
+      "n": 6,
+      "period": {
+        "start": "1871",
+        "end": "2026"
+      }
+    },
+    "T-LUN-08": {
+      "id": "T-LUN-08",
+      "kind": "table",
+      "payload": "results\\tables\\lunar_stahle_proxy_annual.csv",
+      "stage": "s10_lunar",
+      "params": {
+        "config": "analysis.yaml:phase10",
+        "seed": 473,
+        "surrogates": 5000
+      },
+      "n": 161,
+      "period": {
+        "start": "1871",
+        "end": "2026"
+      }
+    },
+    "T-LUN-09": {
+      "id": "T-LUN-09",
+      "kind": "table",
+      "payload": "results\\tables\\lunar_stahle_proxy_composites.csv",
+      "stage": "s10_lunar",
+      "params": {
+        "config": "analysis.yaml:phase10",
+        "seed": 473,
+        "surrogates": 5000
+      },
+      "n": 6,
+      "period": {
+        "start": "1871",
+        "end": "2026"
+      }
+    },
+    "F-LUN-01": {
+      "id": "F-LUN-01",
+      "kind": "figure",
+      "payload": "results\\figures\\F-LUN-01.png",
+      "stage": "s10_lunar",
+      "params": {
+        "dpi": 300
+      },
+      "n": null,
+      "period": {
+        "start": "1871",
+        "end": "2026"
+      }
+    },
+    "F-LUN-02": {
+      "id": "F-LUN-02",
+      "kind": "figure",
+      "payload": "results\\figures\\F-LUN-02.png",
+      "stage": "s10_lunar",
+      "params": {
+        "dpi": 300
+      },
+      "n": null,
+      "period": {
+        "start": "1871",
+        "end": "2026"
       }
     }
   }

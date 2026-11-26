@@ -31,7 +31,7 @@ Search date: 2026-11-24. This is a targeted search, not an exhaustive systematic
 
 ## Verified-source count and coverage
 
-There are 13 verified entries above (items 1–7 and 9–14); two supplementary records are explicitly unverified and excluded from the bibliography. Coverage includes Pakistan rainfall, Pakistan inflation and macro controls, global rainfall, crop yields, commodity prices, inflation methods, drought indices and the lunar hypothesis.
+There are 13 verified entries before the Phase 10 addendum (items 1–7 and 9–14); two supplementary records remain explicitly unverified and excluded from the bibliography. The Phase 10 addendum contributes three additional verified sources (16 total). Coverage includes Pakistan rainfall, Pakistan inflation and macro controls, global rainfall, crop yields, commodity prices, inflation methods, drought indices and the lunar hypothesis.
 
 ## Gap not found in search
 
@@ -40,3 +40,9 @@ In this targeted search, I did not find a single verified study that follows the
 ## Search limitations
 
 Search engines surfaced inaccessible publisher records and some recent publications; those were not promoted to verified citations unless an authoritative abstract/repository page could be opened. The commodity-price and lunar literatures need a deeper replication/critique search before their phases.
+
+
+### Lunar-cycle critiques, modeling context, and proxy metadata checked for Phase 10
+16. Ray, R. D. (2007). “Decadal Climate Variability: Is There a Tidal Connection?” *Journal of Climate*, 20(14), 3542–3560. https://doi.org/10.1175/JCLI4193.1. Reviews tidal links to decadal climate and argues that short records make an 18.6-year signal difficult to distinguish from broad bidecadal variability; it critiques a particular extreme-tide coincidence argument rather than directly testing or falsifying Yasuda's ENSO composite. Verified: yes (American Meteorological Society journal record/search result and DOI metadata checked).
+17. Joshi, M., Hall, R. A., Stevens, D. P., & Hawkins, E. (2023). “The modelled climatic response to the 18.6-year lunar nodal cycle and its role in decadal temperature trends.” *Earth System Dynamics*, 14, 443–455. https://doi.org/10.5194/esd-14-443-2023. Multicentennial coupled climate-model experiments report modeled global/regional climate responses to prescribed nodal-cycle modulation; this is modeling evidence on broader climate variables, not an empirical ENSO replication. Verified: yes (publisher full text opened).
+18. Stahle, D. W. et al. (1998). “Experimental dendroclimatic reconstruction of the Southern Oscillation.” *Bulletin of the American Meteorological Society*, 79, 2137–2152. https://doi.org/10.1175/1520-0477(1998)079<2137:EDROTS>2.0.CO;2. NOAA NCEI documents the winter DJF SOI tree-ring reconstruction for 1706–1977; this is the proxy used in our pre-instrumental sensitivity analysis and also cited in Yasuda. Verified: yes (NOAA NCEI metadata and linked publication record opened).

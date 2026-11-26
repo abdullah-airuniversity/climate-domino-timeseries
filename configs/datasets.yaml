@@ -25,3 +25,6 @@ datasets:
   pakistan_floods: {url: "https://www.ndma.gov.pk/", parser: flood_events, frequency: event, units: event_indicator, expected_columns: [year, event, source], license: public-sector records; verify terms}
   long_nino34: {url: "https://www.metoffice.gov.uk/hadobs/hadsst4/data/download.html", parser: hadsst_nino34, frequency: monthly, units: K_anomaly, expected_columns: [date, nino34_hadsst], license: Open Government Licence v3.0 as embedded in NetCDF metadata}
   hadisst_overlap: {url: "https://hadleyserver.metoffice.gov.uk/hadobs/hadisst/data/HadISST_sst.nc.gz", parser: hadisst_validate, frequency: monthly, units: degree_C_anomaly, expected_columns: [date, sst], license: HadISST terms to verify}
+
+  noaa_long_nino34: {url: "https://psl.noaa.gov/data/timeseries/month/data/nino34.long.anom.data", parser: noaa_long_nino34, frequency: monthly, units: degree_C_anomaly, expected_columns: [date, nino34_c], license: NOAA PSL public climate data; cite source and dataset notes}
+  stahle_soi_proxy: {url: "https://www.ncei.noaa.gov/pub/data/paleo/treering/reconstructions/soi_recon-noaa.txt", parser: stahle_soi_proxy, frequency: annual_DJF, units: dimensionless_SOI, expected_columns: [year, soi_proxy, soi_obs], license: NOAA NCEI public archive; cite DOI 10.25921/4m9h-fv47 and Stahle et al. 1998}

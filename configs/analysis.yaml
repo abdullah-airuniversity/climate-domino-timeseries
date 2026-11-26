@@ -149,3 +149,35 @@ phase9:
   interval_alpha: 0.05
   dm_hac_lags: 11
   figure_dpi: 300
+
+
+phase10:
+  nino_file: data/raw/NOAA-PSL-nino34-long-anom.data
+  nino_missing_sentinel: -99.99
+  roni_file: data/raw/NOAA-RONI.ascii.txt
+  soi_proxy_file: data/raw/NOAA-Stahle-SOI-reconstruction.txt
+  yasuda_epoch_year: 1969.25
+  yasuda_period_years: 18.613
+  yasuda_djf_offset: 0.458
+  in_sample_start_year: 1867
+  in_sample_end_year: 2015
+  out_of_sample_start_year: 2016
+  proxy_start_year: 1706
+  proxy_end_year: 1866
+  el_nino_tide_years: [1, 10, 13]
+  la_nina_tide_years: [3, 12, 16]
+  surrogate_replications: 5000
+  astronomy_start: "1860-01-01"
+  astronomy_end: "2027-01-01"
+  astronomy_step_hours: 6
+  standstill_minimum_separation_years: 15
+  standstill_peak_prominence_deg: 0.05
+  astronomical_period_bounds_years: [18.3, 18.9]
+  maximum_node_standstill_period_difference_years: 0.5
+  figure_dpi: 300
+
+  djf_months: [12, 1, 2]
+  djf_anchor_year_month: 1
+  roni_djf_center_month: 1
+  nino_base_period: [1981, 2010]
+  expected_standstill_years: [1987, 2006, 2025]
