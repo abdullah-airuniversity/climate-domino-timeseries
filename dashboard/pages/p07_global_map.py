@@ -7,6 +7,8 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
+from dashboard.components.theme import TOKENS, apply_plotly_theme, render_page_header
+
 from dashboard.components.data_loader import ROOT, get_entry, load_registered_table, render_unavailable
 
 PAKISTAN_CENTROID = (69.3, 30.4)
@@ -26,11 +28,7 @@ def _region_coords(root: Path) -> dict[str, tuple[float, float]]:
 
 
 def render(root: Path = ROOT) -> None:
-    st.title("7. Global Map: Exploratory ENSO-Phase Rainfall Effects")
-    st.caption(
-        "Episode-level Kruskal omnibus (`T-GLB-03`) and pairwise phase-versus-neutral median rainfall differences (`T-GLB-04`, 1981–2026). "
-        "Global tests are exploratory; rectangular boxes are approximate indicators, not crop-area-weighted exposure."
-    )
+    render_page_header("GLOBAL PATTERNS · EXPLORATORY", "Exploratory ENSO-Phase Rainfall Effects", "Regional differences in rainfall across ENSO episodes. Symbols use approximate regional box centroids, not crop-area exposure.")
 
     omni = load_registered_table("T-GLB-03", root)
     comp = load_registered_table("T-GLB-04", root)
@@ -72,21 +70,28 @@ def render(root: Path = ROOT) -> None:
             ],
             hoverinfo="text",
             marker=dict(
-                size=18,
+                size=16,
                 color=plot_df["median_difference_mm"],
-                colorscale="BrBG",
+                colorscale=[[0.0, TOKENS["pink"]], [0.5, TOKENS["page_bg"]], [1.0, TOKENS["green"]]],
                 cmid=0,
                 colorbar=dict(title="Median diff (mm)"),
-                line=dict(color="black", width=1),
+                line=dict(color=TOKENS["charcoal"], width=1),
             ),
         )
     )
     fig.update_layout(
         title=f"Exploratory Episode-Level {phase_choice} vs Neutral Median Seasonal Rainfall Difference (mm)",
-        geo=dict(showland=True, landcolor="rgb(243, 243, 243)", showcountries=True, countrycolor="rgb(204, 204, 204)"),
+        geo=dict(
+            showland=True,
+            landcolor=TOKENS["surface_subtle"],
+            showcountries=True,
+            countrycolor=TOKENS["border"],
+            bgcolor=TOKENS["surface"],
+        ),
         height=470,
         margin=dict(t=50, b=10, l=10, r=10),
     )
+    apply_plotly_theme(fig)
     st.plotly_chart(fig, use_container_width=True)
 
     st.subheader("Registered Global Phase Comparisons (`T-GLB-04` & `T-GLB-03`)")

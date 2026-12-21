@@ -1,8 +1,27 @@
-__pycache__/
-.pytest_cache/
+# Python environments and caches
 .venv/
 venv/
+__pycache__/
 *.py[cod]
+.pytest_cache/
+.pytest-tmp/
+
+# Local secrets and app state
+.streamlit/secrets.toml
+
+# Temporary presentation/editing assets and local working copies
+.presentation-draft/
+.presentation_work/
+tmp/
+working_source.pptx
+*.inspect.ndjson
 
 # Downloaded installer/package artifacts are not project source.
 tools/make-package/
+
+# Archive bundles are generated separately and should not be nested in Git.
+*.zip
+
+# Local fetch/debug logs
+pbs_links_found.txt
+pbs_log.csv

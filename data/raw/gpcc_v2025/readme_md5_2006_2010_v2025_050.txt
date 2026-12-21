@@ -1,0 +1,1 @@
+6c8fc4615e4f3d3defefa0b301b79205  gpcc_precipitation_analysis_monthly_2006_2010_v2025_050.nc.gz

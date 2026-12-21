@@ -47,11 +47,11 @@ Last updated: 2026-11-25 (column definitions/missingness cross-checked; SPI disp
 | `brent_oil_usd_bbl` | `float64` | USD / barrel | `[9.0, 150.0]` | 0 (0.0%) | World Bank Pink Sheet Crude oil Brent monthly price. Complete. |
 | `wheat_mom_pct`, `rice_mom_pct`, `maize_mom_pct`, `soybeans_mom_pct`, `sugar_mom_pct`, `brent_oil_mom_pct` | `float64` | % MoM | Realistic returns | 0 (0.0%) | Month-on-month log price returns for respective commodities. |
 | `wheat_yoy_pct`, `rice_yoy_pct`, `maize_yoy_pct`, `soybeans_yoy_pct`, `sugar_yoy_pct`, `brent_oil_yoy_pct` | `float64` | % YoY | Realistic YoY | 0 (0.0%) | Year-on-year percentage returns for respective commodities. |
-| `roni` | `float64` | °C anomaly | `[-2.5, 3.0]` | 1 (0.2%) | NOAA CPC Real-Time Oceanic Niño Index (centered 3-month mean). 2026-10 missing due to NOAA publishing latency. |
+| `roni` | `float64` | °C anomaly | `[-2.5, 3.0]` | 1 (0.2%) | NOAA CPC Relative Oceanic Niño Index (RONI): centered 3-month relative Niño 3.4 anomaly with the tropical-mean SST anomaly removed; values are indexed by season-center month. Adopted by NOAA CPC in February 2026. 2026-10 missing in the acquired file. |
 | `oni` | `float64` | °C anomaly | `[-2.5, 3.0]` | 1 (0.2%) | NOAA CPC Operational Oceanic Niño Index. 2026-10 missing due to latency. |
 | `nino34` | `float64` | °C anomaly | `[-3.0, 3.5]` | 0 (0.0%) | NOAA CPC monthly detrended Niño 3.4 SST anomaly. Complete through 2026-10. |
 | `nino34_hadsst` | `float64` | °C anomaly | `[-3.0, 3.5]` | 0 (0.0%) | UK Met Office HadSST4 monthly Niño 3.4 SST anomaly. Complete through 2026-10. |
-| `enso_phase` | `object` | Categorical | `El_Nino`, `La_Nina`, `Neutral` | 0 (0.0%) | NOAA CPC episode classification (requires RONI $\ge 0.5$ or $\le -0.5$ for $\ge 5$ consecutive months). |
+| `enso_phase` | `object` | Categorical | `El_Nino`, `La_Nina`, `Neutral` | 0 (0.0%) | Project-defined phase label: season-centered RONI at or above +0.5°C or at or below −0.5°C for at least five consecutive indexed seasons; otherwise Neutral. This project rule is not represented as NOAA's official episode classification. |
 | `roni_3m_change` | `float64` | °C change | `[-2.0, 2.0]` | 1 (0.2%) | 3-month momentum departure in RONI ($roni_t - roni_{t-3}$). |
 | `lunar_nodal_year` | `float64` | Years | `[0.0, 18.613)` | 0 (0.0%) | Elapsed progress through the 18.613-year astronomical lunar nodal tide cycle relative to June 2006 major standstill. |
 | `lunar_sin`, `lunar_cos` | `float64` | Component | `[-1.0, 1.0]` | 0 (0.0%) | Orthogonal harmonic trigonometric basis components ($\sin, \cos$ of $2\pi \times \text{lunar\_nodal\_year} / 18.613$). |

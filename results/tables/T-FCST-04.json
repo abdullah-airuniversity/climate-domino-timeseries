@@ -19,6 +19,7 @@
     "naive",
     "seasonal_naive",
     "sarima",
+    "sarimax_controls",
     "sarimax_climate_controls"
   ],
   "sarima_order": [
@@ -44,6 +45,7 @@
     "wheat_yoy_pct",
     "rice_yoy_pct"
   ],
+  "climate_ablation": "post-hoc exploratory matched-origin comparison of climate-plus-controls SARIMAX against controls-only SARIMAX; same model order, transforms, sample and persistent exogenous path; four-horizon BH correction",
   "var_excluded": "Phase 6 diagnostics rejected residual whiteness and normality",
   "fit_failures": 0,
   "rolling_origin_rule": "expanding monthly window, common origins; target outcomes after train_end",

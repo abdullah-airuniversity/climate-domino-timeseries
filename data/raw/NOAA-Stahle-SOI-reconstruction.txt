@@ -1,0 +1,403 @@
+# Stahle et al. 1998 Southern Oscillation Index Reconstruction
+#----------------------------------------------------------------------- 
+#               World Data Service for Paleoclimatology, Boulder 
+#                                  and 
+#                     NOAA Paleoclimatology Program 
+#----------------------------------------------------------------------- 
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available),
+# and date accessed when using these downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/6238
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-recon-6238.json
+#   Study_Level_JSON_Description: JSON metadata of this file's parent study, which includes all study metadata.
+#
+# Data_Type: Climate Reconstructions
+#
+# Dataset_DOI: 10.25921/4m9h-fv47
+#
+# Science_Keywords: Atmospheric and Oceanic Circulation Patterns Reconstruction
+#-------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/reconstructions/soi_recon-noaa.txt
+#   Data_Download_Description: NOAA Template File; Southern Oscillation Index Reconstruction Data
+#
+# Original_Source_URL: 
+#   Original_Source_Description: 
+#
+#-------------------
+# Contribution_Date
+#   Date: 1998-11-01
+#-------------------
+# File_Last_Modified_Date
+#   Date: 2024-05-01
+#-------------------
+# Title
+#   Study_Name: Stahle et al. 1998 Southern Oscillation Index Reconstruction
+#-------------------
+# Investigators
+#   Investigators: Stahle, D.W.; D'Arrigo, R.D.; Krusic, P.J.; Cleaveland, M.K.; Cook, E.R.(https://orcid.org/0000-0001-7478-4176); Allan, R.J.; Cole, J.E.; Dunbar, R.B.; Therrell, M.D.; Gay, D.A.; Moore, M.D.; Stokes, M.A.; Burns, B.T.; Villanueva-Diaz, J.; Thompson, L.G.
+#-------------------
+# Description_Notes_and_Keywords
+#   Description: EXPERIMENTAL DENDROCLIMATIC RECONSTRUCTION OF THE SOUTHERN OSCILLATION  This file documents reconstruction of the winter (DJF) season of Allan's version of the Southern Oscillation Index (SOI).  It was reconstructed by using the factor scores from a Principal Components Analysis (PCA) of time t and selected t-1 and t+1 lags of 14 tree-ring chronologies from northern Mexico (Durango and Chihuahua), the southwestern U.S.A. (Arizona, Utah and New Mexico) and Java, Indonesia plus the first two factor scores from a network of 9 chronologies in OK and TX as independent variables.  All chronologies were compiled from indices of tree growth (earlywood or total ring width) detrended to remove biological trends (Cook 1985).  The dependent variable was winter (DJF) average SOI compiled by R. Allan, based on normalized Tahiti minus Darwin sea level pressure, multiplied by 10 (Allan et al. 1996), adjusted so the mean of the period 1879-1977 equals 0.0.  The reconstruction is the basis for the paper (D.W. Stahle et al. 1998).
+#-------------------
+# Publication
+#   Authors: Stahle, D.W., R.D. D'Arrigo, P.J. Krusic, M.K. Cleaveland, E.R. Cook,R.J. Allan, J.E. Cole, R.B. Dunbar, M.D. Therrell, D.A. Gay, M.D. Moore,M.A. Stokes, B.T. Burns, J. Villanueva-Diaz and L.G. Thompson
+#   Journal_Name: Bulletin of the American Meteorological Society
+#   Published_Title: Experimental dendroclimatic reconstruction of the Southern Oscillation
+#   Published_Date_or_Year: 1998-10-01
+#   Volume: 79
+#   Issue: 10
+#   Pages: 2137-2152
+#   Report_Number: 
+#   DOI: 10.1175/1520-0477(1998)079<2137:EDROTS>2.0.CO;2
+#   Full_Citation: 
+#   Abstract: Exactly dated tree-ring chronologies from ENSO-sensitive regions in subtropical North America and Indonesia together register the strongest ENSO signal yet detected in tree-ring data worldwide and have been used to reconstruct the winter Southern Oscillation index (SOI) from 1706 to 1977. This reconstruction explains 53% of the variance in the instrumental winter SOI during the boreal cool season (December–February) and was verified in the time, space, and frequency domains by comparisons with independent instrumental SOI and sea surface temperature (SST) data. The large-scale SST anomaly patterns associated with ENSO in the equatorial and North Pacific during the 1879–1977 calibration period are reproduced in detail by this reconstruction. Cross-spectral analyses indicate that the reconstruction reproduces over 70% of the instrumental winter SOI variance at periods between 3.5 and 5.6 yr, and over 88% in the 4-yr frequency band. Oscillatory modes of variance identified with singular spectrum analysis at ~3.5,4.0, and 5.8 yr in both the instrumental and reconstructed series exhibit regimelike behavior over the 272-yr reconstruction. The tree-ring estimates also suggest a statistically significant increase in the interannual variability of winter SOI, more frequent cold events, and a slightly stronger sea level pressure gradient across the equatorial Pacific from the mid–nineteenth to twentieth centuries. Some of the variability in this reconstruction must be associated with background climate influences affecting the ENSO teleconnection to subtropical North America and may not arise solely from equatorial ENSO forcing. However, there is some limited independent support for the nineteenth to twentieth century changes in tropical Pacific climate identified in this reconstruction and, if substantiated, it will have important implications to the low-frequency dynamics of ENSO.
+#-------------------
+# Publication
+#   Authors: R.J. Allan, J. Lindesay, and D. Parker
+#   Journal_Name: 
+#   Published_Title: El Niño Southern Oscillation and Climatic Variability
+#   Published_Date_or_Year: 1996-08-01
+#   Volume: 
+#   Issue: 
+#   Pages: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: Allan, R.J., J. Lindesay, and D. Parker. 1996. El Niño Southern Oscillation and Climatic Variability. CSIRO Publishing. 408 pp.
+#   Abstract:
+#-------------------
+# Funding_Agency
+#   Funding_Agency_Name: 
+#   Grant_Number: 
+#-------------------
+# Site_Information
+#   Site_Name: Tropical Pacific
+#   Location: Pacific Ocean
+#   Northernmost_Latitude: 20
+#   Southernmost_Latitude: -20
+#   Easternmost_Longitude: -80
+#   Westernmost_Longitude: 145
+#   Elevation_m: 
+#-------------------
+# Data_Collection
+#   Collection_Name: SOI_Stahle1998
+#   First_Year: 1706
+#   Last_Year: 1998
+#   Time_Unit: CE
+#   Core_Length_m: 
+#   Parameter_Keywords: reconstructions
+#   Notes: 
+#-------------------
+# Chronology_Information
+#   Chronology:
+#-------------------
+# Variables 
+#
+# PaST_Thesaurus_Download_Resource:  https://www.ncdc.noaa.gov/paleo/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Variables format: shortname <tab> what,material,error,units,seasonality,data_type,detail,method, C(har) or N(umeric) data,additional information
+#
+## age	age,,,year Common Era,,climate reconstructions;tree ring;instrumental,,,N,
+## soi	Southern Oscillation Index,,,dimensionless,Dec-Feb,climate reconstructions;tree ring,,,N,Allan's version of the Southern Oscillation Index (SOI)
+## soi_obs	Southern Oscillation Index,,,dimensionless,Dec-Feb,instrumental,,,N,Allan's version of the Southern Oscillation Index (SOI); mean over 1879-1977 set to 0.0
+#-------------------------------
+# Data: 
+# Missing_Values: NA
+age	soi	soi_obs
+1706	-2.737	NA
+1707	2.022	NA
+1708	-2.449	NA
+1709	4.547	NA
+1710	-4.538	NA
+1711	-1.837	NA
+1712	-2.562	NA
+1713	-5.815	NA
+1714	-2.749	NA
+1715	0.040	NA
+1716	1.459	NA
+1717	5.445	NA
+1718	-4.631	NA
+1719	-5.906	NA
+1720	-1.639	NA
+1721	-4.417	NA
+1722	0.810	NA
+1723	-8.015	NA
+1724	-1.085	NA
+1725	6.290	NA
+1726	-7.089	NA
+1727	-6.683	NA
+1728	-0.628	NA
+1729	2.543	NA
+1730	0.649	NA
+1731	-1.728	NA
+1732	-1.531	NA
+1733	3.908	NA
+1734	-1.372	NA
+1735	-1.053	NA
+1736	2.708	NA
+1737	-4.434	NA
+1738	-1.712	NA
+1739	6.189	NA
+1740	-3.938	NA
+1741	-5.903	NA
+1742	4.888	NA
+1743	0.954	NA
+1744	-3.698	NA
+1745	-6.380	NA
+1746	-10.926	NA
+1747	-9.919	NA
+1748	5.997	NA
+1749	-7.922	NA
+1750	-3.797	NA
+1751	-1.083	NA
+1752	7.308	NA
+1753	0.904	NA
+1754	-0.652	NA
+1755	6.548	NA
+1756	-0.799	NA
+1757	-0.033	NA
+1758	-0.312	NA
+1759	-4.421	NA
+1760	-2.414	NA
+1761	3.131	NA
+1762	-4.499	NA
+1763	-3.421	NA
+1764	0.333	NA
+1765	2.621	NA
+1766	-0.945	NA
+1767	1.405	NA
+1768	2.306	NA
+1769	-5.073	NA
+1770	-9.214	NA
+1771	-4.915	NA
+1772	4.017	NA
+1773	4.846	NA
+1774	-4.093	NA
+1775	-2.808	NA
+1776	0.979	NA
+1777	-0.896	NA
+1778	2.418	NA
+1779	-0.406	NA
+1780	-3.327	NA
+1781	1.907	NA
+1782	-0.386	NA
+1783	-7.076	NA
+1784	-7.256	NA
+1785	3.774	NA
+1786	6.341	NA
+1787	-1.971	NA
+1788	-6.663	NA
+1789	0.141	NA
+1790	6.355	NA
+1791	-1.274	NA
+1792	-7.333	NA
+1793	-6.516	NA
+1794	1.004	NA
+1795	-2.532	NA
+1796	-1.851	NA
+1797	3.033	NA
+1798	3.545	NA
+1799	-4.088	NA
+1800	-5.286	NA
+1801	5.961	NA
+1802	2.289	NA
+1803	-4.691	NA
+1804	-9.672	NA
+1805	5.599	NA
+1806	6.619	NA
+1807	-3.008	NA
+1808	3.356	NA
+1809	2.306	NA
+1810	-3.357	NA
+1811	-1.428	NA
+1812	2.108	NA
+1813	2.419	NA
+1814	-2.876	NA
+1815	-5.836	NA
+1816	-11.171	NA
+1817	0.299	NA
+1818	1.564	NA
+1819	0.247	NA
+1820	3.960	NA
+1821	-3.784	NA
+1822	-3.570	NA
+1823	1.667	NA
+1824	-3.947	NA
+1825	-12.290	NA
+1826	3.017	NA
+1827	-2.454	NA
+1828	-7.342	NA
+1829	-2.807	NA
+1830	1.985	NA
+1831	2.464	NA
+1832	0.566	NA
+1833	-6.170	NA
+1834	-5.607	NA
+1835	-3.330	NA
+1836	1.040	NA
+1837	-2.772	NA
+1838	-1.593	NA
+1839	-7.744	NA
+1840	-3.033	NA
+1841	0.201	NA
+1842	1.282	NA
+1843	-1.535	NA
+1844	-2.473	NA
+1845	-1.237	NA
+1846	-2.841	NA
+1847	3.587	NA
+1848	-4.266	NA
+1849	-3.522	NA
+1850	-2.070	NA
+1851	4.075	NA
+1852	-7.528	NA
+1853	-5.482	NA
+1854	4.458	NA
+1855	3.131	NA
+1856	-8.866	NA
+1857	0.292	NA
+1858	-1.198	NA
+1859	1.424	NA
+1860	1.947	NA
+1861	3.436	NA
+1862	2.350	NA
+1863	2.311	NA
+1864	6.702	NA
+1865	-4.463	NA
+1866	-0.319	NA
+1867	0.078	NA
+1868	-3.515	NA
+1869	-10.665	NA
+1870	2.312	NA
+1871	4.425	NA
+1872	0.181	NA
+1873	-1.511	NA
+1874	-1.496	NA
+1875	-3.256	NA
+1876	0.450	9.98
+1877	-9.607	-8.22
+1878	-0.879	-16.52
+1879	4.667	13.88
+1880	6.055	2.68
+1881	-2.012	-6.72
+1882	-2.501	-0.92
+1883	5.364	1.08
+1884	-2.042	-13.02
+1885	-8.077	-11.02
+1886	-2.056	0.48
+1887	7.372	11.28
+1888	-2.982	-1.62
+1889	-8.922	-11.72
+1890	2.086	16.88
+1891	-2.003	2.38
+1892	0.354	-6.02
+1893	4.611	6.08
+1894	7.666	8.18
+1895	-1.368	1.28
+1896	-2.229	-0.82
+1897	-6.240	-13.52
+1898	-0.665	6.48
+1899	8.701	7.38
+1900	-0.492	-7.42
+1901	-4.743	-2.62
+1902	8.637	2.48
+1903	-5.858	-9.42
+1904	8.794	14.28
+1905	-7.502	-4.92
+1906	-11.506	-10.12
+1907	-3.296	2.18
+1908	-5.618	0.58
+1909	1.150	-5.62
+1910	8.354	7.18
+1911	-0.181	5.48
+1912	-4.821	-11.52
+1913	-1.521	-7.52
+1914	-7.762	-5.22
+1915	-12.314	-10.12
+1916	1.423	2.28
+1917	3.738	8.98
+1918	7.959	16.98
+1919	-9.767	-13.42
+1920	-9.455	-4.92
+1921	2.881	7.78
+1922	7.221	7.08
+1923	5.521	5.88
+1924	-7.600	-2.32
+1925	6.977	6.88
+1926	-7.502	-11.12
+1927	-6.530	2.58
+1928	-1.320	1.38
+1929	5.968	14.18
+1930	-5.255	7.18
+1931	-9.425	-5.22
+1932	-3.778	-0.72
+1933	-1.186	-2.52
+1934	4.864	3.38
+1935	0.228	-2.02
+1936	-5.487	-3.52
+1937	-4.556	-0.22
+1938	-0.513	4.38
+1939	8.325	11.58
+1940	-5.664	-6.22
+1941	-15.426	-17.12
+1942	-13.713	-10.32
+1943	5.970	9.98
+1944	-6.961	-6.02
+1945	-0.297	3.68
+1946	7.425	1.38
+1947	-3.435	-6.72
+1948	-6.869	-1.82
+1949	-6.385	-5.32
+1950	1.882	8.78
+1951	6.376	12.98
+1952	-2.924	-9.32
+1953	1.229	-7.22
+1954	3.325	-2.92
+1955	1.732	6.48
+1956	3.574	9.68
+1957	2.373	2.68
+1958	-4.788	-10.42
+1959	-1.259	-11.32
+1960	-1.753	1.18
+1961	-0.643	2.28
+1962	-1.238	7.38
+1963	3.741	3.08
+1964	0.094	-7.42
+1965	-1.445	-3.32
+1966	-7.397	-6.42
+1967	6.418	6.48
+1968	-4.904	1.08
+1969	-3.709	-7.92
+1970	-4.863	-7.52
+1971	9.215	10.88
+1972	2.595	2.98
+1973	-12.499	-11.72
+1974	4.807	16.88
+1975	-0.137	-1.02
+1976	1.159	13.48
+1977	-1.385	-6.22
+1978	NA	-15.12
+1979	NA	-0.92
+1980	NA	-2.72
+1981	NA	-2.32
+1982	NA	3.28
+1983	NA	-31.12
+1984	NA	0.78
+1985	NA	-1.12
+1986	NA	-2.12
+1987	NA	-13.02
+1988	NA	-3.32
+1989	NA	9.68
+1990	NA	-10.12
+1991	NA	-0.62
+1992	NA	-19.32
+1993	NA	-9.12
+1994	NA	-1.42
+1995	NA	-8.12
+1996	NA	-0.42

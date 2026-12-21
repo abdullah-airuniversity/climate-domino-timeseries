@@ -68,10 +68,15 @@ def _numeric_checks(root: Path) -> dict:
     forecasts = pd.read_csv(root / "results/tables/T-FCST-03.csv")
     primary_fc = forecasts.loc[forecasts.comparison == "sarimax_climate_controls_vs_seasonal_naive"]
     secondary_fc = forecasts.loc[forecasts.comparison == "sarimax_climate_controls_vs_sarima"]
-    assert len(primary_fc) == len(secondary_fc) == 4
+    climate_ablation = forecasts.loc[forecasts.comparison == "sarimax_climate_controls_vs_sarimax_controls"]
+    assert len(primary_fc) == len(secondary_fc) == len(climate_ablation) == 4
     assert int((primary_fc.p_fdr_bh < 0.05).sum()) == 3
     assert int((secondary_fc.p_fdr_bh < 0.05).sum()) == 0
     assert abs(float(secondary_fc.p_fdr_bh.min()) - 0.3207455675) < 1e-8
+    assert climate_ablation.n.eq(76).all()
+    assert climate_ablation.ci95_low.lt(0).all() and climate_ablation.ci95_high.gt(0).all()
+    assert int((climate_ablation.p_fdr_bh < 0.05).sum()) == 0
+    assert abs(float(climate_ablation.p_fdr_bh.min()) - 0.2576558571) < 1e-8
 
     return {
         "pakistan_rabi_slope_mm_per_c": float(row.effect_mm_per_roni_c),
@@ -82,6 +87,8 @@ def _numeric_checks(root: Path) -> dict:
         "lunar_direction_bh_q": float(direction.p_fdr_bh_all8),
         "forecast_sarimax_vs_seasonal_naive_fdr_significant_horizons": int((primary_fc.p_fdr_bh < 0.05).sum()),
         "forecast_sarimax_vs_sarima_fdr_significant_horizons": int((secondary_fc.p_fdr_bh < 0.05).sum()),
+        "forecast_climate_ablation_fdr_significant_horizons": int((climate_ablation.p_fdr_bh < 0.05).sum()),
+        "forecast_climate_ablation_minimum_bh_q": float(climate_ablation.p_fdr_bh.min()),
     }
 
 

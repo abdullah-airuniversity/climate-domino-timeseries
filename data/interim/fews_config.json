@@ -1,0 +1,6895 @@
+{
+  "phenologymetrics": {
+    "amp_conus_year_data": {
+      "title": "Amp Data yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2003-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "dur_conus_year_data": {
+      "title": "DUR Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2003-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "eosn_conus_year_data": {
+      "title": "EOSN Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2003-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "eost_conus_year_data": {
+      "title": "EOST Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2003-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "maxn_conus_year_data": {
+      "title": "MAXN Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2003-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "maxt_conus_year_data": {
+      "title": "MAXT Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2003-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "sosn_conus_year_data": {
+      "title": "SOSN Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2003-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "sost_conus_year_data": {
+      "title": "SOST Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2003-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "tin_conus_year_data": {
+      "title": "TIN Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2003-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    }
+  },
+  "RCMAP": {
+    "anhb-native_westernconus_year_data": {
+      "title": "Annual-Herbaceous-Native",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "anhb_westernconus_year_data": {
+      "title": "Anhb Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "bare-native_westernconus_year_data": {
+      "title": "Bare-Ground-Native",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "bare_westernconus_year_data": {
+      "title": "Bare Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "cheatgrass-native_westernconus_week_data": {
+      "title": "Western CONUS Weekly Cheatgrass Data - Native Projection (5070)",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "firedanger_week",
+      "continuous": true,
+      "start": {
+        "granule_start": "2016-03-07",
+        "granule_end": "2016-03-13"
+      },
+      "end": {
+        "granule_start": "2026-09-21",
+        "granule_end": "2026-09-27"
+      }
+    },
+    "cheatgrass-native_westernconus_year_data": {
+      "title": "Cheatgrass-Native-Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "2016-01-01",
+        "granule_end": "2016-12-31"
+      },
+      "end": {
+        "granule_start": "2026-01-01",
+        "granule_end": "2026-12-31"
+      }
+    },
+    "cheatgrass_westernconus_week_data": {
+      "title": "Western CONUS Weekly Cheatgrass Data",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "firedanger_week",
+      "continuous": true,
+      "start": {
+        "granule_start": "2016-03-07",
+        "granule_end": "2016-03-13"
+      },
+      "end": {
+        "granule_start": "2026-09-21",
+        "granule_end": "2026-09-27"
+      }
+    },
+    "cheatgrass_westernconus_year_data": {
+      "title": "Cheatgrass-Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "2016-01-01",
+        "granule_end": "2016-12-31"
+      },
+      "end": {
+        "granule_start": "2026-01-01",
+        "granule_end": "2026-12-31"
+      }
+    },
+    "fieldbrome-native_westernconus_week_data": {
+      "title": "Western CONUS Weekly Field Brome Data - Native Projection (5070)",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "firedanger_week",
+      "continuous": true,
+      "start": {
+        "granule_start": "2016-03-07",
+        "granule_end": "2016-03-13"
+      },
+      "end": {
+        "granule_start": "2026-09-21",
+        "granule_end": "2026-09-27"
+      }
+    },
+    "fieldbrome-native_westernconus_year_data": {
+      "title": "Fieldbrome-Native-Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "2016-01-01",
+        "granule_end": "2016-12-31"
+      },
+      "end": {
+        "granule_start": "2026-01-01",
+        "granule_end": "2026-12-31"
+      }
+    },
+    "fieldbrome_westernconus_week_data": {
+      "title": "Western CONUS Weekly Field Brome Data",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "firedanger_week",
+      "continuous": true,
+      "start": {
+        "granule_start": "2016-03-07",
+        "granule_end": "2016-03-13"
+      },
+      "end": {
+        "granule_start": "2026-09-21",
+        "granule_end": "2026-09-27"
+      }
+    },
+    "fieldbrome_westernconus_year_data": {
+      "title": "Fieldbrome-Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "2016-01-01",
+        "granule_end": "2016-12-31"
+      },
+      "end": {
+        "granule_start": "2026-01-01",
+        "granule_end": "2026-12-31"
+      }
+    },
+    "green-herbaceous-native_westernconus_week_data": {
+      "title": "Western CONUS Weekly Green Herbaceous Data - Native Projection (5070)",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "firedanger_week",
+      "continuous": true,
+      "start": {
+        "granule_start": "2016-03-07",
+        "granule_end": "2016-03-13"
+      },
+      "end": {
+        "granule_start": "2026-09-21",
+        "granule_end": "2026-09-27"
+      }
+    },
+    "green-herbaceous_westernconus_week_data": {
+      "title": "Western CONUS Weekly Green Herbaceous Data",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "firedanger_week",
+      "continuous": true,
+      "start": {
+        "granule_start": "2016-03-07",
+        "granule_end": "2016-03-13"
+      },
+      "end": {
+        "granule_start": "2026-09-21",
+        "granule_end": "2026-09-27"
+      }
+    },
+    "herb-native_westernconus_year_data": {
+      "title": "Herbaceous-Native",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "herb_westernconus_year_data": {
+      "title": "HERB Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "litter-native_westernconus_year_data": {
+      "title": "Litter-Native",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "litter_westernconus_year_data": {
+      "title": "LITTER Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "medusahead-native_westernconus_week_data": {
+      "title": "Western CONUS Weekly Medusahead Data - Native Projection (5070)",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "firedanger_week",
+      "continuous": true,
+      "start": {
+        "granule_start": "2016-03-07",
+        "granule_end": "2016-03-13"
+      },
+      "end": {
+        "granule_start": "2026-09-21",
+        "granule_end": "2026-09-27"
+      }
+    },
+    "medusahead-native_westernconus_year_data": {
+      "title": "Medusahead-Native-Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "2016-01-01",
+        "granule_end": "2016-12-31"
+      },
+      "end": {
+        "granule_start": "2026-01-01",
+        "granule_end": "2026-12-31"
+      }
+    },
+    "medusahead_westernconus_week_data": {
+      "title": "Western CONUS Weekly Medusahead Data",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "firedanger_week",
+      "continuous": true,
+      "start": {
+        "granule_start": "2016-03-07",
+        "granule_end": "2016-03-13"
+      },
+      "end": {
+        "granule_start": "2026-09-21",
+        "granule_end": "2026-09-27"
+      }
+    },
+    "medusahead_westernconus_year_data": {
+      "title": "Medusahead-Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "2016-01-01",
+        "granule_end": "2016-12-31"
+      },
+      "end": {
+        "granule_start": "2026-01-01",
+        "granule_end": "2026-12-31"
+      }
+    },
+    "non-sagebrush-shrub-native_westernconus_year_data": {
+      "title": "Non-Sagebrush-Shrub-Native",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "non-sagebrush-shrub_westernconus_year_data": {
+      "title": "Non Sage Brush Shrub Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "per-herb-native_westernconus_year_data": {
+      "title": "Perennial-Herbaceous-Native",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "per-herb_westernconus_year_data": {
+      "title": "Per Herb Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "sage-native_westernconus_year_data": {
+      "title": "Sage-Native",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "sage_westernconus_year_data": {
+      "title": "SAGE Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "sandberg-native_westernconus_week_data": {
+      "title": "Western CONUS Weekly Sandberg Data - Native Projection (5070)",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "firedanger_week",
+      "continuous": true,
+      "start": {
+        "granule_start": "2016-03-07",
+        "granule_end": "2016-03-13"
+      },
+      "end": {
+        "granule_start": "2026-09-21",
+        "granule_end": "2026-09-27"
+      }
+    },
+    "sandberg-native_westernconus_year_data": {
+      "title": "Sandberg-Native-Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "2016-01-01",
+        "granule_end": "2016-12-31"
+      },
+      "end": {
+        "granule_start": "2026-01-01",
+        "granule_end": "2026-12-31"
+      }
+    },
+    "sandberg_westernconus_week_data": {
+      "title": "Western CONUS Weekly Sandberg Data",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "firedanger_week",
+      "continuous": true,
+      "start": {
+        "granule_start": "2016-03-07",
+        "granule_end": "2016-03-13"
+      },
+      "end": {
+        "granule_start": "2026-09-21",
+        "granule_end": "2026-09-27"
+      }
+    },
+    "sandberg_westernconus_year_data": {
+      "title": "Sandberg-Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "2016-01-01",
+        "granule_end": "2016-12-31"
+      },
+      "end": {
+        "granule_start": "2026-01-01",
+        "granule_end": "2026-12-31"
+      }
+    },
+    "senesced-herbaceous-native_westernconus_week_data": {
+      "title": "Western CONUS Weekly Senesced Herbaceous Data - Native Projection (5070)",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "firedanger_week",
+      "continuous": true,
+      "start": {
+        "granule_start": "2016-03-07",
+        "granule_end": "2016-03-13"
+      },
+      "end": {
+        "granule_start": "2026-09-21",
+        "granule_end": "2026-09-27"
+      }
+    },
+    "senesced-herbaceous_westernconus_week_data": {
+      "title": "Western CONUS Weekly Senesced Herbaceous Data",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "firedanger_week",
+      "continuous": true,
+      "start": {
+        "granule_start": "2016-03-07",
+        "granule_end": "2016-03-13"
+      },
+      "end": {
+        "granule_start": "2026-09-21",
+        "granule_end": "2026-09-27"
+      }
+    },
+    "shrub-height-native_westernconus_year_data": {
+      "title": "Shrub-Height-Native",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "shrub-height_westernconus_year_data": {
+      "title": "Shrub Height Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "shrub-native_westernconus_year_data": {
+      "title": "Shrub-Native",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "shrub_westernconus_year_data": {
+      "title": "SHRUB Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "total-eag-native_westernconus_week_data": {
+      "title": "Western CONUS Weekly Total EAG Data  - Native Projection (5070)",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "firedanger_week",
+      "continuous": true,
+      "start": {
+        "granule_start": "2016-03-07",
+        "granule_end": "2016-03-13"
+      },
+      "end": {
+        "granule_start": "2026-09-21",
+        "granule_end": "2026-09-27"
+      }
+    },
+    "total-eag-native_westernconus_year_data": {
+      "title": "Total-EAG-Native-Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "2016-01-01",
+        "granule_end": "2016-12-31"
+      },
+      "end": {
+        "granule_start": "2026-01-01",
+        "granule_end": "2026-12-31"
+      }
+    },
+    "total-eag_westernconus_week_data": {
+      "title": "Western CONUS Weekly Total EAG Data",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "firedanger_week",
+      "continuous": true,
+      "start": {
+        "granule_start": "2016-03-07",
+        "granule_end": "2016-03-13"
+      },
+      "end": {
+        "granule_start": "2026-09-21",
+        "granule_end": "2026-09-27"
+      }
+    },
+    "total-eag_westernconus_year_data": {
+      "title": "Total-EAG-Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "2016-01-01",
+        "granule_end": "2016-12-31"
+      },
+      "end": {
+        "granule_start": "2026-01-01",
+        "granule_end": "2026-12-31"
+      }
+    },
+    "total-herbaceous-native_westernconus_week_data": {
+      "title": "Western CONUS Weekly Total Herbaceous Data - Native Projection (5070)",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "firedanger_week",
+      "continuous": true,
+      "start": {
+        "granule_start": "2016-03-07",
+        "granule_end": "2016-03-13"
+      },
+      "end": {
+        "granule_start": "2026-09-21",
+        "granule_end": "2026-09-27"
+      }
+    },
+    "total-herbaceous-native_westernconus_year_data": {
+      "title": "Total-Herbaceous-Native-Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "2016-01-01",
+        "granule_end": "2016-12-31"
+      },
+      "end": {
+        "granule_start": "2026-01-01",
+        "granule_end": "2026-12-31"
+      }
+    },
+    "total-herbaceous_westernconus_week_data": {
+      "title": "Western CONUS Weekly Total Herbaceous Data",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "firedanger_week",
+      "continuous": true,
+      "start": {
+        "granule_start": "2016-03-07",
+        "granule_end": "2016-03-13"
+      },
+      "end": {
+        "granule_start": "2026-09-21",
+        "granule_end": "2026-09-27"
+      }
+    },
+    "total-herbaceous_westernconus_year_data": {
+      "title": "Total-Herbaceous-Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "2016-01-01",
+        "granule_end": "2016-12-31"
+      },
+      "end": {
+        "granule_start": "2026-01-01",
+        "granule_end": "2026-12-31"
+      }
+    },
+    "tree-native_westernconus_year_data": {
+      "title": "Tree-Native",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "tree_westernconus_year_data": {
+      "title": "Tree Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "westernconus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    }
+  },
+  "LCMAP": {
+    "change-day_conus_year_data": {
+      "title": "Change day Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "conus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2021-01-01",
+        "granule_end": "2021-12-31"
+      }
+    },
+    "change-day_hawaii_year_data": {
+      "title": "Change Dat Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "hawaii",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-01-01",
+        "granule_end": "2000-12-31"
+      },
+      "end": {
+        "granule_start": "2020-01-01",
+        "granule_end": "2020-12-31"
+      }
+    },
+    "change-magnitude_conus_year_data": {
+      "title": "Change Magnitude Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "conus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2021-01-01",
+        "granule_end": "2021-12-31"
+      }
+    },
+    "change-magnitude_hawaii_year_data": {
+      "title": "Change Magnitude Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "hawaii",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-01-01",
+        "granule_end": "2000-12-31"
+      },
+      "end": {
+        "granule_start": "2020-01-01",
+        "granule_end": "2020-12-31"
+      }
+    },
+    "cover-change_conus_year_data": {
+      "title": "Cover Change Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "conus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2021-01-01",
+        "granule_end": "2021-12-31"
+      }
+    },
+    "cover-change_hawaii_year_data": {
+      "title": "Cover Change Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "hawaii",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-01-01",
+        "granule_end": "2000-12-31"
+      },
+      "end": {
+        "granule_start": "2020-01-01",
+        "granule_end": "2020-12-31"
+      }
+    },
+    "model-quality_conus_year_data": {
+      "title": "Model Quality Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "conus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2021-01-01",
+        "granule_end": "2021-12-31"
+      }
+    },
+    "model-quality_hawaii_year_data": {
+      "title": "Model Quality Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "hawaii",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-01-01",
+        "granule_end": "2000-12-31"
+      },
+      "end": {
+        "granule_start": "2020-01-01",
+        "granule_end": "2020-12-31"
+      }
+    },
+    "primary-confidence_conus_year_data": {
+      "title": "Primary Confidence Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "conus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2021-01-01",
+        "granule_end": "2021-12-31"
+      }
+    },
+    "primary-confidence_hawaii_year_data": {
+      "title": "Primary Confidence Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "hawaii",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-01-01",
+        "granule_end": "2000-12-31"
+      },
+      "end": {
+        "granule_start": "2020-01-01",
+        "granule_end": "2020-12-31"
+      }
+    },
+    "primary-landcover_conus_year_data": {
+      "title": "Primary Land Cover Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "conus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2021-01-01",
+        "granule_end": "2021-12-31"
+      }
+    },
+    "primary-landcover_hawaii_year_data": {
+      "title": "Primary Land Cover Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "hawaii",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-01-01",
+        "granule_end": "2000-12-31"
+      },
+      "end": {
+        "granule_start": "2020-01-01",
+        "granule_end": "2020-12-31"
+      }
+    },
+    "secondary-confidence_conus_year_data": {
+      "title": "Secondary Confidence Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "conus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2021-01-01",
+        "granule_end": "2021-12-31"
+      }
+    },
+    "secondary-confidence_hawaii_year_data": {
+      "title": "Secondary Confidence Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "hawaii",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-01-01",
+        "granule_end": "2000-12-31"
+      },
+      "end": {
+        "granule_start": "2020-01-01",
+        "granule_end": "2020-12-31"
+      }
+    },
+    "secondary-landcover_conus_year_data": {
+      "title": "Secondary Land Cover Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "conus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2021-01-01",
+        "granule_end": "2021-12-31"
+      }
+    },
+    "secondary-landcover_hawaii_year_data": {
+      "title": "Secondary Land Cover Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "hawaii",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-01-01",
+        "granule_end": "2000-12-31"
+      },
+      "end": {
+        "granule_start": "2020-01-01",
+        "granule_end": "2020-12-31"
+      }
+    },
+    "spectral-lastchange_conus_year_data": {
+      "title": "Spectral Last Change Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "conus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2021-01-01",
+        "granule_end": "2021-12-31"
+      }
+    },
+    "spectral-lastchange_hawaii_year_data": {
+      "title": "Spectral Last Change Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "hawaii",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-01-01",
+        "granule_end": "2000-12-31"
+      },
+      "end": {
+        "granule_start": "2020-01-01",
+        "granule_end": "2020-12-31"
+      }
+    },
+    "spectral-stability_conus_year_data": {
+      "title": "Spectral Stability Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "conus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2021-01-01",
+        "granule_end": "2021-12-31"
+      }
+    },
+    "spectral-stability_hawaii_year_data": {
+      "title": "Spectral Stability Data Yearly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "hawaii",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-01-01",
+        "granule_end": "2000-12-31"
+      },
+      "end": {
+        "granule_start": "2020-01-01",
+        "granule_end": "2020-12-31"
+      }
+    }
+  },
+  "CHIRPS": {
+    "chirps-1991-2020_global_2month_mean": {
+      "title": "CHIRPS 1991-2020 Mean 2-Monthly",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": "mm",
+      "region": "global",
+      "period": "2month",
+      "continuous": false,
+      "start": {
+        "granule_start": "1991-01-01",
+        "granule_end": "2020-01-31"
+      },
+      "end": {
+        "granule_start": "1991-12-01",
+        "granule_end": "2020-12-31"
+      }
+    },
+    "chirps-1991-2020_global_3month_mean": {
+      "title": "CHIRPS 1991-2020 Mean 3-Monthly",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": "mm",
+      "region": "global",
+      "period": "3month",
+      "continuous": false,
+      "start": {
+        "granule_start": "1991-01-01",
+        "granule_end": "2020-01-31"
+      },
+      "end": {
+        "granule_start": "1991-12-01",
+        "granule_end": "2020-12-31"
+      }
+    },
+    "chirps-1991-2020_global_month_mean": {
+      "title": "CHIRPS 1991-2020 Mean Monthly",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": "mm",
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "1991-01-01",
+        "granule_end": "2020-01-31"
+      },
+      "end": {
+        "granule_start": "1991-12-01",
+        "granule_end": "2020-12-31"
+      }
+    },
+    "chirps-1991-2020_global_pentad_mean": {
+      "title": "CHIRPS 1991-2020 Mean Pentadal",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": "mm",
+      "region": "global",
+      "period": "pentad",
+      "continuous": false,
+      "start": {
+        "granule_start": "1991-01-01",
+        "granule_end": "2020-01-05"
+      },
+      "end": {
+        "granule_start": "1991-12-26",
+        "granule_end": "2020-12-31"
+      }
+    },
+    "chirps-2000-2018_global_2month_mean": {
+      "title": "CHIRPS 2000-2018 Mean 2-Monthly",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": "mm",
+      "region": "global",
+      "period": "2month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-01-01",
+        "granule_end": "2024-01-31"
+      },
+      "end": {
+        "granule_start": "2000-12-01",
+        "granule_end": "2025-03-31"
+      }
+    },
+    "chirps-2000-2018_global_3month_mean": {
+      "title": "CHIRPS 2000-2018 Mean 3-Monthly",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": "mm",
+      "region": "global",
+      "period": "3month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-01-01",
+        "granule_end": "2024-01-31"
+      },
+      "end": {
+        "granule_start": "2000-12-01",
+        "granule_end": "2025-03-31"
+      }
+    },
+    "chirps-2000-2018_global_month_mean": {
+      "title": "CHIRPS 2000-2018 Mean Monthly",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": "mm",
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-01-01",
+        "granule_end": "2024-04-30"
+      },
+      "end": {
+        "granule_start": "2000-12-01",
+        "granule_end": "2025-03-31"
+      }
+    },
+    "chirps-2000-2018_global_pentad_mean": {
+      "title": "CHIRPS 2000-2018 Mean Pentadal",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": "mm",
+      "region": "global",
+      "period": "pentad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-01-01",
+        "granule_end": "2024-04-05"
+      },
+      "end": {
+        "granule_start": "2000-12-26",
+        "granule_end": "2025-03-31"
+      }
+    },
+    "chirps-gefs10_global_pentad_data": {
+      "title": "CHIRPS GEFS10 Data Pentadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": "mm",
+      "region": "global",
+      "period": "pentad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2026-11-26",
+        "granule_end": "2026-11-30"
+      },
+      "end": {
+        "granule_start": "2026-11-26",
+        "granule_end": "2026-11-30"
+      }
+    },
+    "chirps-gefs15_global_pentad_data": {
+      "title": "CHIRPS GEFS15 Data Pentadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": "mm",
+      "region": "global",
+      "period": "pentad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2026-12-01",
+        "granule_end": "2026-12-05"
+      },
+      "end": {
+        "granule_start": "2026-12-01",
+        "granule_end": "2026-12-05"
+      }
+    },
+    "chirps-gefs5_global_pentad_data": {
+      "title": "CHIRPS GEFS5 Data Pentadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": "mm",
+      "region": "global",
+      "period": "pentad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2026-11-21",
+        "granule_end": "2026-11-25"
+      },
+      "end": {
+        "granule_start": "2026-11-21",
+        "granule_end": "2026-11-25"
+      }
+    },
+    "chirps_global_2month_anom": {
+      "title": "CHIRPS Anomaly 2-Monthly",
+      "dataType": "ANOM",
+      "published": true,
+      "units": "mm",
+      "region": "global",
+      "period": "2month",
+      "continuous": false,
+      "start": {
+        "granule_start": "1981-01-01",
+        "granule_end": "1981-02-28"
+      },
+      "end": {
+        "granule_start": "2026-09-01",
+        "granule_end": "2026-10-31"
+      },
+      "children": [
+        {
+          "layerName": "chirps-prelim_global_2month_anom",
+          "title": "CHIRPS Prelim Anomaly 2-Monthly",
+          "label": "Prelim",
+          "groupName": "Prelim",
+          "order": 11,
+          "childType": "Prelim",
+          "start": {
+            "granule_start": null,
+            "granule_end": null
+          },
+          "end": {
+            "granule_start": null,
+            "granule_end": null
+          }
+        }
+      ]
+    },
+    "chirps_global_2month_data": {
+      "title": "CHIRPS Data 2-Monthly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "mm",
+      "region": "global",
+      "period": "2month",
+      "continuous": false,
+      "start": {
+        "granule_start": "1981-01-01",
+        "granule_end": "1981-02-28"
+      },
+      "end": {
+        "granule_start": "2026-09-01",
+        "granule_end": "2026-10-31"
+      },
+      "children": [
+        {
+          "layerName": "chirps-prelim_global_2month_data",
+          "title": "CHIRPS Prelim Data 2-Monthly",
+          "label": "Prelim",
+          "groupName": "Prelim",
+          "order": 10,
+          "childType": "Prelim",
+          "start": {
+            "granule_start": null,
+            "granule_end": null
+          },
+          "end": {
+            "granule_start": null,
+            "granule_end": null
+          }
+        }
+      ]
+    },
+    "chirps_global_2month_zscore": {
+      "title": "CHIRPS Z-Score 2-Monthly",
+      "dataType": "ZSCORE",
+      "published": true,
+      "units": "mm",
+      "region": "global",
+      "period": "2month",
+      "continuous": false,
+      "start": {
+        "granule_start": "1981-01-01",
+        "granule_end": "1981-02-28"
+      },
+      "end": {
+        "granule_start": "2026-09-01",
+        "granule_end": "2026-10-31"
+      },
+      "children": [
+        {
+          "layerName": "chirps-prelim_global_2month_zscore",
+          "title": "CHIRPS Prelim Z-Score 2-Monthly",
+          "label": "Prelim",
+          "groupName": "Prelim",
+          "order": 12,
+          "childType": "Prelim",
+          "start": {
+            "granule_start": null,
+            "granule_end": null
+          },
+          "end": {
+            "granule_start": null,
+            "granule_end": null
+          }
+        }
+      ]
+    },
+    "chirps_global_3month_anom": {
+      "title": "CHIRPS Anomaly 3-Monthly",
+      "dataType": "ANOM",
+      "published": true,
+      "units": "mm",
+      "region": "global",
+      "period": "3month",
+      "continuous": false,
+      "start": {
+        "granule_start": "1981-01-01",
+        "granule_end": "1981-03-31"
+      },
+      "end": {
+        "granule_start": "2026-08-01",
+        "granule_end": "2026-10-31"
+      },
+      "children": [
+        {
+          "layerName": "chirps-prelim_global_3month_anom",
+          "title": "CHIRPS Prelim Anomaly 3-Monthly",
+          "label": "Prelim",
+          "groupName": "Prelim",
+          "order": 14,
+          "childType": "Prelim",
+          "start": {
+            "granule_start": null,
+            "granule_end": null
+          },
+          "end": {
+            "granule_start": null,
+            "granule_end": null
+          }
+        }
+      ]
+    },
+    "chirps_global_3month_data": {
+      "title": "CHIRPS Data 3-Monthly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "mm",
+      "region": "global",
+      "period": "3month",
+      "continuous": false,
+      "start": {
+        "granule_start": "1981-01-01",
+        "granule_end": "1981-03-31"
+      },
+      "end": {
+        "granule_start": "2026-08-01",
+        "granule_end": "2026-10-31"
+      },
+      "children": [
+        {
+          "layerName": "chirps-prelim_global_3month_data",
+          "title": "CHIRPS Prelim Data 3-Monthly",
+          "label": "Prelim",
+          "groupName": "Prelim",
+          "order": 13,
+          "childType": "Prelim",
+          "start": {
+            "granule_start": null,
+            "granule_end": null
+          },
+          "end": {
+            "granule_start": null,
+            "granule_end": null
+          }
+        }
+      ]
+    },
+    "chirps_global_3month_zscore": {
+      "title": "CHIRPS Z-Score 3-Monthly",
+      "dataType": "ZSCORE",
+      "published": true,
+      "units": "mm",
+      "region": "global",
+      "period": "3month",
+      "continuous": false,
+      "start": {
+        "granule_start": "1981-01-01",
+        "granule_end": "1981-03-31"
+      },
+      "end": {
+        "granule_start": "2026-08-01",
+        "granule_end": "2026-10-31"
+      },
+      "children": [
+        {
+          "layerName": "chirps-prelim_global_3month_zscore",
+          "title": "CHIRPS Prelim Z-Score 3-Monthly",
+          "label": "Prelim",
+          "groupName": "Prelim",
+          "order": 15,
+          "childType": "Prelim",
+          "start": {
+            "granule_start": null,
+            "granule_end": null
+          },
+          "end": {
+            "granule_start": null,
+            "granule_end": null
+          }
+        }
+      ]
+    },
+    "chirps_global_month_anom": {
+      "title": "CHIRPS Anomaly Monthly",
+      "dataType": "ANOM",
+      "published": true,
+      "units": "mm",
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "1981-01-01",
+        "granule_end": "1981-01-31"
+      },
+      "end": {
+        "granule_start": "2026-10-01",
+        "granule_end": "2026-10-31"
+      },
+      "children": [
+        {
+          "layerName": "chirps-prelim_global_month_anom",
+          "title": "CHIRPS Prelim Anomaly Monthly",
+          "label": "Prelim",
+          "groupName": "Prelim",
+          "order": 8,
+          "childType": "Prelim",
+          "start": {
+            "granule_start": null,
+            "granule_end": null
+          },
+          "end": {
+            "granule_start": null,
+            "granule_end": null
+          }
+        }
+      ]
+    },
+    "chirps_global_month_data": {
+      "title": "CHIRPS Data Monthly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "mm",
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "1981-01-01",
+        "granule_end": "1981-01-31"
+      },
+      "end": {
+        "granule_start": "2026-10-01",
+        "granule_end": "2026-10-31"
+      },
+      "children": [
+        {
+          "layerName": "chirps-prelim_global_month_data",
+          "title": "CHIRPS Prelim Data Monthly",
+          "label": "Prelim",
+          "groupName": "Prelim",
+          "order": 7,
+          "childType": "Prelim",
+          "start": {
+            "granule_start": null,
+            "granule_end": null
+          },
+          "end": {
+            "granule_start": null,
+            "granule_end": null
+          }
+        }
+      ]
+    },
+    "chirps_global_month_zscore": {
+      "title": "CHIRPS Z-Score Monthly",
+      "dataType": "ZSCORE",
+      "published": true,
+      "units": null,
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "1981-01-01",
+        "granule_end": "1981-01-31"
+      },
+      "end": {
+        "granule_start": "2026-10-01",
+        "granule_end": "2026-10-31"
+      },
+      "children": [
+        {
+          "layerName": "chirps-prelim_global_month_zscore",
+          "title": "CHIRPS Prelim Z-Score Monthly",
+          "label": "Prelim",
+          "groupName": "Prelim",
+          "order": 9,
+          "childType": "Prelim",
+          "start": {
+            "granule_start": null,
+            "granule_end": null
+          },
+          "end": {
+            "granule_start": null,
+            "granule_end": null
+          }
+        }
+      ]
+    },
+    "chirps_global_pentad_anom": {
+      "title": "CHIRPS Anomaly Pentadal",
+      "dataType": "ANOM",
+      "published": true,
+      "units": "mm",
+      "region": "global",
+      "period": "pentad",
+      "continuous": false,
+      "start": {
+        "granule_start": "1981-01-01",
+        "granule_end": "1981-01-05"
+      },
+      "end": {
+        "granule_start": "2026-10-26",
+        "granule_end": "2026-10-31"
+      },
+      "children": [
+        {
+          "layerName": "chirps-prelim_global_pentad_anom",
+          "title": "CHIRPS Prelim Anomaly Pentadal",
+          "label": "Prelim",
+          "groupName": "Prelim",
+          "order": 5,
+          "childType": "Prelim",
+          "start": {
+            "granule_start": "2026-11-01",
+            "granule_end": "2026-11-05"
+          },
+          "end": {
+            "granule_start": "2026-11-16",
+            "granule_end": "2026-11-20"
+          }
+        }
+      ]
+    },
+    "chirps_global_pentad_data": {
+      "title": "CHIRPS Data Pentadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": "mm",
+      "region": "global",
+      "period": "pentad",
+      "continuous": false,
+      "start": {
+        "granule_start": "1981-01-01",
+        "granule_end": "1981-01-05"
+      },
+      "end": {
+        "granule_start": "2026-10-26",
+        "granule_end": "2026-10-31"
+      },
+      "children": [
+        {
+          "layerName": "chirps-prelim_global_pentad_data",
+          "title": "CHIRPS Prelim Data Pentadal",
+          "label": "Prelim",
+          "groupName": "Prelim",
+          "order": 1,
+          "childType": "Prelim",
+          "start": {
+            "granule_start": "2026-11-01",
+            "granule_end": "2026-11-05"
+          },
+          "end": {
+            "granule_start": "2026-11-16",
+            "granule_end": "2026-11-20"
+          }
+        },
+        {
+          "layerName": "chirps-gefs5_global_pentad_data",
+          "title": "CHIRPS GEFS5 Data Pentadal",
+          "label": "GEFS",
+          "groupName": "GEFS5",
+          "order": 2,
+          "childType": "Prelim",
+          "start": {
+            "granule_start": "2026-11-21",
+            "granule_end": "2026-11-25"
+          },
+          "end": {
+            "granule_start": "2026-11-21",
+            "granule_end": "2026-11-25"
+          }
+        },
+        {
+          "layerName": "chirps-gefs10_global_pentad_data",
+          "title": "CHIRPS GEFS10 Data Pentadal",
+          "label": "GEFS",
+          "groupName": "GEFS10",
+          "order": 3,
+          "childType": "Prelim",
+          "start": {
+            "granule_start": "2026-11-26",
+            "granule_end": "2026-11-30"
+          },
+          "end": {
+            "granule_start": "2026-11-26",
+            "granule_end": "2026-11-30"
+          }
+        },
+        {
+          "layerName": "chirps-gefs15_global_pentad_data",
+          "title": "CHIRPS GEFS15 Data Pentadal",
+          "label": "GEFS",
+          "groupName": "GEFS15",
+          "order": 4,
+          "childType": "Prelim",
+          "start": {
+            "granule_start": "2026-12-01",
+            "granule_end": "2026-12-05"
+          },
+          "end": {
+            "granule_start": "2026-12-01",
+            "granule_end": "2026-12-05"
+          }
+        }
+      ]
+    },
+    "chirps_global_pentad_zscore": {
+      "title": "CHIRPS Z-Score Pentadal",
+      "dataType": "ZSCORE",
+      "published": true,
+      "units": null,
+      "region": "global",
+      "period": "pentad",
+      "continuous": false,
+      "start": {
+        "granule_start": "1981-01-01",
+        "granule_end": "1981-01-05"
+      },
+      "end": {
+        "granule_start": "2026-10-26",
+        "granule_end": "2026-10-31"
+      },
+      "children": [
+        {
+          "layerName": "chirps-prelim_global_pentad_zscore",
+          "title": "CHIRPS Prelim Z-Score Pentadal",
+          "label": "Prelim",
+          "groupName": "Prelim",
+          "order": 6,
+          "childType": "Prelim",
+          "start": {
+            "granule_start": "2026-11-01",
+            "granule_end": "2026-11-05"
+          },
+          "end": {
+            "granule_start": "2026-11-16",
+            "granule_end": "2026-11-20"
+          }
+        }
+      ]
+    },
+    "chirps-prelim_global_2month_anom": {
+      "title": "CHIRPS Prelim Anomaly 2-Monthly",
+      "dataType": "ANOM",
+      "published": true,
+      "units": null,
+      "region": "global",
+      "period": "2month",
+      "continuous": false,
+      "start": {
+        "granule_start": null,
+        "granule_end": null
+      },
+      "end": {
+        "granule_start": null,
+        "granule_end": null
+      }
+    },
+    "chirps-prelim_global_2month_data": {
+      "title": "CHIRPS Prelim Data 2-Monthly",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "global",
+      "period": "2month",
+      "continuous": false,
+      "start": {
+        "granule_start": null,
+        "granule_end": null
+      },
+      "end": {
+        "granule_start": null,
+        "granule_end": null
+      }
+    },
+    "chirps-prelim_global_2month_zscore": {
+      "title": "CHIRPS Prelim Z-Score 2-Monthly",
+      "dataType": "ZSCORE",
+      "published": true,
+      "units": null,
+      "region": "global",
+      "period": "2month",
+      "continuous": false,
+      "start": {
+        "granule_start": null,
+        "granule_end": null
+      },
+      "end": {
+        "granule_start": null,
+        "granule_end": null
+      }
+    },
+    "chirps-prelim_global_3month_anom": {
+      "title": "CHIRPS Prelim Anomaly 3-Monthly",
+      "dataType": "ANOM",
+      "published": true,
+      "units": null,
+      "region": "global",
+      "period": "3month",
+      "continuous": false,
+      "start": {
+        "granule_start": null,
+        "granule_end": null
+      },
+      "end": {
+        "granule_start": null,
+        "granule_end": null
+      }
+    },
+    "chirps-prelim_global_3month_data": {
+      "title": "CHIRPS Prelim Data 3-Monthly",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "global",
+      "period": "3month",
+      "continuous": false,
+      "start": {
+        "granule_start": null,
+        "granule_end": null
+      },
+      "end": {
+        "granule_start": null,
+        "granule_end": null
+      }
+    },
+    "chirps-prelim_global_3month_zscore": {
+      "title": "CHIRPS Prelim Z-Score 3-Monthly",
+      "dataType": "ZSCORE",
+      "published": true,
+      "units": null,
+      "region": "global",
+      "period": "3month",
+      "continuous": false,
+      "start": {
+        "granule_start": null,
+        "granule_end": null
+      },
+      "end": {
+        "granule_start": null,
+        "granule_end": null
+      }
+    },
+    "chirps-prelim_global_month_anom": {
+      "title": "CHIRPS Prelim Anomaly Monthly",
+      "dataType": "ANOM",
+      "published": true,
+      "units": null,
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": null,
+        "granule_end": null
+      },
+      "end": {
+        "granule_start": null,
+        "granule_end": null
+      }
+    },
+    "chirps-prelim_global_month_data": {
+      "title": "CHIRPS Prelim Data Monthly",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": null,
+        "granule_end": null
+      },
+      "end": {
+        "granule_start": null,
+        "granule_end": null
+      }
+    },
+    "chirps-prelim_global_month_zscore": {
+      "title": "CHIRPS Prelim Z-Score Monthly",
+      "dataType": "ZSCORE",
+      "published": true,
+      "units": null,
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": null,
+        "granule_end": null
+      },
+      "end": {
+        "granule_start": null,
+        "granule_end": null
+      }
+    },
+    "chirps-prelim_global_pentad_anom": {
+      "title": "CHIRPS Prelim Anomaly Pentadal",
+      "dataType": "ANOM",
+      "published": true,
+      "units": null,
+      "region": "global",
+      "period": "pentad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2026-11-01",
+        "granule_end": "2026-11-05"
+      },
+      "end": {
+        "granule_start": "2026-11-16",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "chirps-prelim_global_pentad_data": {
+      "title": "CHIRPS Prelim Data Pentadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": "mm",
+      "region": "global",
+      "period": "pentad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2026-11-01",
+        "granule_end": "2026-11-05"
+      },
+      "end": {
+        "granule_start": "2026-11-16",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "chirps-prelim_global_pentad_zscore": {
+      "title": "CHIRPS Prelim Z-Score Pentadal",
+      "dataType": "ZSCORE",
+      "published": true,
+      "units": null,
+      "region": "global",
+      "period": "pentad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2026-11-01",
+        "granule_end": "2026-11-05"
+      },
+      "end": {
+        "granule_start": "2026-11-16",
+        "granule_end": "2026-11-20"
+      }
+    }
+  },
+  "eMODISNDVIc6v2": {
+    "emodisndvic6v2-2003-2017_africa_dekad_median": {
+      "title": "NDVI eMODIS 2003-2017 Median Dekadal",
+      "dataType": "MEDIAN_DATA",
+      "published": true,
+      "units": "mm",
+      "region": "africa",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2017-01-10"
+      },
+      "end": {
+        "granule_start": "2003-12-21",
+        "granule_end": "2017-12-31"
+      }
+    },
+    "emodisndvic6v2-2003-2017_asia_dekad_median": {
+      "title": "NDVI eMODIS 2003-2017 Median Dekadal",
+      "dataType": "MEDIAN_DATA",
+      "published": true,
+      "units": "mm",
+      "region": "asia",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2017-01-10"
+      },
+      "end": {
+        "granule_start": "2003-12-21",
+        "granule_end": "2017-12-31"
+      }
+    },
+    "emodisndvic6v2-2003-2017_camcar_dekad_median": {
+      "title": "NDVI eMODIS 2003-2017 Median Dekadal",
+      "dataType": "MEDIAN_DATA",
+      "published": true,
+      "units": "mm",
+      "region": "camcar",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2017-01-10"
+      },
+      "end": {
+        "granule_start": "2003-12-21",
+        "granule_end": "2017-12-31"
+      }
+    },
+    "emodisndvic6v2-2003-2017_centralindopacific_dekad_median": {
+      "title": "NDVI eMODIS 2003-2017 Median Dekadal",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": null,
+      "region": "centralindopacific",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2017-01-10"
+      },
+      "end": {
+        "granule_start": "2003-12-21",
+        "granule_end": "2017-12-31"
+      }
+    },
+    "emodisndvic6v2-2003-2017_southamerica_dekad_median": {
+      "title": "NDVI eMODIS 2003-2017 Median Dekadal",
+      "dataType": "MEDIAN_DATA",
+      "published": true,
+      "units": "mm",
+      "region": "southamerica",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2017-01-10"
+      },
+      "end": {
+        "granule_start": "2003-12-21",
+        "granule_end": "2017-12-31"
+      }
+    },
+    "emodisndvic6v2_africa_dekad_anom": {
+      "title": "NDVI eMODIS Anomaly Dekadal",
+      "dataType": "ANOM",
+      "published": true,
+      "units": null,
+      "region": "africa",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2002-07-01",
+        "granule_end": "2002-07-10"
+      },
+      "end": {
+        "granule_start": "2022-09-21",
+        "granule_end": "2022-09-30"
+      }
+    },
+    "emodisndvic6v2_africa_dekad_data": {
+      "title": "NDVI eMODIS Data Dekadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "africa",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2002-07-01",
+        "granule_end": "2002-07-10"
+      },
+      "end": {
+        "granule_start": "2022-09-21",
+        "granule_end": "2022-09-30"
+      }
+    },
+    "emodisndvic6v2_africa_dekad_pctn": {
+      "title": "NDVI eMODIS Pctn Dekadal",
+      "dataType": "PCTN",
+      "published": true,
+      "units": null,
+      "region": "africa",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2002-07-01",
+        "granule_end": "2002-07-10"
+      },
+      "end": {
+        "granule_start": "2022-09-21",
+        "granule_end": "2022-09-30"
+      }
+    },
+    "emodisndvic6v2_asia_dekad_anom": {
+      "title": "NDVI eMODIS Anomaly Dekadal",
+      "dataType": "ANOM",
+      "published": true,
+      "units": null,
+      "region": "asia",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2002-07-01",
+        "granule_end": "2002-07-10"
+      },
+      "end": {
+        "granule_start": "2022-09-21",
+        "granule_end": "2022-09-30"
+      }
+    },
+    "emodisndvic6v2_asia_dekad_data": {
+      "title": "NDVI eMODIS Data Dekadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "asia",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2002-07-01",
+        "granule_end": "2002-07-10"
+      },
+      "end": {
+        "granule_start": "2022-09-21",
+        "granule_end": "2022-09-30"
+      }
+    },
+    "emodisndvic6v2_asia_dekad_pctn": {
+      "title": "NDVI eMODIS Pctn Dekadal",
+      "dataType": "PCTN",
+      "published": true,
+      "units": null,
+      "region": "asia",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2002-07-01",
+        "granule_end": "2002-07-10"
+      },
+      "end": {
+        "granule_start": "2022-09-21",
+        "granule_end": "2022-09-30"
+      }
+    },
+    "emodisndvic6v2_camcar_dekad_anom": {
+      "title": "NDVI eMODIS Anomaly Dekadal",
+      "dataType": "ANOM",
+      "published": true,
+      "units": null,
+      "region": "camcar",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2002-07-01",
+        "granule_end": "2002-07-10"
+      },
+      "end": {
+        "granule_start": "2022-09-21",
+        "granule_end": "2022-09-30"
+      }
+    },
+    "emodisndvic6v2_camcar_dekad_data": {
+      "title": "NDVI eMODIS Data Dekadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "camcar",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2002-07-01",
+        "granule_end": "2002-07-10"
+      },
+      "end": {
+        "granule_start": "2022-09-21",
+        "granule_end": "2022-09-30"
+      }
+    },
+    "emodisndvic6v2_camcar_dekad_pctn": {
+      "title": "NDVI eMODIS Pctn Dekadal",
+      "dataType": "PCTN",
+      "published": true,
+      "units": null,
+      "region": "camcar",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2002-07-01",
+        "granule_end": "2002-07-10"
+      },
+      "end": {
+        "granule_start": "2022-09-21",
+        "granule_end": "2022-09-30"
+      }
+    },
+    "emodisndvic6v2_centralindopacific_dekad_anom": {
+      "title": "NDVI eMODIS Anomaly Dekadal",
+      "dataType": "ANOM",
+      "published": true,
+      "units": null,
+      "region": "centralindopacific",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2002-07-01",
+        "granule_end": "2002-07-10"
+      },
+      "end": {
+        "granule_start": "2022-09-21",
+        "granule_end": "2022-09-30"
+      }
+    },
+    "emodisndvic6v2_centralindopacific_dekad_data": {
+      "title": "NDVI eMODIS Data Dekadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "centralindopacific",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2002-07-01",
+        "granule_end": "2002-07-10"
+      },
+      "end": {
+        "granule_start": "2022-09-21",
+        "granule_end": "2022-09-30"
+      }
+    },
+    "emodisndvic6v2_centralindopacific_dekad_pctn": {
+      "title": "NDVI eMODIS Pctn Dekadal",
+      "dataType": "PCTN",
+      "published": true,
+      "units": null,
+      "region": "centralindopacific",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2002-07-01",
+        "granule_end": "2002-07-10"
+      },
+      "end": {
+        "granule_start": "2022-09-21",
+        "granule_end": "2022-09-30"
+      }
+    },
+    "emodisndvic6v2_southamerica_dekad_anom": {
+      "title": "NDVI eMODIS Anomaly Dekadal",
+      "dataType": "ANOM",
+      "published": true,
+      "units": "mm",
+      "region": "southamerica",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2002-07-01",
+        "granule_end": "2002-07-10"
+      },
+      "end": {
+        "granule_start": "2022-09-21",
+        "granule_end": "2022-09-30"
+      }
+    },
+    "emodisndvic6v2_southamerica_dekad_data": {
+      "title": "NDVI eMODIS Data Dekadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": "mm",
+      "region": "southamerica",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2002-07-01",
+        "granule_end": "2002-07-10"
+      },
+      "end": {
+        "granule_start": "2022-09-21",
+        "granule_end": "2022-09-30"
+      }
+    },
+    "emodisndvic6v2_southamerica_dekad_pctn": {
+      "title": "NDVI eMODIS Pctn Dekadal",
+      "dataType": "PCTN",
+      "published": true,
+      "units": null,
+      "region": "southamerica",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2002-07-01",
+        "granule_end": "2002-07-10"
+      },
+      "end": {
+        "granule_start": "2022-09-21",
+        "granule_end": "2022-09-30"
+      }
+    }
+  },
+  "ETA": {
+    "etav61-2013-2022_global_dekad_median": {
+      "title": "Global Dekadal ETa v6.1 2013-2022 median",
+      "dataType": "MEDIAN_DATA",
+      "published": true,
+      "units": "mm",
+      "region": "global",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2013-01-01",
+        "granule_end": "2022-01-10"
+      },
+      "end": {
+        "granule_start": "2013-12-21",
+        "granule_end": "2022-12-31"
+      }
+    },
+    "etav61-2013-2022_global_month_median": {
+      "title": "Global Monthly ETa V6.1 2013-2022 median",
+      "dataType": "MEDIAN_DATA",
+      "published": true,
+      "units": "mm",
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2013-01-01",
+        "granule_end": "2022-01-31"
+      },
+      "end": {
+        "granule_start": "2013-12-01",
+        "granule_end": "2022-12-31"
+      }
+    },
+    "etav61_global_dekad_data": {
+      "title": "Global Dekadal ETa V6.1 data",
+      "dataType": "DATA",
+      "published": true,
+      "units": "mm",
+      "region": "global",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-02-01",
+        "granule_end": "2012-02-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "etav61_global_dekad_pctm": {
+      "title": "Global Dekadal ETa v6.1 % Anomaly",
+      "dataType": "PCTM",
+      "published": true,
+      "units": "%",
+      "region": "global",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-02-01",
+        "granule_end": "2012-02-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "etav61_global_month_data": {
+      "title": "Global Monthly ETa v6.1 data",
+      "dataType": "DATA",
+      "published": true,
+      "units": "mm",
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-02-01",
+        "granule_end": "2012-02-29"
+      },
+      "end": {
+        "granule_start": "2026-10-01",
+        "granule_end": "2026-10-31"
+      }
+    },
+    "etav61_global_month_pctm": {
+      "title": "Global Monthly ETa v6.1 % Anomaly",
+      "dataType": "PCTM",
+      "published": true,
+      "units": "%",
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-02-01",
+        "granule_end": "2012-02-29"
+      },
+      "end": {
+        "granule_start": "2026-10-01",
+        "granule_end": "2026-10-31"
+      }
+    }
+  },
+  "eVIIRSLST": {
+    "eviirslst-2012-2021_global_2month_mean": {
+      "title": "Global 2-Monthly eVIIRS LST Temperature 2012-2021 Mean",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": "deg C",
+      "region": "global",
+      "period": "2month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-01-01",
+        "granule_end": "2021-01-31"
+      },
+      "end": {
+        "granule_start": "2012-12-01",
+        "granule_end": "2021-12-31"
+      }
+    },
+    "eviirslst-2012-2021_global_3month_mean": {
+      "title": "Global 3-Monthly eVIIRS LST Temperature 2012-2021 Mean",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": "deg C",
+      "region": "global",
+      "period": "3month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-01-01",
+        "granule_end": "2021-01-31"
+      },
+      "end": {
+        "granule_start": "2012-12-01",
+        "granule_end": "2021-12-31"
+      }
+    },
+    "eviirslst-2012-2021_global_dekad_mean": {
+      "title": "Global Dekadal eVIIRS LST Temperature 2012-2021 Mean",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": "deg C",
+      "region": "global",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-01-01",
+        "granule_end": "2021-01-10"
+      },
+      "end": {
+        "granule_start": "2012-12-21",
+        "granule_end": "2021-12-31"
+      }
+    },
+    "eviirslst-2012-2021_global_month_mean": {
+      "title": "Global Monthly eVIIRS LST Temperature 2012-2021 Mean",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": "deg C",
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-01-01",
+        "granule_end": "2021-01-31"
+      },
+      "end": {
+        "granule_start": "2012-12-01",
+        "granule_end": "2021-12-31"
+      }
+    },
+    "eviirslst_global_2month_anom": {
+      "title": "Global 2-Monthly eVIIRS LST Temperature Difference Anomaly",
+      "dataType": "ANOM",
+      "published": true,
+      "units": "deg C",
+      "region": "global",
+      "period": "2month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-02-01",
+        "granule_end": "2012-03-31"
+      },
+      "end": {
+        "granule_start": "2026-09-01",
+        "granule_end": "2026-10-31"
+      }
+    },
+    "eviirslst_global_2month_data": {
+      "title": "Global 2-Monthly eVIIRS LST Temperature Data",
+      "dataType": "DATA",
+      "published": true,
+      "units": "deg C",
+      "region": "global",
+      "period": "2month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-02-01",
+        "granule_end": "2012-03-31"
+      },
+      "end": {
+        "granule_start": "2026-09-01",
+        "granule_end": "2026-10-31"
+      }
+    },
+    "eviirslst_global_2month_pctm": {
+      "title": "Global 2-Monthly eVIIRS LST Temperature Percent Anomaly",
+      "dataType": "PCTM",
+      "published": true,
+      "units": "deg C",
+      "region": "global",
+      "period": "2month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-02-01",
+        "granule_end": "2012-03-31"
+      },
+      "end": {
+        "granule_start": "2026-09-01",
+        "granule_end": "2026-10-31"
+      }
+    },
+    "eviirslst_global_3month_anom": {
+      "title": "Global 3-Monthly eVIIRS LST Temperature Difference Anomaly",
+      "dataType": "ANOM",
+      "published": true,
+      "units": "deg C",
+      "region": "global",
+      "period": "3month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-02-01",
+        "granule_end": "2012-04-30"
+      },
+      "end": {
+        "granule_start": "2026-08-01",
+        "granule_end": "2026-10-31"
+      }
+    },
+    "eviirslst_global_3month_data": {
+      "title": "Global 3-Monthly eVIIRS LST Temperature Data",
+      "dataType": "DATA",
+      "published": true,
+      "units": "deg C",
+      "region": "global",
+      "period": "3month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-02-01",
+        "granule_end": "2012-04-30"
+      },
+      "end": {
+        "granule_start": "2026-08-01",
+        "granule_end": "2026-10-31"
+      }
+    },
+    "eviirslst_global_3month_pctm": {
+      "title": "Global 3-Monthly eVIIRS LST Temperature Percent Anomaly",
+      "dataType": "PCTM",
+      "published": true,
+      "units": "deg C",
+      "region": "global",
+      "period": "3month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-02-01",
+        "granule_end": "2012-04-30"
+      },
+      "end": {
+        "granule_start": "2026-08-01",
+        "granule_end": "2026-10-31"
+      }
+    },
+    "eviirslst_global_dekad_anom": {
+      "title": "Global Dekadal eVIIRS LST Temperature Difference Anomaly",
+      "dataType": "ANOM",
+      "published": true,
+      "units": "deg C",
+      "region": "global",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-02-01",
+        "granule_end": "2012-02-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "eviirslst_global_dekad_data": {
+      "title": "Global Dekad eVIIRS LST Temperature Data",
+      "dataType": "DATA",
+      "published": true,
+      "units": "deg C",
+      "region": "global",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-02-01",
+        "granule_end": "2012-02-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "eviirslst_global_dekad_pctm": {
+      "title": "Global Dekadal eVIIRS LST Temperature Percent Anomaly",
+      "dataType": "PCTM",
+      "published": true,
+      "units": "%",
+      "region": "global",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-02-01",
+        "granule_end": "2012-02-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "eviirslst_global_month_anom": {
+      "title": "Global Monthly eVIIRS LST Temperature Difference Anomaly",
+      "dataType": "ANOM",
+      "published": true,
+      "units": "deg C",
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-02-01",
+        "granule_end": "2012-02-29"
+      },
+      "end": {
+        "granule_start": "2026-10-01",
+        "granule_end": "2026-10-31"
+      }
+    },
+    "eviirslst_global_month_data": {
+      "title": "Global Monthly eVIIRS LST Temperature Data",
+      "dataType": "DATA",
+      "published": true,
+      "units": "deg C",
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-02-01",
+        "granule_end": "2012-02-29"
+      },
+      "end": {
+        "granule_start": "2026-10-01",
+        "granule_end": "2026-10-31"
+      }
+    },
+    "eviirslst_global_month_pctm": {
+      "title": "Global Monthly eVIIRS LST Temperature Percent Anomaly",
+      "dataType": "PCTM",
+      "published": true,
+      "units": "deg C",
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-02-01",
+        "granule_end": "2012-02-29"
+      },
+      "end": {
+        "granule_start": "2026-10-01",
+        "granule_end": "2026-10-31"
+      }
+    }
+  },
+  "eVIIRSNDVI": {
+    "eviirsndvi-2003-2022_africa_pentad_mean": {
+      "title": "Africa Pentadal eVIIRS NDVI 2003-2022 Mean",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": null,
+      "region": "africa",
+      "period": "pentad_10daycomposite",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2022-01-10"
+      },
+      "end": {
+        "granule_start": "2003-12-21",
+        "granule_end": "2022-12-31"
+      }
+    },
+    "eviirsndvi-2003-2022_asia_pentad_mean": {
+      "title": "Asia Pentadal eVIIRS NDVI 2003-2022 Mean",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": null,
+      "region": "asia",
+      "period": "pentad_10daycomposite",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2022-01-10"
+      },
+      "end": {
+        "granule_start": "2003-12-21",
+        "granule_end": "2022-12-31"
+      }
+    },
+    "eviirsndvi-2003-2022_camcar_pentad_mean": {
+      "title": "CAMCARMEX Pentadal eVIIRS NDVI 2003-2022 Mean",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": null,
+      "region": "camcar",
+      "period": "pentad_10daycomposite",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2022-01-10"
+      },
+      "end": {
+        "granule_start": "2003-12-21",
+        "granule_end": "2022-12-31"
+      }
+    },
+    "eviirsndvi-2003-2022_centralindopacific_pentad_mean": {
+      "title": "Central Indo-Pacific Pentadal eVIIRS NDVI 2003-2022 Mean",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": null,
+      "region": "centralindopacific",
+      "period": "pentad_10daycomposite",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2022-01-10"
+      },
+      "end": {
+        "granule_start": "2003-12-21",
+        "granule_end": "2022-12-31"
+      }
+    },
+    "eviirsndvi-2003-2022_southamerica_pentad_mean": {
+      "title": "South America Pentadal eVIIRS NDVI 2003-2022 Mean",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": null,
+      "region": "southamerica",
+      "period": "pentad_10daycomposite",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2022-01-10"
+      },
+      "end": {
+        "granule_start": "2003-12-21",
+        "granule_end": "2022-12-31"
+      }
+    },
+    "eviirsndvi-2012-2021_africa_pentad_mean": {
+      "title": "NDVI eVIIRS 2012-2021 Mean Pentadal",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": null,
+      "region": "africa",
+      "period": "pentad_10daycomposite",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-01-01",
+        "granule_end": "2021-01-05"
+      },
+      "end": {
+        "granule_start": "2012-12-26",
+        "granule_end": "2021-12-31"
+      }
+    },
+    "eviirsndvi-2012-2021_asia_pentad_mean": {
+      "title": "NDVI eVIIRS 2012-2021 Mean Pentadal",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": null,
+      "region": "asia",
+      "period": "pentad_10daycomposite",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-01-01",
+        "granule_end": "2021-01-05"
+      },
+      "end": {
+        "granule_start": "2012-12-26",
+        "granule_end": "2021-12-31"
+      }
+    },
+    "eviirsndvi-2012-2021_camcar_pentad_mean": {
+      "title": "NDVI eVIIRS 2012-2021 Mean Pentadal",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": null,
+      "region": "camcar",
+      "period": "pentad_10daycomposite",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-01-01",
+        "granule_end": "2021-01-05"
+      },
+      "end": {
+        "granule_start": "2012-12-26",
+        "granule_end": "2021-12-31"
+      }
+    },
+    "eviirsndvi-2012-2021_centralindopacific_pentad_mean": {
+      "title": "NDVI eVIIRS 2012-2021 Mean Pentadal",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": null,
+      "region": "centralindopacific",
+      "period": "pentad_10daycomposite",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-01-01",
+        "granule_end": "2021-01-05"
+      },
+      "end": {
+        "granule_start": "2012-12-26",
+        "granule_end": "2021-12-31"
+      }
+    },
+    "eviirsndvi-2012-2021_southamerica_pentad_mean": {
+      "title": "NDVI eVIIRS 2012-2021 Mean Pentadal",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": null,
+      "region": "southamerica",
+      "period": "pentad_10daycomposite",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-01-01",
+        "granule_end": "2021-01-05"
+      },
+      "end": {
+        "granule_start": "2012-12-26",
+        "granule_end": "2021-12-31"
+      }
+    },
+    "eviirsndvi_africa_pentad_anom": {
+      "title": "NDVI eVIIRS Anomaly Pentadal",
+      "dataType": "ANOM",
+      "published": true,
+      "units": null,
+      "region": "africa",
+      "period": "pentad_10daycomposite",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-01-26",
+        "granule_end": "2012-02-05"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "eviirsndvi_africa_pentad_data": {
+      "title": "NDVI eVIIRS Data Pentadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "africa",
+      "period": "pentad_10daycomposite",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-01-26",
+        "granule_end": "2012-02-05"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "eviirsndvi_africa_pentad_pctm": {
+      "title": "NDVI eVIIRS Pctm Pentadal",
+      "dataType": "PCTM",
+      "published": true,
+      "units": null,
+      "region": "africa",
+      "period": "pentad_10daycomposite",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-01-26",
+        "granule_end": "2012-02-05"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "eviirsndvi_asia_pentad_anom": {
+      "title": "NDVI eVIIRS Anomaly Pentadal",
+      "dataType": "ANOM",
+      "published": true,
+      "units": null,
+      "region": "asia",
+      "period": "pentad_10daycomposite",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-01-26",
+        "granule_end": "2012-02-05"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "eviirsndvi_asia_pentad_data": {
+      "title": "NDVI eVIIRS Data Pentadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "asia",
+      "period": "pentad_10daycomposite",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-01-26",
+        "granule_end": "2012-02-05"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "eviirsndvi_asia_pentad_pctm": {
+      "title": "NDVI eVIIRS Pctm Pentadal",
+      "dataType": "PCTM",
+      "published": true,
+      "units": null,
+      "region": "asia",
+      "period": "pentad_10daycomposite",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-01-26",
+        "granule_end": "2012-02-05"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "eviirsndvi_camcar_pentad_anom": {
+      "title": "NDVI eVIIRS Anomaly Pentadal",
+      "dataType": "ANOM",
+      "published": true,
+      "units": null,
+      "region": "camcar",
+      "period": "pentad_10daycomposite",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-01-26",
+        "granule_end": "2012-02-05"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "eviirsndvi_camcar_pentad_data": {
+      "title": "NDVI eVIIRS Data Pentadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "camcar",
+      "period": "pentad_10daycomposite",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-01-26",
+        "granule_end": "2012-02-05"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "eviirsndvi_camcar_pentad_pctm": {
+      "title": "NDVI eVIIRS Pctm Pentadal",
+      "dataType": "PCTM",
+      "published": true,
+      "units": null,
+      "region": "camcar",
+      "period": "pentad_10daycomposite",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-01-26",
+        "granule_end": "2012-02-05"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "eviirsndvi_centralindopacific_pentad_anom": {
+      "title": "NDVI eVIIRS Anomaly Pentadal",
+      "dataType": "ANOM",
+      "published": true,
+      "units": null,
+      "region": "centralindopacific",
+      "period": "pentad_10daycomposite",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-01-26",
+        "granule_end": "2012-02-05"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "eviirsndvi_centralindopacific_pentad_data": {
+      "title": "NDVI eVIIRS Data Pentadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "centralindopacific",
+      "period": "pentad_10daycomposite",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-01-26",
+        "granule_end": "2012-02-05"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "eviirsndvi_centralindopacific_pentad_pctm": {
+      "title": "NDVI eVIIRS Pctm Pentadal",
+      "dataType": "PCTM",
+      "published": true,
+      "units": null,
+      "region": "centralindopacific",
+      "period": "pentad_10daycomposite",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-01-26",
+        "granule_end": "2012-02-05"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "eviirsndvi_southamerica_pentad_anom": {
+      "title": "NDVI eVIIRS Anomaly Pentadal",
+      "dataType": "ANOM",
+      "published": true,
+      "units": null,
+      "region": "southamerica",
+      "period": "pentad_10daycomposite",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-01-26",
+        "granule_end": "2012-02-05"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "eviirsndvi_southamerica_pentad_data": {
+      "title": "NDVI eVIIRS Data Pentadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "southamerica",
+      "period": "pentad_10daycomposite",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-01-26",
+        "granule_end": "2012-02-05"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "eviirsndvi_southamerica_pentad_pctm": {
+      "title": "NDVI eVIIRS Pctm Pentadal",
+      "dataType": "PCTM",
+      "published": true,
+      "units": null,
+      "region": "southamerica",
+      "period": "pentad_10daycomposite",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-01-26",
+        "granule_end": "2012-02-05"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    }
+  },
+  "evMODeVIIRSNDVI": {
+    "evmod-eviirs-ndvi-2003-2022_africa_dekad_mean": {
+      "title": "Africa Dekadal eVMOD/eVIIRS NDVI 2003-2022 Mean",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": null,
+      "region": "africa",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2022-01-10"
+      },
+      "end": {
+        "granule_start": "2003-12-21",
+        "granule_end": "2022-12-31"
+      }
+    },
+    "evmod-eviirs-ndvi-2003-2022_asia_dekad_mean": {
+      "title": "Asia Dekadal eVMOD/eVIIRS NDVI 2003-2022 Mean",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": null,
+      "region": "asia",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2022-01-10"
+      },
+      "end": {
+        "granule_start": "2003-12-21",
+        "granule_end": "2022-12-31"
+      }
+    },
+    "evmod-eviirs-ndvi-2003-2022_camcar_dekad_mean": {
+      "title": "CAMCARMEX Dekadal eVMOD/eVIIRS NDVI 2003-2022 Mean",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": null,
+      "region": "camcar",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2022-01-10"
+      },
+      "end": {
+        "granule_start": "2003-12-21",
+        "granule_end": "2022-12-31"
+      }
+    },
+    "evmod-eviirs-ndvi-2003-2022_centralindopacific_dekad_mean": {
+      "title": "Central Indo-Pacific Dekadal eVMOD/eVIIRS NDVI 2003-2022 Mean",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": null,
+      "region": "centralindopacific",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2022-01-10"
+      },
+      "end": {
+        "granule_start": "2003-12-21",
+        "granule_end": "2022-12-31"
+      }
+    },
+    "evmod-eviirs-ndvi-2003-2022_southamerica_dekad_mean": {
+      "title": "South America Dekadal eVMOD/eVIIRS NDVI 2003-2022 Mean",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": null,
+      "region": "southamerica",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2022-01-10"
+      },
+      "end": {
+        "granule_start": "2003-12-21",
+        "granule_end": "2022-12-31"
+      }
+    },
+    "evmod-eviirs-ndvi-2012-2021_africa_dekad_mean": {
+      "title": "Africa Dekadal eVMOD/eVIIRS NDVI 2012-2021 Mean",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": null,
+      "region": "africa",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-01-01",
+        "granule_end": "2021-01-10"
+      },
+      "end": {
+        "granule_start": "2012-12-21",
+        "granule_end": "2021-12-31"
+      }
+    },
+    "evmod-eviirs-ndvi-2012-2021_asia_dekad_mean": {
+      "title": "Asia Dekadal eVMOD/eVIIRS NDVI 2012-2021 Mean",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": null,
+      "region": "asia",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-01-01",
+        "granule_end": "2021-01-10"
+      },
+      "end": {
+        "granule_start": "2012-12-21",
+        "granule_end": "2021-12-31"
+      }
+    },
+    "evmod-eviirs-ndvi-2012-2021_camcar_dekad_mean": {
+      "title": "CAMCARMEX Dekadal eVMOD/eVIIRS NDVI 2012-2021 Mean",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": null,
+      "region": "camcar",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-01-01",
+        "granule_end": "2021-01-10"
+      },
+      "end": {
+        "granule_start": "2012-12-21",
+        "granule_end": "2021-12-31"
+      }
+    },
+    "evmod-eviirs-ndvi-2012-2021_centralindopacific_dekad_mean": {
+      "title": "Central Indo-Pacific Dekadal eVMOD/eVIIRS NDVI 2012-2021 Mean",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": null,
+      "region": "centralindopacific",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-01-01",
+        "granule_end": "2021-01-10"
+      },
+      "end": {
+        "granule_start": "2012-12-21",
+        "granule_end": "2021-12-31"
+      }
+    },
+    "evmod-eviirs-ndvi-2012-2021_southamerica_dekad_mean": {
+      "title": "South America Dekadal eVMOD/eVIIRS NDVI 2012-2021 Mean",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": null,
+      "region": "southamerica",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2012-01-01",
+        "granule_end": "2021-01-10"
+      },
+      "end": {
+        "granule_start": "2012-12-21",
+        "granule_end": "2021-12-31"
+      }
+    },
+    "evmod-eviirs-ndvi_africa_dekad_anom": {
+      "title": "Africa Dekadal eVMOD/eVIIRS NDVI Anomaly",
+      "dataType": "ANOM",
+      "published": true,
+      "units": null,
+      "region": "africa",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2003-01-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "evmod-eviirs-ndvi_africa_dekad_data": {
+      "title": "Africa Dekadal evMOD/eVIIRS NDVI Data",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "africa",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2003-01-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "evmod-eviirs-ndvi_africa_dekad_pctm": {
+      "title": "Africa Dekadal eVMOD/eVIIRS NDVI Pencent Anomaly",
+      "dataType": "PCTM",
+      "published": true,
+      "units": "%",
+      "region": "africa",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2003-01-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "evmod-eviirs-ndvi_asia_dekad_anom": {
+      "title": "Asia Dekadal eVMOD/eVIIRS NDVI Anomaly",
+      "dataType": "ANOM",
+      "published": true,
+      "units": null,
+      "region": "asia",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2003-01-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "evmod-eviirs-ndvi_asia_dekad_data": {
+      "title": "Asia Dekadal evMOD/eVIIRS NDVI Data",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "asia",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2003-01-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "evmod-eviirs-ndvi_asia_dekad_pctm": {
+      "title": "Asia Dekadal eVMOD/eVIIRS NDVI Percent Anomaly",
+      "dataType": "PCTM",
+      "published": true,
+      "units": "%",
+      "region": "asia",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2003-01-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "evmod-eviirs-ndvi_camcar_dekad_anom": {
+      "title": "CAMCARMEX Dekadal eVMOD/eVIIRS NDVI Anomaly",
+      "dataType": "ANOM",
+      "published": true,
+      "units": null,
+      "region": "camcar",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2003-01-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "evmod-eviirs-ndvi_camcar_dekad_data": {
+      "title": "CAMCARMEX Dekadal evMOD/eVIIRS NDVI Data",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "camcar",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2003-01-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "evmod-eviirs-ndvi_camcar_dekad_pctm": {
+      "title": "CAMCARMEX Dekadal eVMOD/eVIIRS NDVI Percent Anomaly",
+      "dataType": "PCTM",
+      "published": true,
+      "units": "%",
+      "region": "camcar",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2003-01-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "evmod-eviirs-ndvi_centralindopacific_dekad_anom": {
+      "title": "Central Indo-Pacific Dekadal eVMOD/eVIIRS NDVI Anomaly",
+      "dataType": "ANOM",
+      "published": true,
+      "units": null,
+      "region": "centralindopacific",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2003-01-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "evmod-eviirs-ndvi_centralindopacific_dekad_data": {
+      "title": "Central Indo-Pacific Dekadal evMOD/eVIIRS NDVI Data",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "centralindopacific",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2003-01-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "evmod-eviirs-ndvi_centralindopacific_dekad_pctm": {
+      "title": "Central Indo-Pacific Dekadal eVMOD/eVIIRS NDVI Percent Anomaly",
+      "dataType": "PCTM",
+      "published": true,
+      "units": "%",
+      "region": "centralindopacific",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2003-01-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "evmod-eviirs-ndvi_southamerica_dekad_anom": {
+      "title": "South America Dekadal eVMOD/eVIIRS NDVI Anomaly",
+      "dataType": "ANOM",
+      "published": true,
+      "units": null,
+      "region": "southamerica",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2003-01-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "evmod-eviirs-ndvi_southamerica_dekad_data": {
+      "title": "South America Dekadal evMOD/eVIIRS NDVI Data",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "southamerica",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2003-01-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "evmod-eviirs-ndvi_southamerica_dekad_pctm": {
+      "title": "South America Dekadal eVMOD/eVIIRS NDVI Percent Anomaly",
+      "dataType": "PCTM",
+      "published": true,
+      "units": "%",
+      "region": "southamerica",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2003-01-01",
+        "granule_end": "2003-01-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    }
+  },
+  "FLDAS": {
+    "fldas-runoff-1982-2011_global_month_mean": {
+      "title": "FLDAS Runoff-1982-2011 Mean Monthly",
+      "dataType": "MEDIAN_DATA",
+      "published": true,
+      "units": null,
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "1982-01-01",
+        "granule_end": "2011-01-31"
+      },
+      "end": {
+        "granule_start": "1982-12-01",
+        "granule_end": "2011-12-31"
+      }
+    },
+    "fldas-runoff_global_month_anom": {
+      "title": "FLDAS Runoff Anomaly Monthly",
+      "dataType": "ANOM",
+      "published": true,
+      "units": null,
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "1982-01-01",
+        "granule_end": "1982-01-31"
+      },
+      "end": {
+        "granule_start": "2026-10-01",
+        "granule_end": "2026-10-31"
+      },
+      "children": [
+        {
+          "layerName": "fldas-runoff-prelim_global_month_anom",
+          "title": "FLDAS Runoff Prelim Anomaly Monthly",
+          "label": "Prelim",
+          "groupName": "Prelim",
+          "order": 17,
+          "childType": "Prelim",
+          "start": {
+            "granule_start": null,
+            "granule_end": null
+          },
+          "end": {
+            "granule_start": null,
+            "granule_end": null
+          }
+        }
+      ]
+    },
+    "fldas-runoff_global_month_data": {
+      "title": "FLDAS Runoff Data Monthly",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "1982-01-01",
+        "granule_end": "1982-01-31"
+      },
+      "end": {
+        "granule_start": "2026-10-01",
+        "granule_end": "2026-10-31"
+      },
+      "children": [
+        {
+          "layerName": "fldas-runoff-prelim_global_month_data",
+          "title": "FLDAS Runoff Prelim Data Monthly",
+          "label": "Prelim",
+          "groupName": "Prelim",
+          "order": 16,
+          "childType": "Prelim",
+          "start": {
+            "granule_start": null,
+            "granule_end": null
+          },
+          "end": {
+            "granule_start": null,
+            "granule_end": null
+          }
+        }
+      ]
+    },
+    "fldas-runoff-prelim_global_month_anom": {
+      "title": "FLDAS Runoff Prelim Anomaly Monthly",
+      "dataType": "ANOM",
+      "published": true,
+      "units": null,
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": null,
+        "granule_end": null
+      },
+      "end": {
+        "granule_start": null,
+        "granule_end": null
+      }
+    },
+    "fldas-runoff-prelim_global_month_data": {
+      "title": "FLDAS Runoff Prelim Data Monthly",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": null,
+        "granule_end": null
+      },
+      "end": {
+        "granule_start": null,
+        "granule_end": null
+      }
+    }
+  },
+  "Snowdepth": {
+    "fldas-snowdepth-2001-2021_asia_day_mean": {
+      "title": "FLDAS NoahMP Snow Depth-2001-2021 Mean Daily",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": "mm",
+      "region": "asia",
+      "period": "day",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-01-01",
+        "granule_end": "2021-01-01"
+      },
+      "end": {
+        "granule_start": "2001-12-31",
+        "granule_end": "2021-12-31"
+      }
+    },
+    "fldas-snowdepth_asia_day_anom": {
+      "title": "FLDAS NoahMP Snow Depth Anomaly Daily",
+      "dataType": "ANOM",
+      "published": true,
+      "units": "mm",
+      "region": "asia",
+      "period": "day",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-10-01",
+        "granule_end": "2000-10-01"
+      },
+      "end": {
+        "granule_start": "2026-11-22",
+        "granule_end": "2026-11-22"
+      }
+    },
+    "fldas-snowdepth_asia_day_data": {
+      "title": "FLDAS NoahMP Snow Depth Data Daily",
+      "dataType": "DATA",
+      "published": true,
+      "units": "mm",
+      "region": "asia",
+      "period": "day",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-10-01",
+        "granule_end": "2000-10-01"
+      },
+      "end": {
+        "granule_start": "2026-11-22",
+        "granule_end": "2026-11-22"
+      }
+    },
+    "snowdepth-2002-2016_asia_day_mean": {
+      "title": "Snow Depth-2002-2016 Mean Daily",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": "mm",
+      "region": "asia",
+      "period": "day",
+      "continuous": false,
+      "start": {
+        "granule_start": "2002-01-01",
+        "granule_end": "2016-01-01"
+      },
+      "end": {
+        "granule_start": "2002-12-31",
+        "granule_end": "2016-12-31"
+      }
+    },
+    "snowdepth_asia_day_anom": {
+      "title": "Snow Depth Anomaly Daily",
+      "dataType": "ANOM",
+      "published": true,
+      "units": "mm",
+      "region": "asia",
+      "period": "day",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-10-02",
+        "granule_end": "2000-10-02"
+      },
+      "end": {
+        "granule_start": "2023-02-20",
+        "granule_end": "2023-02-20"
+      }
+    },
+    "snowdepth_asia_day_data": {
+      "title": "Snow Depth Data Daily",
+      "dataType": "DATA",
+      "published": true,
+      "units": "mm",
+      "region": "asia",
+      "period": "day",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-10-02",
+        "granule_end": "2000-10-02"
+      },
+      "end": {
+        "granule_start": "2023-02-20",
+        "granule_end": "2023-02-20"
+      }
+    }
+  },
+  "SoilMoisture100cm": {
+    "fldas-soilmoisture-0-100cm-2001-2021_centralasia_dekad_mean": {
+      "title": "Soil Moisture 0-100CM 2001-2021 Mean Dekadal",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": "m3/m3",
+      "region": "centralasia",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-01-01",
+        "granule_end": "2021-01-10"
+      },
+      "end": {
+        "granule_start": "2001-12-21",
+        "granule_end": "2021-12-31"
+      }
+    },
+    "fldas-soilmoisture-0-100cm-2001-2021_centralasia_month_mean": {
+      "title": "Soil Moisture 0-100CM 2001-2021 Mean Monthly",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": "m3/m3",
+      "region": "centralasia",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-01-01",
+        "granule_end": "2021-01-31"
+      },
+      "end": {
+        "granule_start": "2001-12-01",
+        "granule_end": "2021-12-31"
+      }
+    },
+    "fldas-soilmoisture-0-100cm_centralasia_dekad_anom": {
+      "title": "Soil Moisture 0-100CM Anomaly Dekadal",
+      "dataType": "ANOM",
+      "published": true,
+      "units": "m3/m3",
+      "region": "centralasia",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-01-01",
+        "granule_end": "2001-01-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "fldas-soilmoisture-0-100cm_centralasia_dekad_data": {
+      "title": "Soil Moisture 0-100CM Data Dekadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m3/m3",
+      "region": "centralasia",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-01-01",
+        "granule_end": "2001-01-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "fldas-soilmoisture-0-100cm_centralasia_dekad_pctm": {
+      "title": "Soil Moisture 0-100CM Pctm Dekadal",
+      "dataType": "PCTM",
+      "published": true,
+      "units": "%",
+      "region": "centralasia",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-01-01",
+        "granule_end": "2001-01-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "fldas-soilmoisture-0-100cm_centralasia_month_anom": {
+      "title": "Soil Moisture 0-100CM Anomaly Monthly",
+      "dataType": "ANOM",
+      "published": true,
+      "units": "m3/m3",
+      "region": "centralasia",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-01-01",
+        "granule_end": "2001-01-31"
+      },
+      "end": {
+        "granule_start": "2026-10-01",
+        "granule_end": "2026-10-31"
+      }
+    },
+    "fldas-soilmoisture-0-100cm_centralasia_month_data": {
+      "title": "Soil Moisture 0-100CM Data Monthly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m3/m3",
+      "region": "centralasia",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-01-01",
+        "granule_end": "2001-01-31"
+      },
+      "end": {
+        "granule_start": "2026-10-01",
+        "granule_end": "2026-10-31"
+      }
+    },
+    "fldas-soilmoisture-0-100cm_centralasia_month_pctm": {
+      "title": "Soil Moisture 0-100CM Pctm Monthly",
+      "dataType": "PCTM",
+      "published": true,
+      "units": "%",
+      "region": "centralasia",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-01-01",
+        "granule_end": "2001-01-31"
+      },
+      "end": {
+        "granule_start": "2026-10-01",
+        "granule_end": "2026-10-31"
+      }
+    },
+    "soilmoisture-0-100cm-1982-2011_global_month_mean": {
+      "title": "Soil Moisture 0-100CM 1982-2011 Mean Monthly",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": "m3/m3",
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "1982-01-01",
+        "granule_end": "2011-01-31"
+      },
+      "end": {
+        "granule_start": "1982-12-01",
+        "granule_end": "2011-12-31"
+      }
+    },
+    "soilmoisture-0-100cm_global_month_anom": {
+      "title": "Soil Moisture 0-100CM Anomaly Monthly",
+      "dataType": "ANOM",
+      "published": true,
+      "units": "m3/m3",
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "1982-01-01",
+        "granule_end": "1982-01-31"
+      },
+      "end": {
+        "granule_start": "2026-09-01",
+        "granule_end": "2026-09-30"
+      },
+      "children": [
+        {
+          "layerName": "soilmoisture-0-100cm-prelim_global_month_anom",
+          "title": "Soil Moisture 0-100CM Prelim Anomaly Monthly",
+          "label": "Prelim",
+          "groupName": "Prelim",
+          "order": 22,
+          "childType": "Prelim",
+          "start": {
+            "granule_start": "2025-07-01",
+            "granule_end": "2025-07-31"
+          },
+          "end": {
+            "granule_start": "2026-10-01",
+            "granule_end": "2026-10-31"
+          }
+        }
+      ]
+    },
+    "soilmoisture-0-100cm_global_month_data": {
+      "title": "Soil Moisture 0-100CM Data Monthly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m3/m3",
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "1982-01-01",
+        "granule_end": "1982-01-31"
+      },
+      "end": {
+        "granule_start": "2026-09-01",
+        "granule_end": "2026-09-30"
+      },
+      "children": [
+        {
+          "layerName": "soilmoisture-0-100cm-prelim_global_month_data",
+          "title": "Soil Moisture 0-100CM Prelim Data Monthly",
+          "label": "Prelim",
+          "groupName": "Prelim",
+          "order": 21,
+          "childType": "Prelim",
+          "start": {
+            "granule_start": "2025-07-01",
+            "granule_end": "2025-07-31"
+          },
+          "end": {
+            "granule_start": "2026-10-01",
+            "granule_end": "2026-10-31"
+          }
+        }
+      ]
+    },
+    "soilmoisture-0-100cm_global_month_pctm": {
+      "title": "Soil Moisture 0-100CM Monthly % Anomaly (PCTM)",
+      "dataType": "PCTM",
+      "published": true,
+      "units": "%",
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "1982-01-01",
+        "granule_end": "1982-01-31"
+      },
+      "end": {
+        "granule_start": "2026-09-01",
+        "granule_end": "2026-09-30"
+      }
+    },
+    "soilmoisture-0-100cm-prelim_global_month_anom": {
+      "title": "Soil Moisture 0-100CM Prelim Anomaly Monthly",
+      "dataType": "ANOM",
+      "published": true,
+      "units": "m3/m3",
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2025-07-01",
+        "granule_end": "2025-07-31"
+      },
+      "end": {
+        "granule_start": "2026-10-01",
+        "granule_end": "2026-10-31"
+      }
+    },
+    "soilmoisture-0-100cm-prelim_global_month_data": {
+      "title": "Soil Moisture 0-100CM Prelim Data Monthly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m3/m3",
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2025-07-01",
+        "granule_end": "2025-07-31"
+      },
+      "end": {
+        "granule_start": "2026-10-01",
+        "granule_end": "2026-10-31"
+      }
+    },
+    "soilmoisture-0-100cm-prelim_global_month_pctm": {
+      "title": "Global Monthly PRELIM Soil Moisture 0-100CM % Anomaly (PCTM)",
+      "dataType": "PCTM",
+      "published": true,
+      "units": "%",
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2025-07-01",
+        "granule_end": "2025-07-31"
+      },
+      "end": {
+        "granule_start": "2026-10-01",
+        "granule_end": "2026-10-31"
+      }
+    }
+  },
+  "SoilMoisture10cm": {
+    "fldas-soilmoisture-0-10cm-2001-2021_centralasia_dekad_mean": {
+      "title": "Soil Moisture 0-10CM 2001-2021 Mean Dekadal",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": "m3/m3",
+      "region": "centralasia",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-01-01",
+        "granule_end": "2021-01-10"
+      },
+      "end": {
+        "granule_start": "2001-12-21",
+        "granule_end": "2021-12-31"
+      }
+    },
+    "fldas-soilmoisture-0-10cm-2001-2021_centralasia_month_mean": {
+      "title": "Soil Moisture 0-10CM 2001-2021 Mean Monthly",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": "m3/m3",
+      "region": "centralasia",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-01-01",
+        "granule_end": "2021-01-31"
+      },
+      "end": {
+        "granule_start": "2001-12-01",
+        "granule_end": "2021-12-31"
+      }
+    },
+    "fldas-soilmoisture-0-10cm_centralasia_dekad_anom": {
+      "title": "Soil Moisture 0-10CM Anomaly Dekadal",
+      "dataType": "ANOM",
+      "published": true,
+      "units": "m3/m3",
+      "region": "centralasia",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-01-01",
+        "granule_end": "2001-01-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "fldas-soilmoisture-0-10cm_centralasia_dekad_data": {
+      "title": "Soil Moisture 0-10CM Data Dekadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m3/m3",
+      "region": "centralasia",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-01-01",
+        "granule_end": "2001-01-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "fldas-soilmoisture-0-10cm_centralasia_dekad_pctm": {
+      "title": "Soil Moisture 0-10CM Pctm Dekadal",
+      "dataType": "PCTM",
+      "published": true,
+      "units": "%",
+      "region": "centralasia",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-01-01",
+        "granule_end": "2001-01-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "fldas-soilmoisture-0-10cm_centralasia_month_anom": {
+      "title": "Soil Moisture 0-10CM Anomaly Monthly",
+      "dataType": "ANOM",
+      "published": true,
+      "units": "m3/m3",
+      "region": "centralasia",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-01-01",
+        "granule_end": "2001-01-31"
+      },
+      "end": {
+        "granule_start": "2026-10-01",
+        "granule_end": "2026-10-31"
+      }
+    },
+    "fldas-soilmoisture-0-10cm_centralasia_month_data": {
+      "title": "Soil Moisture 0-10CM Data Monthly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m3/m3",
+      "region": "centralasia",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-01-01",
+        "granule_end": "2001-01-31"
+      },
+      "end": {
+        "granule_start": "2026-10-01",
+        "granule_end": "2026-10-31"
+      }
+    },
+    "fldas-soilmoisture-0-10cm_centralasia_month_pctm": {
+      "title": "Soil Moisture 0-10CM Pctm Monthly",
+      "dataType": "PCTM",
+      "published": true,
+      "units": "%",
+      "region": "centralasia",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-01-01",
+        "granule_end": "2001-01-31"
+      },
+      "end": {
+        "granule_start": "2026-10-01",
+        "granule_end": "2026-10-31"
+      }
+    },
+    "soilmoisture-0-10cm-1982-2011_global_month_mean": {
+      "title": "Soil Moisture 0-10CM 1982-2011 Mean Monthly",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": "m3/m3",
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "1982-01-01",
+        "granule_end": "2011-01-31"
+      },
+      "end": {
+        "granule_start": "1982-12-01",
+        "granule_end": "2011-12-31"
+      }
+    },
+    "soilmoisture-0-10cm_global_month_anom": {
+      "title": "Soil Moisture 0-10CM Anomaly Monthly",
+      "dataType": "ANOM",
+      "published": true,
+      "units": "m3/m3",
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "1982-01-01",
+        "granule_end": "1982-01-31"
+      },
+      "end": {
+        "granule_start": "2026-09-01",
+        "granule_end": "2026-09-30"
+      },
+      "children": [
+        {
+          "layerName": "soilmoisture-0-10cm-prelim_global_month_anom",
+          "title": "Soil Moisture 0-10CM Prelim Anomaly Monthly",
+          "label": "Prelim",
+          "groupName": "Prelim",
+          "order": 19,
+          "childType": "Prelim",
+          "start": {
+            "granule_start": "2026-10-01",
+            "granule_end": "2026-10-31"
+          },
+          "end": {
+            "granule_start": "2026-10-01",
+            "granule_end": "2026-10-31"
+          }
+        }
+      ]
+    },
+    "soilmoisture-0-10cm_global_month_data": {
+      "title": "Soil Moisture 0-10CM Data Monthly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m3/m3",
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "1982-01-01",
+        "granule_end": "1982-01-31"
+      },
+      "end": {
+        "granule_start": "2026-09-01",
+        "granule_end": "2026-09-30"
+      },
+      "children": [
+        {
+          "layerName": "soilmoisture-0-10cm-prelim_global_month_data",
+          "title": "Soil Moisture 0-10CM Prelim Data Monthly",
+          "label": "Prelim",
+          "groupName": "Prelim",
+          "order": 18,
+          "childType": "Prelim",
+          "start": {
+            "granule_start": "2026-10-01",
+            "granule_end": "2026-10-31"
+          },
+          "end": {
+            "granule_start": "2026-10-01",
+            "granule_end": "2026-10-31"
+          }
+        }
+      ]
+    },
+    "soilmoisture-0-10cm_global_month_pctm": {
+      "title": "Soil Moisture 0-10CM Monthly % Anomaly (PCTM)",
+      "dataType": "PCTM",
+      "published": true,
+      "units": "%",
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "1982-01-01",
+        "granule_end": "1982-01-31"
+      },
+      "end": {
+        "granule_start": "2026-09-01",
+        "granule_end": "2026-09-30"
+      }
+    },
+    "soilmoisture-0-10cm-prelim_global_month_anom": {
+      "title": "Soil Moisture 0-10CM Prelim Anomaly Monthly",
+      "dataType": "ANOM",
+      "published": true,
+      "units": "m3/m3",
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2026-10-01",
+        "granule_end": "2026-10-31"
+      },
+      "end": {
+        "granule_start": "2026-10-01",
+        "granule_end": "2026-10-31"
+      }
+    },
+    "soilmoisture-0-10cm-prelim_global_month_data": {
+      "title": "Soil Moisture 0-10CM Prelim Data Monthly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m3/m3",
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2026-10-01",
+        "granule_end": "2026-10-31"
+      },
+      "end": {
+        "granule_start": "2026-10-01",
+        "granule_end": "2026-10-31"
+      }
+    },
+    "soilmoisture-0-10cm-prelim_global_month_pctm": {
+      "title": "Global Monthly PRELIM Soil Moisture 0-10CM % Anomaly (PCTM)",
+      "dataType": "PCTM",
+      "published": true,
+      "units": "%",
+      "region": "global",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2026-10-01",
+        "granule_end": "2026-10-31"
+      },
+      "end": {
+        "granule_start": "2026-10-01",
+        "granule_end": "2026-10-31"
+      }
+    }
+  },
+  "SWE": {
+    "fldas-swe-2001-2021_asia_day_mean": {
+      "title": "FLDAS NoahMP SWE-2001-2021 Mean Daily",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": "mm",
+      "region": "asia",
+      "period": "day",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-01-01",
+        "granule_end": "2021-01-01"
+      },
+      "end": {
+        "granule_start": "2001-12-31",
+        "granule_end": "2021-12-31"
+      }
+    },
+    "fldas-swe-2001-2022_asia_day_mean": {
+      "title": "Asia Daily FLDAS NoahMP SWE 2001-2021 Mean",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": "mm",
+      "region": "asia",
+      "period": "day",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-01-01",
+        "granule_end": "2022-01-01"
+      },
+      "end": {
+        "granule_start": "2001-12-31",
+        "granule_end": "2022-12-31"
+      }
+    },
+    "fldas-swe_asia_day_anom": {
+      "title": "FLDAS NoahMP SWE Anomaly Daily",
+      "dataType": "ANOM",
+      "published": true,
+      "units": "mm",
+      "region": "asia",
+      "period": "day",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-10-01",
+        "granule_end": "2000-10-01"
+      },
+      "end": {
+        "granule_start": "2026-11-22",
+        "granule_end": "2026-11-22"
+      }
+    },
+    "fldas-swe_asia_day_data": {
+      "title": "FLDAS NoahMP SWE Data Daily",
+      "dataType": "DATA",
+      "published": true,
+      "units": "mm",
+      "region": "asia",
+      "period": "day",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-10-01",
+        "granule_end": "2000-10-01"
+      },
+      "end": {
+        "granule_start": "2026-11-22",
+        "granule_end": "2026-11-22"
+      }
+    },
+    "swe-2002-2016_asia_day_mean": {
+      "title": "SWE 2002-2016 Mean Daily",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": "mm",
+      "region": "asia",
+      "period": "day",
+      "continuous": false,
+      "start": {
+        "granule_start": "2002-01-01",
+        "granule_end": "2016-01-01"
+      },
+      "end": {
+        "granule_start": "2002-12-31",
+        "granule_end": "2016-12-31"
+      }
+    },
+    "swe_asia_day_anom": {
+      "title": "SWE Anomaly Daily",
+      "dataType": "ANOM",
+      "published": true,
+      "units": "mm",
+      "region": "asia",
+      "period": "day",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-10-02",
+        "granule_end": "2000-10-02"
+      },
+      "end": {
+        "granule_start": "2023-02-20",
+        "granule_end": "2023-02-20"
+      }
+    },
+    "swe_asia_day_data": {
+      "title": "SWE Data Daily",
+      "dataType": "DATA",
+      "published": true,
+      "units": "mm",
+      "region": "asia",
+      "period": "day",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-10-02",
+        "granule_end": "2000-10-02"
+      },
+      "end": {
+        "granule_start": "2023-02-20",
+        "granule_end": "2023-02-20"
+      }
+    }
+  },
+  "FractionalImperviousSurface": {
+    "Fractional-Impervious-Surface_conus_year_data": {
+      "title": "Fractional-Impervious-Surface",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "conus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "Fractional-Impervious-Surface-Native_conus_year_data": {
+      "title": "Fractional-Impervious-Surface-Native",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "conus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    }
+  },
+  "ImperviousDescriptor": {
+    "Impervious-Descriptor_conus_year_data": {
+      "title": "Impervious-Descriptor",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "conus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "Impervious-Descriptor-Native_conus_year_data": {
+      "title": "Impervious-Descriptor-Native",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "conus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    }
+  },
+  "KBDI": {
+    "kbdi_conus_daily_data": {
+      "title": "Landfire Daily KBDI",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "conus",
+      "period": "day",
+      "continuous": false,
+      "start": {
+        "granule_start": "2026-10-29",
+        "granule_end": "2026-10-29"
+      },
+      "end": {
+        "granule_start": "2026-10-31",
+        "granule_end": "2026-10-31"
+      }
+    }
+  },
+  "LandCoverChange": {
+    "Land-Cover-Change_conus_year_data": {
+      "title": "Land-Cover-Change",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "conus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "Land-Cover-Change-Native_conus_year_data": {
+      "title": "Land-Cover-Change-Native",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "conus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    }
+  },
+  "LandCoverConfidence": {
+    "Land-Cover-Confidence_conus_year_data": {
+      "title": "Land Cover Confidence",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "conus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "Land-Cover-Confidence-Native_conus_year_data": {
+      "title": "Land Cover Confidence-Native",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "conus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    }
+  },
+  "LandCover": {
+    "Land-Cover_conus_year_data": {
+      "title": "Land-Cover",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "conus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "Land-Cover-Native_conus_year_data": {
+      "title": "Land-Cover-Native",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "conus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    }
+  },
+  "LWRSI": {
+    "lwrsi-1982-2021_africa_dekad_median": {
+      "title": "Africa Dekadal L-WRSI 1982-2021 median",
+      "dataType": "MEDIAN_DATA",
+      "published": true,
+      "units": null,
+      "region": "africa",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "1982-01-01",
+        "granule_end": "2021-01-10"
+      },
+      "end": {
+        "granule_start": "1982-12-21",
+        "granule_end": "2021-12-31"
+      }
+    },
+    "lwrsi-1982-2021_asia_dekad_median": {
+      "title": "Asia Dekadal L-WRSI 1982-2021 median",
+      "dataType": "MEDIAN_DATA",
+      "published": true,
+      "units": null,
+      "region": "asia",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "1982-01-01",
+        "granule_end": "2021-01-10"
+      },
+      "end": {
+        "granule_start": "1982-12-21",
+        "granule_end": "2021-12-31"
+      }
+    },
+    "lwrsi_africa_dekad_data": {
+      "title": "Africa Dekadal L-WRSI data",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "africa",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "1982-01-01",
+        "granule_end": "1982-01-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "lwrsi_africa_dekad_pctm": {
+      "title": "Africa Dekadal L-WRSI % Anomaly",
+      "dataType": "PCTM",
+      "published": true,
+      "units": "%",
+      "region": "africa",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "1982-01-01",
+        "granule_end": "1982-01-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "lwrsi_asia_dekad_data": {
+      "title": "Asia Dekadal L-WRSI data",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "asia",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "1982-01-01",
+        "granule_end": "1982-01-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "lwrsi_asia_dekad_pctm": {
+      "title": "Asia Dekadal L-WRSI % Anomaly",
+      "dataType": "PCTM",
+      "published": true,
+      "units": "%",
+      "region": "asia",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "1982-01-01",
+        "granule_end": "1982-01-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    }
+  },
+  "NDVIGreenness": {
+    "ndvi-greenness_conus_week_data": {
+      "title": "Weekly NDVI Greenness data",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "firedanger_week",
+      "continuous": true,
+      "start": {
+        "granule_start": "2017-01-02",
+        "granule_end": "2017-01-08"
+      },
+      "end": {
+        "granule_start": "2026-11-16",
+        "granule_end": "2026-11-22"
+      }
+    }
+  },
+  "TreeCanopyCover": {
+    "NLCD-Tree-Canopy_alaska_year_data": {
+      "title": "Tree-Canopy-Cover-Alaska",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "alaska",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "NLCD-Tree-Canopy_conus_year_data": {
+      "title": "Tree-Canopy-Cover",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "conus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "NLCD-Tree-Canopy_hawaii_year_data": {
+      "title": "Tree-Canopy-Cover-Hawaii",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "hawaii",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "NLCD-Tree-Canopy-Native_alaska_year_data": {
+      "title": "Tree-Canopy-Cover-Native-Alaska",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "alaska",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "NLCD-Tree-Canopy-Native_conus_year_data": {
+      "title": "Tree-Canopy-Cover-Native",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "conus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "NLCD-Tree-Canopy-Native_hawaii_year_data": {
+      "title": "Tree-Canopy-Cover-Native-Hawaii",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "hawaii",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "NLCD-Tree-Canopy-Native_prusvi_year_data": {
+      "title": "Tree-Canopy-Cover-Native-Prusvi",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "prusvi",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "NLCD-Tree-Canopy_prusvi_year_data": {
+      "title": "Tree-Canopy-Cover-Prusvi",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "prusvi",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    }
+  },
+  "MaxConsecutiveDryDaysPast30Days": {
+    "precip-cdd-30_conus_day_data": {
+      "title": "Precip CDD 30 Data Daily",
+      "dataType": "DATA",
+      "published": true,
+      "units": "Nr. days",
+      "region": "conus",
+      "period": "day",
+      "continuous": false,
+      "start": {
+        "granule_start": "2026-11-22",
+        "granule_end": "2026-11-22"
+      },
+      "end": {
+        "granule_start": "2026-11-22",
+        "granule_end": "2026-11-22"
+      }
+    }
+  },
+  "MaxConsecutiveDryDaysPast7Days": {
+    "precip-cdd-7_conus_day_data": {
+      "title": "Precip CDD 7 Data Daily",
+      "dataType": "DATA",
+      "published": true,
+      "units": "Nr. Days",
+      "region": "conus",
+      "period": "day",
+      "continuous": false,
+      "start": {
+        "granule_start": "2026-11-22",
+        "granule_end": "2026-11-22"
+      },
+      "end": {
+        "granule_start": "2026-11-22",
+        "granule_end": "2026-11-22"
+      }
+    }
+  },
+  "DaysSincePrecipitation": {
+    "precip-dsr_conus_day_data": {
+      "title": "Precip DSR Data Daily",
+      "dataType": "DATA",
+      "published": true,
+      "units": "Nr. Days",
+      "region": "conus",
+      "period": "day",
+      "continuous": false,
+      "start": {
+        "granule_start": "2026-11-22",
+        "granule_end": "2026-11-22"
+      },
+      "end": {
+        "granule_start": "2026-11-22",
+        "granule_end": "2026-11-22"
+      }
+    }
+  },
+  "DaysWithPrecipitationPast30Days": {
+    "precip-rd-30_conus_day_data": {
+      "title": "Precip RD 30 Data Daily",
+      "dataType": "DATA",
+      "published": true,
+      "units": "Nr. Days",
+      "region": "conus",
+      "period": "day",
+      "continuous": false,
+      "start": {
+        "granule_start": "2026-11-22",
+        "granule_end": "2026-11-22"
+      },
+      "end": {
+        "granule_start": "2026-11-22",
+        "granule_end": "2026-11-22"
+      }
+    }
+  },
+  "DaysWithPrecipitationPast7Days": {
+    "precip-rd-7_conus_day_data": {
+      "title": "Precip RD 7 Data Daily",
+      "dataType": "DATA",
+      "published": true,
+      "units": "Nr. Days",
+      "region": "conus",
+      "period": "day",
+      "continuous": false,
+      "start": {
+        "granule_start": "2026-11-22",
+        "granule_end": "2026-11-22"
+      },
+      "end": {
+        "granule_start": "2026-11-22",
+        "granule_end": "2026-11-22"
+      }
+    }
+  },
+  "30DayTotalPrecipitation": {
+    "precip-tp-30_conus_day_data": {
+      "title": "Precip TP 30 Data Daily",
+      "dataType": "DATA",
+      "published": true,
+      "units": "in",
+      "region": "conus",
+      "period": "day",
+      "continuous": false,
+      "start": {
+        "granule_start": "2026-11-22",
+        "granule_end": "2026-11-22"
+      },
+      "end": {
+        "granule_start": "2026-11-22",
+        "granule_end": "2026-11-22"
+      }
+    }
+  },
+  "7DayTotalPrecipitation": {
+    "precip-tp-7_conus_day_data": {
+      "title": "Precip TP 7 Data Daily",
+      "dataType": "DATA",
+      "published": true,
+      "units": "in",
+      "region": "conus",
+      "period": "day",
+      "continuous": false,
+      "start": {
+        "granule_start": "2026-11-22",
+        "granule_end": "2026-11-22"
+      },
+      "end": {
+        "granule_start": "2026-11-22",
+        "granule_end": "2026-11-22"
+      }
+    }
+  },
+  "QuickDRI": {
+    "quickdri_conus_week_data": {
+      "title": "QUICKDRI Data Weekly",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "firedanger_week",
+      "continuous": true,
+      "start": {
+        "granule_start": "2016-12-26",
+        "granule_end": "2017-01-01"
+      },
+      "end": {
+        "granule_start": "2026-11-16",
+        "granule_end": "2026-11-22"
+      }
+    }
+  },
+  "RFE2": {
+    "rfe2-2000-2018_africa_2month_mean": {
+      "title": "RFE2 2000-2018 Mean 2-Monthly",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": "mm",
+      "region": "africa",
+      "period": "2month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-01-01",
+        "granule_end": "2025-01-31"
+      },
+      "end": {
+        "granule_start": "2000-12-01",
+        "granule_end": "2026-10-31"
+      }
+    },
+    "rfe2-2000-2018_africa_3month_mean": {
+      "title": "RFE2 2000-2018 Mean 3-Monthly",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": "mm",
+      "region": "africa",
+      "period": "3month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-01-01",
+        "granule_end": "2024-02-28"
+      },
+      "end": {
+        "granule_start": "2000-12-01",
+        "granule_end": "2026-10-31"
+      }
+    },
+    "rfe2-2000-2018_africa_dekad_mean": {
+      "title": "RFE2 2000-2018 Mean Dekadal",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": "mm",
+      "region": "africa",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-01-01",
+        "granule_end": "2025-04-10"
+      },
+      "end": {
+        "granule_start": "2000-12-21",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "rfe2-2000-2018_africa_month_mean": {
+      "title": "RFE2 2000-2018 Mean Monthly",
+      "dataType": "MEAN_DATA",
+      "published": true,
+      "units": "mm",
+      "region": "africa",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-01-01",
+        "granule_end": "2025-04-30"
+      },
+      "end": {
+        "granule_start": "2000-12-01",
+        "granule_end": "2026-10-31"
+      }
+    },
+    "rfe2_africa_2month_anom": {
+      "title": "RFE2 Anomaly 2-Monthly",
+      "dataType": "ANOM",
+      "published": true,
+      "units": "mm",
+      "region": "africa",
+      "period": "2month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-03-01",
+        "granule_end": "2000-04-30"
+      },
+      "end": {
+        "granule_start": "2026-09-01",
+        "granule_end": "2026-10-31"
+      }
+    },
+    "rfe2_africa_2month_data": {
+      "title": "RFE2 Data 2-Monthly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "mm",
+      "region": "africa",
+      "period": "2month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-03-01",
+        "granule_end": "2000-04-30"
+      },
+      "end": {
+        "granule_start": "2026-09-01",
+        "granule_end": "2026-10-31"
+      }
+    },
+    "rfe2_africa_2month_zscore": {
+      "title": "RFE2 Z-Score 2-Monthly",
+      "dataType": "ZSCORE",
+      "published": true,
+      "units": "mm",
+      "region": "africa",
+      "period": "2month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-03-01",
+        "granule_end": "2000-04-30"
+      },
+      "end": {
+        "granule_start": "2026-09-01",
+        "granule_end": "2026-10-31"
+      }
+    },
+    "rfe2_africa_3month_anom": {
+      "title": "RFE2 Anomaly 3-Monthly",
+      "dataType": "ANOM",
+      "published": true,
+      "units": "mm",
+      "region": "africa",
+      "period": "3month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-03-01",
+        "granule_end": "2000-05-31"
+      },
+      "end": {
+        "granule_start": "2026-08-01",
+        "granule_end": "2026-10-31"
+      }
+    },
+    "rfe2_africa_3month_data": {
+      "title": "RFE2 Data 3-Monthly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "mm",
+      "region": "africa",
+      "period": "3month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-03-01",
+        "granule_end": "2000-05-31"
+      },
+      "end": {
+        "granule_start": "2026-08-01",
+        "granule_end": "2026-10-31"
+      }
+    },
+    "rfe2_africa_3month_zscore": {
+      "title": "RFE2 Z-Score 3-Monthly",
+      "dataType": "ZSCORE",
+      "published": true,
+      "units": "mm",
+      "region": "africa",
+      "period": "3month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-03-01",
+        "granule_end": "2000-05-31"
+      },
+      "end": {
+        "granule_start": "2026-08-01",
+        "granule_end": "2026-10-31"
+      }
+    },
+    "rfe2_africa_dekad_anom": {
+      "title": "RFE2 Anomaly Dekadal",
+      "dataType": "ANOM",
+      "published": true,
+      "units": "mm",
+      "region": "africa",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-03-01",
+        "granule_end": "2000-03-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "rfe2_africa_dekad_data": {
+      "title": "RFE2 Data Dekadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": "mm",
+      "region": "africa",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-03-01",
+        "granule_end": "2000-03-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "rfe2_africa_dekad_zscore": {
+      "title": "RFE2 Z-Score Dekadal",
+      "dataType": "ZSCORE",
+      "published": true,
+      "units": null,
+      "region": "africa",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-03-01",
+        "granule_end": "2000-03-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "rfe2_africa_month_anom": {
+      "title": "RFE2 Anomaly Monthly",
+      "dataType": "ANOM",
+      "published": true,
+      "units": "mm",
+      "region": "africa",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-03-01",
+        "granule_end": "2000-03-31"
+      },
+      "end": {
+        "granule_start": "2026-10-01",
+        "granule_end": "2026-10-31"
+      }
+    },
+    "rfe2_africa_month_data": {
+      "title": "RFE2 Data Monthly",
+      "dataType": "DATA",
+      "published": true,
+      "units": "mm",
+      "region": "africa",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-03-01",
+        "granule_end": "2000-03-31"
+      },
+      "end": {
+        "granule_start": "2026-10-01",
+        "granule_end": "2026-10-31"
+      }
+    },
+    "rfe2_africa_month_zscore": {
+      "title": "RFE2 Z-Score Monthly",
+      "dataType": "ZSCORE",
+      "published": true,
+      "units": null,
+      "region": "africa",
+      "period": "month",
+      "continuous": false,
+      "start": {
+        "granule_start": "2000-03-01",
+        "granule_end": "2000-03-31"
+      },
+      "end": {
+        "granule_start": "2026-10-01",
+        "granule_end": "2026-10-31"
+      }
+    }
+  },
+  "RG": {
+    "rg_conus_week_data": {
+      "title": "Weekly Relative Greenness (RG) data",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "firedanger_week",
+      "continuous": true,
+      "start": {
+        "granule_start": "2017-01-02",
+        "granule_end": "2017-01-08"
+      },
+      "end": {
+        "granule_start": "2026-11-16",
+        "granule_end": "2026-11-22"
+      }
+    }
+  },
+  "SpectralChangeDayofYear": {
+    "Spectral-Change-Day-of-Year_conus_year_data": {
+      "title": "Spectral-Change-Day-of-Year",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "conus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    },
+    "Spectral-Change-Day-of-Year-Native_conus_year_data": {
+      "title": "Spectral-Change-Day-of-Year-Native",
+      "dataType": "DATA",
+      "published": true,
+      "units": "m",
+      "region": "conus",
+      "period": "year",
+      "continuous": false,
+      "start": {
+        "granule_start": "1985-01-01",
+        "granule_end": "1985-12-31"
+      },
+      "end": {
+        "granule_start": "2025-01-01",
+        "granule_end": "2025-12-31"
+      }
+    }
+  },
+  "VegDRI": {
+    "vegdri_conus_week_data": {
+      "title": "VEGDRI Data Weekly",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "firedanger_week",
+      "continuous": true,
+      "start": {
+        "granule_start": "2009-04-20",
+        "granule_end": "2009-04-26"
+      },
+      "end": {
+        "granule_start": "2026-11-16",
+        "granule_end": "2026-11-22"
+      }
+    }
+  },
+  "WFPI": {
+    "wfpi-forecast-1_conus_day_data": {
+      "title": "WFPI Forecast Day 1",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "day",
+      "continuous": true,
+      "start": {
+        "granule_start": "2008-08-01",
+        "granule_end": "2008-08-01"
+      },
+      "end": {
+        "granule_start": "2026-11-24",
+        "granule_end": "2026-11-24"
+      }
+    },
+    "wfpi-forecast-2_conus_day_data": {
+      "title": "WFPI Forecast Day 2",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "day",
+      "continuous": true,
+      "start": {
+        "granule_start": "2008-08-02",
+        "granule_end": "2008-08-02"
+      },
+      "end": {
+        "granule_start": "2026-11-25",
+        "granule_end": "2026-11-25"
+      }
+    },
+    "wfpi-forecast-3_conus_day_data": {
+      "title": "WFPI Forecast Day 3",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "day",
+      "continuous": true,
+      "start": {
+        "granule_start": "2008-08-03",
+        "granule_end": "2008-08-03"
+      },
+      "end": {
+        "granule_start": "2026-11-26",
+        "granule_end": "2026-11-26"
+      }
+    },
+    "wfpi-forecast-4_conus_day_data": {
+      "title": "WFPI Forecast Day 4",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "day",
+      "continuous": true,
+      "start": {
+        "granule_start": "2014-01-04",
+        "granule_end": "2014-01-04"
+      },
+      "end": {
+        "granule_start": "2026-11-27",
+        "granule_end": "2026-11-27"
+      }
+    },
+    "wfpi-forecast-5_conus_day_data": {
+      "title": "WFPI Forecast Day 5",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "day",
+      "continuous": true,
+      "start": {
+        "granule_start": "2014-01-05",
+        "granule_end": "2014-01-05"
+      },
+      "end": {
+        "granule_start": "2026-11-28",
+        "granule_end": "2026-11-28"
+      }
+    },
+    "wfpi-forecast-6_conus_day_data": {
+      "title": "WFPI Forecast Day 6",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "day",
+      "continuous": true,
+      "start": {
+        "granule_start": "2015-01-06",
+        "granule_end": "2015-01-06"
+      },
+      "end": {
+        "granule_start": "2026-11-29",
+        "granule_end": "2026-11-29"
+      }
+    },
+    "wfpi-forecast-7_conus_day_data": {
+      "title": "WFPI Forecast Day 7",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "day",
+      "continuous": true,
+      "start": {
+        "granule_start": "2015-01-07",
+        "granule_end": "2015-01-07"
+      },
+      "end": {
+        "granule_start": "2026-11-30",
+        "granule_end": "2026-11-30"
+      }
+    }
+  },
+  "WFSP": {
+    "wfsp-forecast-1_conus_day_data": {
+      "title": "WFSP Forecast Day 1",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "day",
+      "continuous": true,
+      "start": {
+        "granule_start": "2008-08-01",
+        "granule_end": "2008-08-01"
+      },
+      "end": {
+        "granule_start": "2026-11-24",
+        "granule_end": "2026-11-24"
+      }
+    },
+    "wfsp-forecast-2_conus_day_data": {
+      "title": "WFSP Forecast Day 2",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "day",
+      "continuous": true,
+      "start": {
+        "granule_start": "2008-08-02",
+        "granule_end": "2008-08-02"
+      },
+      "end": {
+        "granule_start": "2026-11-25",
+        "granule_end": "2026-11-25"
+      }
+    },
+    "wfsp-forecast-3_conus_day_data": {
+      "title": "WFSP Forecast Day 3",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "day",
+      "continuous": true,
+      "start": {
+        "granule_start": "2008-08-03",
+        "granule_end": "2008-08-03"
+      },
+      "end": {
+        "granule_start": "2026-11-26",
+        "granule_end": "2026-11-26"
+      }
+    },
+    "wfsp-forecast-4_conus_day_data": {
+      "title": "WFSP Forecast Day 4",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "day",
+      "continuous": true,
+      "start": {
+        "granule_start": "2014-01-04",
+        "granule_end": "2014-01-04"
+      },
+      "end": {
+        "granule_start": "2026-11-27",
+        "granule_end": "2026-11-27"
+      }
+    },
+    "wfsp-forecast-5_conus_day_data": {
+      "title": "WFSP Forecast Day 5",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "day",
+      "continuous": true,
+      "start": {
+        "granule_start": "2014-01-05",
+        "granule_end": "2014-01-05"
+      },
+      "end": {
+        "granule_start": "2026-11-28",
+        "granule_end": "2026-11-28"
+      }
+    },
+    "wfsp-forecast-6_conus_day_data": {
+      "title": "WFSP Forecast Day 6",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "day",
+      "continuous": true,
+      "start": {
+        "granule_start": "2015-01-06",
+        "granule_end": "2015-01-06"
+      },
+      "end": {
+        "granule_start": "2026-11-29",
+        "granule_end": "2026-11-29"
+      }
+    },
+    "wfsp-forecast-7_conus_day_data": {
+      "title": "WFSP Forecast Day 7",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "day",
+      "continuous": true,
+      "start": {
+        "granule_start": "2015-01-07",
+        "granule_end": "2015-01-07"
+      },
+      "end": {
+        "granule_start": "2026-11-30",
+        "granule_end": "2026-11-30"
+      }
+    }
+  },
+  "WLFP": {
+    "wlfp-forecast-1_conus_day_data": {
+      "title": "WLFP Forecast Day 1",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "day",
+      "continuous": true,
+      "start": {
+        "granule_start": "2008-08-01",
+        "granule_end": "2008-08-01"
+      },
+      "end": {
+        "granule_start": "2026-11-24",
+        "granule_end": "2026-11-24"
+      }
+    },
+    "wlfp-forecast-2_conus_day_data": {
+      "title": "WLFP Forecast Day 2",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "day",
+      "continuous": true,
+      "start": {
+        "granule_start": "2008-08-02",
+        "granule_end": "2008-08-02"
+      },
+      "end": {
+        "granule_start": "2026-11-25",
+        "granule_end": "2026-11-25"
+      }
+    },
+    "wlfp-forecast-3_conus_day_data": {
+      "title": "WLFP Forecast Day 3",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "day",
+      "continuous": true,
+      "start": {
+        "granule_start": "2008-08-03",
+        "granule_end": "2008-08-03"
+      },
+      "end": {
+        "granule_start": "2026-11-26",
+        "granule_end": "2026-11-26"
+      }
+    },
+    "wlfp-forecast-4_conus_day_data": {
+      "title": "WLFP Forecast Day 4",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "day",
+      "continuous": true,
+      "start": {
+        "granule_start": "2014-01-04",
+        "granule_end": "2014-01-04"
+      },
+      "end": {
+        "granule_start": "2026-11-27",
+        "granule_end": "2026-11-27"
+      }
+    },
+    "wlfp-forecast-5_conus_day_data": {
+      "title": "WLFP Forecast Day 5",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "day",
+      "continuous": true,
+      "start": {
+        "granule_start": "2014-01-05",
+        "granule_end": "2014-01-05"
+      },
+      "end": {
+        "granule_start": "2026-11-28",
+        "granule_end": "2026-11-28"
+      }
+    },
+    "wlfp-forecast-6_conus_day_data": {
+      "title": "WLFP Forecast Day 6",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "day",
+      "continuous": true,
+      "start": {
+        "granule_start": "2015-01-06",
+        "granule_end": "2015-01-06"
+      },
+      "end": {
+        "granule_start": "2026-11-29",
+        "granule_end": "2026-11-29"
+      }
+    },
+    "wlfp-forecast-7_conus_day_data": {
+      "title": "WLFP Forecast Day 7",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "conus",
+      "period": "day",
+      "continuous": true,
+      "start": {
+        "granule_start": "2015-01-07",
+        "granule_end": "2015-01-07"
+      },
+      "end": {
+        "granule_start": "2026-11-30",
+        "granule_end": "2026-11-30"
+      }
+    }
+  },
+  "WRSI": {
+    "wrsi-cena1-corn-aprsep_centralamerica_pentad_data": {
+      "title": "WRSI CENA1 Corn AprSep Data Pentadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "centralamerica",
+      "period": "pentad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2002-04-06",
+        "granule_end": "2002-04-10"
+      },
+      "end": {
+        "granule_start": "2023-09-26",
+        "granule_end": "2023-09-30"
+      }
+    },
+    "wrsi-cena1-corn-aprsep_centralamerica_pentad_pctm": {
+      "title": "WRSI CENA1 Corn AprSep Pctm Pentadal",
+      "dataType": "PCTM",
+      "published": true,
+      "units": null,
+      "region": "centralamerica",
+      "period": "pentad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2002-04-06",
+        "granule_end": "2002-04-10"
+      },
+      "end": {
+        "granule_start": "2023-09-26",
+        "granule_end": "2023-09-30"
+      }
+    },
+    "wrsi-cena2-corn-augdec_centralamerica_pentad_data": {
+      "title": "WRSI CENA2 Corn AugDec Data Pentadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "centralamerica",
+      "period": "pentad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2002-07-26",
+        "granule_end": "2002-07-31"
+      },
+      "end": {
+        "granule_start": "2023-12-26",
+        "granule_end": "2023-12-31"
+      }
+    },
+    "wrsi-cena2-corn-augdec_centralamerica_pentad_pctm": {
+      "title": "WRSI CENA2 Corn AugDec Pctm Pentadal",
+      "dataType": "PCTM",
+      "published": true,
+      "units": null,
+      "region": "centralamerica",
+      "period": "pentad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2002-07-26",
+        "granule_end": "2002-07-31"
+      },
+      "end": {
+        "granule_start": "2023-12-26",
+        "granule_end": "2023-12-31"
+      }
+    },
+    "wrsi-chirps-etos-cena1-corn-aprsep_centralamerica_dekad_data": {
+      "title": "WRSI CHIRPS ETOS CENA1 Corn AprSep Data Dekadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "centralamerica",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-04-01",
+        "granule_end": "2001-04-10"
+      },
+      "end": {
+        "granule_start": "2026-09-21",
+        "granule_end": "2026-09-30"
+      }
+    },
+    "wrsi-chirps-etos-cena1-corn-aprsep_centralamerica_dekad_pctm": {
+      "title": "WRSI CHIRPS ETOS CENA1 Corn AprSep Pctm Dekadal",
+      "dataType": "PCTM",
+      "published": true,
+      "units": null,
+      "region": "centralamerica",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-04-01",
+        "granule_end": "2001-04-10"
+      },
+      "end": {
+        "granule_start": "2026-09-21",
+        "granule_end": "2026-09-30"
+      }
+    },
+    "wrsi-chirps-etos-cena2-corn-augdec_centralamerica_dekad_data": {
+      "title": "WRSI CHIRPS ETOS CENA2 Corn AugDec Data Dekadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "centralamerica",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-08-01",
+        "granule_end": "2001-08-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "wrsi-chirps-etos-cena2-corn-augdec_centralamerica_dekad_pctm": {
+      "title": "WRSI CHIRPS ETOS CENA2 Corn AugDec Pctm Dekadal",
+      "dataType": "PCTM",
+      "published": true,
+      "units": null,
+      "region": "centralamerica",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-08-01",
+        "granule_end": "2001-08-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "wrsi-chirps-etos-east1-range-octjan_africa-east_dekad_data": {
+      "title": "WRSI CHIRPS ETOS EAST1 Range OctJan Data Dekadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "africa-east",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-10-01",
+        "granule_end": "2001-10-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "wrsi-chirps-etos-east1-range-octjan_africa-east_dekad_pctm": {
+      "title": "WRSI CHIRPS ETOS EAST1 Range OctJan Pctm Dekadal",
+      "dataType": "PCTM",
+      "published": true,
+      "units": null,
+      "region": "africa-east",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-10-01",
+        "granule_end": "2001-10-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "wrsi-chirps-etos-east2-range-marjul_africa-east_dekad_data": {
+      "title": "WRSI CHIRPS ETOS EAST2 Range MarJul Data Dekadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "africa-east",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-03-01",
+        "granule_end": "2001-03-10"
+      },
+      "end": {
+        "granule_start": "2026-07-21",
+        "granule_end": "2026-07-31"
+      }
+    },
+    "wrsi-chirps-etos-east2-range-marjul_africa-east_dekad_pctm": {
+      "title": "WRSI CHIRPS ETOS EAST2 Range MarJul Pctm Dekadal",
+      "dataType": "PCTM",
+      "published": true,
+      "units": null,
+      "region": "africa-east",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-03-01",
+        "granule_end": "2001-03-10"
+      },
+      "end": {
+        "granule_start": "2026-07-21",
+        "granule_end": "2026-07-31"
+      }
+    },
+    "wrsi-chirps-etos-easte-maize-marnov_africa-east_dekad_data": {
+      "title": "WRSI CHIRPS ETOS EASTE Maize MarNov Data Dekadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "africa-east",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-03-01",
+        "granule_end": "2001-03-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "wrsi-chirps-etos-easte-maize-marnov_africa-east_dekad_pctm": {
+      "title": "WRSI CHIRPS ETOS EASTE Maize MarNov Pctm Dekadal",
+      "dataType": "PCTM",
+      "published": true,
+      "units": null,
+      "region": "africa-east",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-03-01",
+        "granule_end": "2001-03-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "wrsi-chirps-etos-eastk-belg-marsep_africa-east_dekad_data": {
+      "title": "WRSI CHIRPS ETOS EASTK Belg MarSep Data Dekadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "africa-east",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-03-01",
+        "granule_end": "2001-03-10"
+      },
+      "end": {
+        "granule_start": "2026-09-21",
+        "granule_end": "2026-09-30"
+      }
+    },
+    "wrsi-chirps-etos-eastk-belg-marsep_africa-east_dekad_pctm": {
+      "title": "WRSI CHIRPS ETOS EASTK Belg MarSep Pctm Dekadal",
+      "dataType": "PCTM",
+      "published": true,
+      "units": null,
+      "region": "africa-east",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-03-01",
+        "granule_end": "2001-03-10"
+      },
+      "end": {
+        "granule_start": "2026-09-21",
+        "granule_end": "2026-09-30"
+      }
+    },
+    "wrsi-chirps-etos-eastl-grain-aprnov_africa-east_dekad_data": {
+      "title": "WRSI CHIRPS ETOS EASTL Grain AprNov Data Dekadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "africa-east",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-04-01",
+        "granule_end": "2001-04-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "wrsi-chirps-etos-eastl-grain-aprnov_africa-east_dekad_pctm": {
+      "title": "WRSI CHIRPS ETOS EASTL Grain AprNov Pctm Dekadal",
+      "dataType": "PCTM",
+      "published": true,
+      "units": null,
+      "region": "africa-east",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-04-01",
+        "granule_end": "2001-04-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "wrsi-chirps-etos-eastt-maize-octfeb_africa-east_dekad_data": {
+      "title": "WRSI CHIRPS ETOS EASTT Maize OctFeb Data Dekadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "africa-east",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-10-01",
+        "granule_end": "2001-10-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "wrsi-chirps-etos-eastt-maize-octfeb_africa-east_dekad_pctm": {
+      "title": "WRSI CHIRPS ETOS EASTT Maize OctFeb Pctm Dekadal",
+      "dataType": "PCTM",
+      "published": true,
+      "units": null,
+      "region": "africa-east",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-10-01",
+        "granule_end": "2001-10-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "wrsi-chirps-etos-hsp1-corn-aprsep_hispaniola_dekad_data": {
+      "title": "WRSI CHIRPS ETOS HSP1 Corn AprSep Data Dekadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "hispaniola",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-04-01",
+        "granule_end": "2001-04-10"
+      },
+      "end": {
+        "granule_start": "2026-09-21",
+        "granule_end": "2026-09-30"
+      }
+    },
+    "wrsi-chirps-etos-hsp1-corn-aprsep_hispaniola_dekad_pctm": {
+      "title": "WRSI CHIRPS ETOS HSP1 Corn AprSep Pctm Dekadal",
+      "dataType": "PCTM",
+      "published": true,
+      "units": null,
+      "region": "hispaniola",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-04-01",
+        "granule_end": "2001-04-10"
+      },
+      "end": {
+        "granule_start": "2026-09-21",
+        "granule_end": "2026-09-30"
+      }
+    },
+    "wrsi-chirps-etos-hsp2-corn-augdec_hispaniola_dekad_data": {
+      "title": "WRSI CHIRPS ETOS HSP2 Corn AugDec Data Dekadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "hispaniola",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-08-01",
+        "granule_end": "2001-08-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "wrsi-chirps-etos-hsp2-corn-augdec_hispaniola_dekad_pctm": {
+      "title": "WRSI CHIRPS ETOS HSP2 Corn AugDec Pctm Dekadal",
+      "dataType": "PCTM",
+      "published": true,
+      "units": null,
+      "region": "hispaniola",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-08-01",
+        "granule_end": "2001-08-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "wrsi-chirps-etos-south-maize-octmay_africa-south_dekad_data": {
+      "title": "WRSI CHIRPS ETOS Maize OctMay Data Dekadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "africa-south",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-10-01",
+        "granule_end": "2001-10-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "wrsi-chirps-etos-south-maize-octmay_africa-south_dekad_pctm": {
+      "title": "WRSI CHIRPS ETOS Maize OctMay Pctm Dekadal",
+      "dataType": "PCTM",
+      "published": true,
+      "units": null,
+      "region": "africa-south",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-10-01",
+        "granule_end": "2001-10-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "wrsi-chirps-etos-west1-range-maynov_africa-west_dekad_data": {
+      "title": "WRSI CHIRPS ETOS WEST1 Range MayNov Data Dekadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "africa-west",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-05-01",
+        "granule_end": "2001-05-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "wrsi-chirps-etos-west1-range-maynov_africa-west_dekad_pctm": {
+      "title": "WRSI CHIRPS ETOS WEST1 Range MayNov Pctm Dekadal",
+      "dataType": "PCTM",
+      "published": true,
+      "units": null,
+      "region": "africa-west",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-05-01",
+        "granule_end": "2001-05-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "wrsi-chirps-etos-west-millet-maynov_africa-west_dekad_data": {
+      "title": "WRSI CHIRPS ETOS Millet MayNov Data Dekadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "africa-west",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-05-01",
+        "granule_end": "2001-05-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "wrsi-chirps-etos-west-millet-maynov_africa-west_dekad_pctm": {
+      "title": "WRSI CHIRPS ETOS Millet MayNov Pctm Dekadal",
+      "dataType": "PCTM",
+      "published": true,
+      "units": null,
+      "region": "africa-west",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-05-01",
+        "granule_end": "2001-05-10"
+      },
+      "end": {
+        "granule_start": "2026-11-11",
+        "granule_end": "2026-11-20"
+      }
+    },
+    "wrsi-east1-range-octjan_africa-east_dekad_data": {
+      "title": "WRSI EAST1 Range OctJan Data Dekadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "africa-east",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2002-10-01",
+        "granule_end": "2002-10-10"
+      },
+      "end": {
+        "granule_start": "2024-01-21",
+        "granule_end": "2024-01-31"
+      }
+    },
+    "wrsi-east1-range-octjan_africa-east_dekad_pctm": {
+      "title": "WRSI EAST1 Range OctJan Pctm Dekadal",
+      "dataType": "PCTM",
+      "published": true,
+      "units": null,
+      "region": "africa-east",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2002-10-01",
+        "granule_end": "2002-10-10"
+      },
+      "end": {
+        "granule_start": "2024-01-21",
+        "granule_end": "2024-01-31"
+      }
+    },
+    "wrsi-east2-range-marjul_africa-east_dekad_data": {
+      "title": "WRSI EAST2 Range MarJul Data Dekadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "africa-east",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2002-03-01",
+        "granule_end": "2002-03-10"
+      },
+      "end": {
+        "granule_start": "2023-07-21",
+        "granule_end": "2023-07-31"
+      }
+    },
+    "wrsi-east2-range-marjul_africa-east_dekad_pctm": {
+      "title": "WRSI EAST2 Range MarJul Pctm Dekadal",
+      "dataType": "PCTM",
+      "published": true,
+      "units": null,
+      "region": "africa-east",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2002-03-01",
+        "granule_end": "2002-03-10"
+      },
+      "end": {
+        "granule_start": "2023-07-21",
+        "granule_end": "2023-07-31"
+      }
+    },
+    "wrsi-easte-maize-marnov_africa-east_dekad_data": {
+      "title": "WRSI EASTE Maize MarNov Data Dekadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "africa-east",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2016-03-01",
+        "granule_end": "2016-03-10"
+      },
+      "end": {
+        "granule_start": "2023-11-21",
+        "granule_end": "2023-11-30"
+      }
+    },
+    "wrsi-easte-maize-marnov_africa-east_dekad_pctm": {
+      "title": "WRSI EASTE Maize MarNov Pctm Dekadal",
+      "dataType": "PCTM",
+      "published": true,
+      "units": null,
+      "region": "africa-east",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2016-03-01",
+        "granule_end": "2016-03-10"
+      },
+      "end": {
+        "granule_start": "2023-11-21",
+        "granule_end": "2023-11-30"
+      }
+    },
+    "wrsi-eastk-belg-marsep_africa-east_dekad_data": {
+      "title": "WRSI EASTK Belg MarSep Data Dekadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "africa-east",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2016-03-01",
+        "granule_end": "2016-03-10"
+      },
+      "end": {
+        "granule_start": "2023-09-21",
+        "granule_end": "2023-09-30"
+      }
+    },
+    "wrsi-eastk-belg-marsep_africa-east_dekad_pctm": {
+      "title": "WRSI EASTK Belg MarSep Pctm Dekadal",
+      "dataType": "PCTM",
+      "published": true,
+      "units": null,
+      "region": "africa-east",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2016-03-01",
+        "granule_end": "2016-03-10"
+      },
+      "end": {
+        "granule_start": "2023-09-21",
+        "granule_end": "2023-09-30"
+      }
+    },
+    "wrsi-eastl-grain-aprnov_africa-east_dekad_data": {
+      "title": "WRSI EASTL Grain AprNov Data Dekadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "africa-east",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2016-04-01",
+        "granule_end": "2016-04-10"
+      },
+      "end": {
+        "granule_start": "2023-11-21",
+        "granule_end": "2023-11-30"
+      }
+    },
+    "wrsi-eastl-grain-aprnov_africa-east_dekad_pctm": {
+      "title": "WRSI EASTL Grain AprNov Pctm Dekadal",
+      "dataType": "PCTM",
+      "published": true,
+      "units": null,
+      "region": "africa-east",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2016-04-01",
+        "granule_end": "2016-04-10"
+      },
+      "end": {
+        "granule_start": "2023-11-21",
+        "granule_end": "2023-11-30"
+      }
+    },
+    "wrsi-eastt-maize-octfeb_africa-east_dekad_data": {
+      "title": "WRSI EASTT Maize OctFeb Data Dekadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "africa-east",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2015-01-01",
+        "granule_end": "2015-01-10"
+      },
+      "end": {
+        "granule_start": "2024-02-21",
+        "granule_end": "2024-02-29"
+      }
+    },
+    "wrsi-eastt-maize-octfeb_africa-east_dekad_pctm": {
+      "title": "WRSI EASTT Maize OctFeb Pctm Dekadal",
+      "dataType": "PCTM",
+      "published": true,
+      "units": null,
+      "region": "africa-east",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2015-01-01",
+        "granule_end": "2015-01-10"
+      },
+      "end": {
+        "granule_start": "2024-02-21",
+        "granule_end": "2024-02-29"
+      }
+    },
+    "wrsi-haiti1-corn-aprsep_haiti_pentad_data": {
+      "title": "WRSI HAITI1 Corn AprSep Data Pentadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "haiti",
+      "period": "pentad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-04-06",
+        "granule_end": "2001-04-10"
+      },
+      "end": {
+        "granule_start": "2023-09-26",
+        "granule_end": "2023-09-30"
+      }
+    },
+    "wrsi-haiti1-corn-aprsep_haiti_pentad_pctm": {
+      "title": "WRSI HAITI1 Corn AprSep Pctm Pentadal",
+      "dataType": "PCTM",
+      "published": true,
+      "units": null,
+      "region": "haiti",
+      "period": "pentad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-04-06",
+        "granule_end": "2001-04-10"
+      },
+      "end": {
+        "granule_start": "2023-09-26",
+        "granule_end": "2023-09-30"
+      }
+    },
+    "wrsi-haiti2-corn-augdec_haiti_pentad_data": {
+      "title": "WRSI HAITI2 Corn AugDec Data Pentadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "haiti",
+      "period": "pentad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-07-26",
+        "granule_end": "2001-07-31"
+      },
+      "end": {
+        "granule_start": "2023-12-26",
+        "granule_end": "2023-12-31"
+      }
+    },
+    "wrsi-haiti2-corn-augdec_haiti_pentad_pctm": {
+      "title": "WRSI HAITI2 Corn AugDec Pctm Pentadal",
+      "dataType": "PCTM",
+      "published": true,
+      "units": null,
+      "region": "haiti",
+      "period": "pentad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2001-07-26",
+        "granule_end": "2001-07-31"
+      },
+      "end": {
+        "granule_start": "2023-12-26",
+        "granule_end": "2023-12-31"
+      }
+    },
+    "wrsi-south-maize-octmay_africa-south_dekad_data": {
+      "title": "WRSI Maize OctMay Data Dekadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "africa-south",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2015-12-01",
+        "granule_end": "2015-12-10"
+      },
+      "end": {
+        "granule_start": "2024-05-21",
+        "granule_end": "2024-05-31"
+      }
+    },
+    "wrsi-south-maize-octmay_africa-south_dekad_pctm": {
+      "title": "WRSI Maize OctMay Pctm Dekadal",
+      "dataType": "PCTM",
+      "published": true,
+      "units": null,
+      "region": "africa-south",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2015-12-01",
+        "granule_end": "2015-12-10"
+      },
+      "end": {
+        "granule_start": "2024-05-21",
+        "granule_end": "2024-05-31"
+      }
+    },
+    "wrsi-west1-range-maynov_africa-west_dekad_data": {
+      "title": "WRSI WEST1 Range MayNov Data Dekadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "africa-west",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2002-05-01",
+        "granule_end": "2002-05-10"
+      },
+      "end": {
+        "granule_start": "2023-11-21",
+        "granule_end": "2023-11-30"
+      }
+    },
+    "wrsi-west1-range-maynov_africa-west_dekad_pctm": {
+      "title": "WRSI WEST1 Range MayNov Pctm Dekadal",
+      "dataType": "PCTM",
+      "published": true,
+      "units": null,
+      "region": "africa-west",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2002-05-01",
+        "granule_end": "2002-05-10"
+      },
+      "end": {
+        "granule_start": "2023-11-21",
+        "granule_end": "2023-11-30"
+      }
+    },
+    "wrsi-west-millet-maynov_africa-west_dekad_data": {
+      "title": "WRSI Millet MayNov Data Dekadal",
+      "dataType": "DATA",
+      "published": true,
+      "units": null,
+      "region": "africa-west",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2016-05-01",
+        "granule_end": "2016-05-10"
+      },
+      "end": {
+        "granule_start": "2023-11-21",
+        "granule_end": "2023-11-30"
+      }
+    },
+    "wrsi-west-millet-maynov_africa-west_dekad_pctm": {
+      "title": "WRSI Millet MayNov Pctm Dekadal",
+      "dataType": "PCTM",
+      "published": true,
+      "units": null,
+      "region": "africa-west",
+      "period": "dekad",
+      "continuous": false,
+      "start": {
+        "granule_start": "2016-05-01",
+        "granule_end": "2016-05-10"
+      },
+      "end": {
+        "granule_start": "2023-11-21",
+        "granule_end": "2023-11-30"
+      }
+    }
+  }
+}

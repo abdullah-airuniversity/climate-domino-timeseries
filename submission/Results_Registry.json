@@ -1,0 +1,2848 @@
+{
+  "schema_version": 1,
+  "stage_fingerprints": {
+    "s04_eda": "801dfc1d4cfeedd127695bb34519da5a797bc77927d77fd8778625317adcd4aa",
+    "s05_stationarity_lag_granger": "b181cc2ac855110f8ca45e29be9fe5efb84c6bc726bf09c68203a2d09b7b3d3f",
+    "s06_var_irf": "9385ca3055e51ad82bd003c6a4ffa509a3cd90d9a828c196f3b2efe4f8ee92a7",
+    "s07_pakistan_modules": "adb1ce99eac8cbb7444ebe2e6bbca93e538cd8cd2a004f44aa203aa1e1e01480",
+    "s08_global_module": "4f90176e51ae2201d0809f92960451233492b198cd00491afd78f22379b509e4",
+    "s09_forecasting": "19c36cb4800453fd3a6753314e7cdc6fabcfa6bd1a694f07d67fcdedcfe897af",
+    "s10_lunar": "1f04d5b8bee29de7edbeb48e98414b36969d9ce4e94f02f10b4f2dc482f2940e",
+    "s11_story_assets": "51160b21a37d62f957fcfdb43d9f960606f8bf057e152991ad488598578ef6e0"
+  },
+  "results": {
+    "T-EDA-01": {
+      "id": "T-EDA-01",
+      "kind": "table",
+      "payload": "results/tables/eda_summary_statistics.csv",
+      "stage": "s04_eda",
+      "params": {
+        "description": "Descriptive statistics by frequency; annual crop values grouped by area, crop, and element."
+      },
+      "n": 43,
+      "period": {
+        "start": "1961",
+        "end": "2026-10-01"
+      }
+    },
+    "T-EDA-02": {
+      "id": "T-EDA-02",
+      "kind": "table",
+      "payload": "results/tables/rainfall_monthly_profile.csv",
+      "stage": "s04_eda",
+      "params": {
+        "description": "Regional calendar-month rainfall summaries."
+      },
+      "n": 96,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-08-01"
+      }
+    },
+    "T-EDA-03": {
+      "id": "T-EDA-03",
+      "kind": "table",
+      "payload": "results/tables/enso_seasonal_composites.csv",
+      "stage": "s04_eda",
+      "params": {
+        "description": "Descriptive seasonal rainfall anomaly composites by preceding-season RONI phase."
+      },
+      "n": 48,
+      "period": {
+        "start": "1981",
+        "end": "2026"
+      }
+    },
+    "T-EDA-04": {
+      "id": "T-EDA-04",
+      "kind": "table",
+      "payload": "results/tables/monthly_correlations.csv",
+      "stage": "s04_eda",
+      "params": {
+        "description": "Pairwise-complete monthly Pearson correlation matrix; descriptive only."
+      },
+      "n": 11,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "T-EDA-05": {
+      "id": "T-EDA-05",
+      "kind": "table",
+      "payload": "results/tables/stl_decompositions.csv",
+      "stage": "s04_eda",
+      "params": {
+        "description": "STL components for configured monthly series."
+      },
+      "n": 756,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "F-EDA-01": {
+      "id": "F-EDA-01",
+      "kind": "figure",
+      "payload": "results/figures/F-EDA-01.png",
+      "stage": "s04_eda",
+      "params": {
+        "series": "roni",
+        "source_note": "NOAA CPC RONI, ONI; HadSST4 Ni\u00f1o 3.4",
+        "takeaway": "RONI spans 1981-01 to 2026-09; shading distinguishes positive and negative monthly departures.",
+        "dpi": 300
+      },
+      "n": 549,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-09-01"
+      }
+    },
+    "F-EDA-02": {
+      "id": "F-EDA-02",
+      "kind": "figure",
+      "payload": "results/figures/F-EDA-02.png",
+      "stage": "s04_eda",
+      "params": {
+        "regions": [
+          "Pakistan",
+          "Punjab",
+          "Sindh",
+          "Balochistan",
+          "Khyber_Pakhtunkhwa",
+          "Gilgit_Baltistan",
+          "Azad_Kashmir",
+          "Islamabad"
+        ],
+        "source_note": "DWD GPCC Precipitation Analysis Monthly v2025, 0.5-degree grid; monthly values end 2026-08",
+        "takeaway": "In the GPCC sample, Pakistan's highest calendar-month mean rainfall is in Jul.",
+        "dpi": 300
+      },
+      "n": 96,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-08-01"
+      }
+    },
+    "F-EDA-03": {
+      "id": "F-EDA-03",
+      "kind": "figure",
+      "payload": "results/figures/F-EDA-03.png",
+      "stage": "s04_eda",
+      "params": {
+        "variable": "spi_3",
+        "source_note": "DWD GPCC Precipitation Analysis Monthly v2025, 0.5-degree grid; monthly values end 2026-08",
+        "takeaway": "The national SPI-3 series contains 88 observed months at or below -1; colors show regional timing.",
+        "dpi": 300
+      },
+      "n": 4384,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-08-01"
+      }
+    },
+    "F-EDA-04": {
+      "id": "F-EDA-04",
+      "kind": "figure",
+      "payload": "results/figures/F-EDA-04.png",
+      "stage": "s04_eda",
+      "params": {
+        "season_definitions": {
+          "Kharif": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "Rabi": [
+            12,
+            1,
+            2,
+            3
+          ]
+        },
+        "source_note": "DWD GPCC Precipitation Analysis Monthly v2025, 0.5-degree grid; monthly values end 2026-08; NOAA CPC RONI, ONI; HadSST4 Ni\u00f1o 3.4",
+        "takeaway": "Largest absolute composite is Rabi/La_Nina (-25.4 mm; n=11 seasons).",
+        "dpi": 300
+      },
+      "n": 48,
+      "period": {
+        "start": "1981",
+        "end": "2026"
+      }
+    },
+    "F-EDA-05": {
+      "id": "F-EDA-05",
+      "kind": "figure",
+      "payload": "results/figures/F-EDA-05.png",
+      "stage": "s04_eda",
+      "params": {
+        "series": "food_cpi_yoy_pct",
+        "source_note": "World Bank monthly inflation database through 2025-03; PBS Monthly Reviews from 2025-04 through 2026-10",
+        "takeaway": "The spliced food-CPI YoY series covers 2009-07\u20132026-10; source transition is documented in the panel; dotted lines mark 2010, 2022, and 2025 flood years.",
+        "dpi": 300
+      },
+      "n": 208,
+      "period": {
+        "start": "2009-07-01",
+        "end": "2026-10-01"
+      }
+    },
+    "F-EDA-06": {
+      "id": "F-EDA-06",
+      "kind": "figure",
+      "payload": "results/figures/F-EDA-06.png",
+      "stage": "s04_eda",
+      "params": {
+        "base_period": [
+          "2010-01",
+          "2010-12"
+        ],
+        "source_note": "World Bank Commodity Markets Pink Sheet",
+        "takeaway": "Indices use each commodity's mean price in 2010-01\u20132010-12; brent_oil_usd_bbl has the highest latest index among plotted series.",
+        "dpi": 300
+      },
+      "n": 550,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "F-EDA-07": {
+      "id": "F-EDA-07",
+      "kind": "figure",
+      "payload": "results/figures/F-EDA-07.png",
+      "stage": "s04_eda",
+      "params": {
+        "country": "Pakistan",
+        "element": "Yield",
+        "source_note": "FAOSTAT Crops and livestock products, annual",
+        "takeaway": "Annual crop series span 1961\u20132024; anomalies use the strictly trailing five-year yield baseline.",
+        "dpi": 300
+      },
+      "n": 768,
+      "period": {
+        "start": "1961",
+        "end": "2024"
+      }
+    },
+    "F-EDA-08": {
+      "id": "F-EDA-08",
+      "kind": "figure",
+      "payload": "results/figures/F-EDA-08.png",
+      "stage": "s04_eda",
+      "params": {
+        "variables": [
+          "roni",
+          "oni",
+          "nino34",
+          "rainfall_mm",
+          "spi_3",
+          "food_cpi_yoy_pct",
+          "pkr_per_usd_yoy_pct",
+          "policy_rate_pct",
+          "wheat_yoy_pct",
+          "rice_yoy_pct",
+          "brent_oil_yoy_pct"
+        ],
+        "source_note": "Sources: NOAA CPC RONI, ONI; HadSST4 Ni\u00f1o 3.4; DWD GPCC Precipitation Analysis Monthly v2025, 0.5-degree grid; monthly values end 2026-08; World Bank monthly inflation database through 2025-03; PBS Monthly Reviews from 2025-04 through 2026-10; World Bank Commodity Markets Pink Sheet; FAOSTAT Crops and livestock products, annual; State Bank of Pakistan policy target-rate series",
+        "takeaway": "Largest absolute pairwise correlation is oni vs nino34 (r=0.99); this is descriptive, not causal evidence.",
+        "dpi": 300
+      },
+      "n": 136,
+      "period": {
+        "start": "2015-05-01",
+        "end": "2026-08-01"
+      }
+    },
+    "F-EDA-09": {
+      "id": "F-EDA-09",
+      "kind": "figure",
+      "payload": "results/figures/F-EDA-09.png",
+      "stage": "s04_eda",
+      "params": {
+        "series": "food_cpi_yoy_pct",
+        "period": 12,
+        "source_note": "World Bank monthly inflation database through 2025-03; PBS Monthly Reviews from 2025-04 through 2026-10",
+        "takeaway": "STL separates trend, repeating 12-month seasonality, and remainder over 2009-07\u20132026-10; components are descriptive.",
+        "dpi": 300
+      },
+      "n": 208,
+      "period": {
+        "start": "2009-07-01",
+        "end": "2026-10-01"
+      }
+    },
+    "F-EDA-10": {
+      "id": "F-EDA-10",
+      "kind": "figure",
+      "payload": "results/figures/F-EDA-10.png",
+      "stage": "s04_eda",
+      "params": {
+        "series": "rainfall_mm",
+        "period": 12,
+        "source_note": "DWD GPCC Precipitation Analysis Monthly v2025, 0.5-degree grid; monthly values end 2026-08",
+        "takeaway": "STL separates trend, repeating 12-month seasonality, and remainder over 1981-01\u20132026-08; components are descriptive.",
+        "dpi": 300
+      },
+      "n": 548,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-08-01"
+      }
+    },
+    "T-EDA-06": {
+      "id": "T-EDA-06",
+      "kind": "table",
+      "payload": "results/tables/eda_extreme_observations.csv",
+      "stage": "s04_eda",
+      "params": {
+        "description": "Unmodified monthly/annual extrema with source-context review notes."
+      },
+      "n": 36,
+      "period": {
+        "start": "1961",
+        "end": "2026-10-01"
+      }
+    },
+    "T-ST-01": {
+      "id": "T-ST-01",
+      "kind": "table",
+      "payload": "results/tables/stationarity_diagnostics.csv",
+      "stage": "s05_stationarity_lag_granger",
+      "params": {
+        "description": "ADF and KPSS unit-root/stationarity diagnostics for monthly variables; disagreements are explicit and determine the conservative first-difference primary transform.",
+        "fdr_q": 0.05
+      },
+      "n": 10,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "T-LAG-01": {
+      "id": "T-LAG-01",
+      "kind": "table",
+      "payload": "results/tables/cross_correlation_lags.csv",
+      "stage": "s05_stationarity_lag_granger",
+      "params": {
+        "description": "Prewhitened cross-correlations at lags 0-24 months; approximate Student-t p-values receive Benjamini-Hochberg adjustment within each 25-lag link family. Confidence bands are approximate.",
+        "fdr_q": 0.05
+      },
+      "n": 125,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "T-LAG-02": {
+      "id": "T-LAG-02",
+      "kind": "table",
+      "payload": "results/tables/cross_correlation_placebos.csv",
+      "stage": "s05_stationarity_lag_granger",
+      "params": {
+        "description": "Descriptive circular-shift placebo peaks at predeclared 12, 24, and 36 month shifts; these rows are diagnostics, not inferential p-values.",
+        "fdr_q": 0.05
+      },
+      "n": 15,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "T-GR-01": {
+      "id": "T-GR-01",
+      "kind": "table",
+      "payload": "results/tables/granger_tests.csv",
+      "stage": "s05_stationarity_lag_granger",
+      "params": {
+        "description": "Bivariate Granger predictive-precedence tests on transformed stationary series; AIC lag is primary, BIC is sensitivity, and both five-link p-value families receive BH adjustment. This is not causal identification.",
+        "fdr_q": 0.05
+      },
+      "n": 5,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "T-LAG-03": {
+      "id": "T-LAG-03",
+      "kind": "table",
+      "payload": "results/tables/cross_correlation_peak_summary.csv",
+      "stage": "s05_stationarity_lag_granger",
+      "params": {
+        "description": "Largest absolute prewhitened cross-correlation selected over lags 0-24 for each link, with approximate confidence band and within-link BH-adjusted p-value.",
+        "fdr_q": 0.05
+      },
+      "n": 5,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "T-VAR-01": {
+      "id": "T-VAR-01",
+      "kind": "table",
+      "payload": "results/tables/pakistan_var_coefficients.csv",
+      "stage": "s06_var_irf",
+      "params": {
+        "description": "Pakistan VAR estimation artifact; dynamic associations are model-based and not causal identification.",
+        "sample_start": "2015-06-01",
+        "sample_end": "2026-08-01",
+        "aic_lag": 6,
+        "bic_lag": 1,
+        "variables": [
+          "roni",
+          "rain_anom_mm",
+          "food_cpi_yoy_pct",
+          "headline_cpi_yoy_pct",
+          "policy_rate_pct",
+          "pkr_per_usd_yoy_pct",
+          "brent_oil_yoy_pct"
+        ],
+        "bootstrap_method": "circular moving-block residual bootstrap; block=12 months; unstable draws excluded=1"
+      },
+      "n": 301,
+      "period": {
+        "start": "2015-06-01",
+        "end": "2026-08-01"
+      }
+    },
+    "T-VAR-02": {
+      "id": "T-VAR-02",
+      "kind": "table",
+      "payload": "results/tables/pakistan_var_diagnostics.csv",
+      "stage": "s06_var_irf",
+      "params": {
+        "description": "Pakistan VAR estimation artifact; dynamic associations are model-based and not causal identification.",
+        "sample_start": "2015-06-01",
+        "sample_end": "2026-08-01",
+        "aic_lag": 6,
+        "bic_lag": 1,
+        "variables": [
+          "roni",
+          "rain_anom_mm",
+          "food_cpi_yoy_pct",
+          "headline_cpi_yoy_pct",
+          "policy_rate_pct",
+          "pkr_per_usd_yoy_pct",
+          "brent_oil_yoy_pct"
+        ],
+        "bootstrap_method": "circular moving-block residual bootstrap; block=12 months; unstable draws excluded=1"
+      },
+      "n": 3,
+      "period": {
+        "start": "2015-06-01",
+        "end": "2026-08-01"
+      }
+    },
+    "T-VAR-03": {
+      "id": "T-VAR-03",
+      "kind": "table",
+      "payload": "results/tables/pakistan_var_lag_selection.csv",
+      "stage": "s06_var_irf",
+      "params": {
+        "description": "Pakistan VAR estimation artifact; dynamic associations are model-based and not causal identification.",
+        "sample_start": "2015-06-01",
+        "sample_end": "2026-08-01",
+        "aic_lag": 6,
+        "bic_lag": 1,
+        "variables": [
+          "roni",
+          "rain_anom_mm",
+          "food_cpi_yoy_pct",
+          "headline_cpi_yoy_pct",
+          "policy_rate_pct",
+          "pkr_per_usd_yoy_pct",
+          "brent_oil_yoy_pct"
+        ],
+        "bootstrap_method": "circular moving-block residual bootstrap; block=12 months; unstable draws excluded=1"
+      },
+      "n": 56,
+      "period": {
+        "start": "2015-06-01",
+        "end": "2026-08-01"
+      }
+    },
+    "T-VAR-04": {
+      "id": "T-VAR-04",
+      "kind": "table",
+      "payload": "results/tables/pakistan_headline_cpi_provenance.csv",
+      "stage": "s06_var_irf",
+      "params": {
+        "description": "Pakistan VAR estimation artifact; dynamic associations are model-based and not causal identification.",
+        "sample_start": "2015-06-01",
+        "sample_end": "2026-08-01",
+        "aic_lag": 6,
+        "bic_lag": 1,
+        "variables": [
+          "roni",
+          "rain_anom_mm",
+          "food_cpi_yoy_pct",
+          "headline_cpi_yoy_pct",
+          "policy_rate_pct",
+          "pkr_per_usd_yoy_pct",
+          "brent_oil_yoy_pct"
+        ],
+        "bootstrap_method": "circular moving-block residual bootstrap; block=12 months; unstable draws excluded=1"
+      },
+      "n": 1,
+      "period": {
+        "start": "2015-06-01",
+        "end": "2026-08-01"
+      }
+    },
+    "T-IRF-01": {
+      "id": "T-IRF-01",
+      "kind": "table",
+      "payload": "results/tables/pakistan_orthogonalized_irf.csv",
+      "stage": "s06_var_irf",
+      "params": {
+        "description": "Pakistan VAR estimation artifact; dynamic associations are model-based and not causal identification.",
+        "sample_start": "2015-06-01",
+        "sample_end": "2026-08-01",
+        "aic_lag": 6,
+        "bic_lag": 1,
+        "variables": [
+          "roni",
+          "rain_anom_mm",
+          "food_cpi_yoy_pct",
+          "headline_cpi_yoy_pct",
+          "policy_rate_pct",
+          "pkr_per_usd_yoy_pct",
+          "brent_oil_yoy_pct"
+        ],
+        "bootstrap_method": "circular moving-block residual bootstrap; block=12 months; unstable draws excluded=1"
+      },
+      "n": 637,
+      "period": {
+        "start": "2015-06-01",
+        "end": "2026-08-01"
+      }
+    },
+    "T-IRF-02": {
+      "id": "T-IRF-02",
+      "kind": "table",
+      "payload": "results/tables/pakistan_generalized_irf.csv",
+      "stage": "s06_var_irf",
+      "params": {
+        "description": "Pakistan VAR estimation artifact; dynamic associations are model-based and not causal identification.",
+        "sample_start": "2015-06-01",
+        "sample_end": "2026-08-01",
+        "aic_lag": 6,
+        "bic_lag": 1,
+        "variables": [
+          "roni",
+          "rain_anom_mm",
+          "food_cpi_yoy_pct",
+          "headline_cpi_yoy_pct",
+          "policy_rate_pct",
+          "pkr_per_usd_yoy_pct",
+          "brent_oil_yoy_pct"
+        ],
+        "bootstrap_method": "circular moving-block residual bootstrap; block=12 months; unstable draws excluded=1"
+      },
+      "n": 637,
+      "period": {
+        "start": "2015-06-01",
+        "end": "2026-08-01"
+      }
+    },
+    "T-IRF-03": {
+      "id": "T-IRF-03",
+      "kind": "table",
+      "payload": "results/tables/pakistan_irf_ordering_sensitivity.csv",
+      "stage": "s06_var_irf",
+      "params": {
+        "description": "Pakistan VAR estimation artifact; dynamic associations are model-based and not causal identification.",
+        "sample_start": "2015-06-01",
+        "sample_end": "2026-08-01",
+        "aic_lag": 6,
+        "bic_lag": 1,
+        "variables": [
+          "roni",
+          "rain_anom_mm",
+          "food_cpi_yoy_pct",
+          "headline_cpi_yoy_pct",
+          "policy_rate_pct",
+          "pkr_per_usd_yoy_pct",
+          "brent_oil_yoy_pct"
+        ],
+        "bootstrap_method": "circular moving-block residual bootstrap; block=12 months; unstable draws excluded=1"
+      },
+      "n": 48,
+      "period": {
+        "start": "2015-06-01",
+        "end": "2026-08-01"
+      }
+    },
+    "T-FEVD-01": {
+      "id": "T-FEVD-01",
+      "kind": "table",
+      "payload": "results/tables/pakistan_fevd.csv",
+      "stage": "s06_var_irf",
+      "params": {
+        "description": "Pakistan VAR estimation artifact; dynamic associations are model-based and not causal identification.",
+        "sample_start": "2015-06-01",
+        "sample_end": "2026-08-01",
+        "aic_lag": 6,
+        "bic_lag": 1,
+        "variables": [
+          "roni",
+          "rain_anom_mm",
+          "food_cpi_yoy_pct",
+          "headline_cpi_yoy_pct",
+          "policy_rate_pct",
+          "pkr_per_usd_yoy_pct",
+          "brent_oil_yoy_pct"
+        ],
+        "bootstrap_method": "circular moving-block residual bootstrap; block=12 months; unstable draws excluded=1"
+      },
+      "n": 588,
+      "period": {
+        "start": "2015-06-01",
+        "end": "2026-08-01"
+      }
+    },
+    "T-VAR-05": {
+      "id": "T-VAR-05",
+      "kind": "table",
+      "payload": "results/tables/pakistan_var_model_matrix.csv",
+      "stage": "s06_var_irf",
+      "params": {
+        "description": "Pakistan VAR estimation artifact; dynamic associations are model-based and not causal identification.",
+        "sample_start": "2015-06-01",
+        "sample_end": "2026-08-01",
+        "aic_lag": 6,
+        "bic_lag": 1,
+        "variables": [
+          "roni",
+          "rain_anom_mm",
+          "food_cpi_yoy_pct",
+          "headline_cpi_yoy_pct",
+          "policy_rate_pct",
+          "pkr_per_usd_yoy_pct",
+          "brent_oil_yoy_pct"
+        ],
+        "bootstrap_method": "circular moving-block residual bootstrap; block=12 months; unstable draws excluded=1"
+      },
+      "n": 135,
+      "period": {
+        "start": "2015-06-01",
+        "end": "2026-08-01"
+      }
+    },
+    "F-IRF-01": {
+      "id": "F-IRF-01",
+      "kind": "figure",
+      "payload": "results/figures/F-IRF-01.png",
+      "stage": "s06_var_irf",
+      "params": {
+        "source_note": "NOAA CPC, GPCC v2025, World Bank, PBS, SBP",
+        "takeaway": "Displayed 95% moving-block bootstrap intervals for RONI responses of rainfall, food CPI, headline CPI, and policy rates include zero at all horizons.",
+        "dpi": 300,
+        "method": "orthogonalized",
+        "bootstrap_replications": 249
+      },
+      "n": 637,
+      "period": {
+        "start": "2015-06-01",
+        "end": "2026-08-01"
+      }
+    },
+    "F-IRF-02": {
+      "id": "F-IRF-02",
+      "kind": "figure",
+      "payload": "results/figures/F-IRF-02.png",
+      "stage": "s06_var_irf",
+      "params": {
+        "source_note": "NOAA CPC, GPCC v2025, World Bank, PBS, SBP",
+        "takeaway": "Displayed 95% moving-block bootstrap intervals for RONI responses of rainfall, food CPI, headline CPI, and policy rates include zero at all horizons.",
+        "dpi": 300,
+        "method": "generalized",
+        "bootstrap_replications": 249
+      },
+      "n": 637,
+      "period": {
+        "start": "2015-06-01",
+        "end": "2026-08-01"
+      }
+    },
+    "S-VAR-01": {
+      "id": "S-VAR-01",
+      "kind": "scalar",
+      "payload": "results/models/pakistan_var_aic.pkl",
+      "stage": "s06_var_irf",
+      "params": {
+        "model": "statsmodels VAR",
+        "lag_selection_primary": "AIC",
+        "lag_aic": 6,
+        "lag_bic_sensitivity": 1,
+        "random_seed": 473,
+        "bootstrap_replications": 249,
+        "unstable_bootstrap_draws_excluded": 1
+      },
+      "n": 135,
+      "period": {
+        "start": "2015-06-01",
+        "end": "2026-08-01"
+      }
+    },
+    "T-VAR-06": {
+      "id": "T-VAR-06",
+      "kind": "table",
+      "payload": "results/tables/pakistan_var_equation_residual_diagnostics.csv",
+      "stage": "s06_var_irf",
+      "params": {
+        "description": "Pakistan VAR estimation artifact; dynamic associations are model-based and not causal identification.",
+        "sample_start": "2015-06-01",
+        "sample_end": "2026-08-01",
+        "aic_lag": 6,
+        "bic_lag": 1,
+        "variables": [
+          "roni",
+          "rain_anom_mm",
+          "food_cpi_yoy_pct",
+          "headline_cpi_yoy_pct",
+          "policy_rate_pct",
+          "pkr_per_usd_yoy_pct",
+          "brent_oil_yoy_pct"
+        ],
+        "bootstrap_method": "circular moving-block residual bootstrap; block=12 months; unstable draws excluded=1"
+      },
+      "n": 19,
+      "period": {
+        "start": "2015-06-01",
+        "end": "2026-08-01"
+      }
+    },
+    "T-PAK-01": {
+      "id": "T-PAK-01",
+      "kind": "table",
+      "payload": "results/tables/pakistan_seasonal_rainfall_panel.csv",
+      "stage": "s07_pakistan_modules",
+      "params": {
+        "description": "Pakistan Phase 7 analysis; association and seasonal-naive benchmark only.",
+        "source_note": "DWD GPCC v2025; NOAA CPC RONI; FAOSTAT; PBS and World Bank CPI",
+        "fdr_q": 0.05
+      },
+      "n": 720,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "T-PAK-02": {
+      "id": "T-PAK-02",
+      "kind": "table",
+      "payload": "results/tables/pakistan_h1_seasonal_enso_slopes.csv",
+      "stage": "s07_pakistan_modules",
+      "params": {
+        "description": "Pakistan Phase 7 analysis; association and seasonal-naive benchmark only.",
+        "source_note": "DWD GPCC v2025; NOAA CPC RONI; FAOSTAT; PBS and World Bank CPI",
+        "fdr_q": 0.05
+      },
+      "n": 16,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "T-PAK-03": {
+      "id": "T-PAK-03",
+      "kind": "table",
+      "payload": "results/tables/pakistan_h1_season_interactions.csv",
+      "stage": "s07_pakistan_modules",
+      "params": {
+        "description": "Pakistan Phase 7 analysis; association and seasonal-naive benchmark only.",
+        "source_note": "DWD GPCC v2025; NOAA CPC RONI; FAOSTAT; PBS and World Bank CPI",
+        "fdr_q": 0.05
+      },
+      "n": 8,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "T-PAK-04": {
+      "id": "T-PAK-04",
+      "kind": "table",
+      "payload": "results/tables/pakistan_h2_phase_asymmetry.csv",
+      "stage": "s07_pakistan_modules",
+      "params": {
+        "description": "Pakistan Phase 7 analysis; association and seasonal-naive benchmark only.",
+        "source_note": "DWD GPCC v2025; NOAA CPC RONI; FAOSTAT; PBS and World Bank CPI",
+        "fdr_q": 0.05
+      },
+      "n": 16,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "T-PAK-05": {
+      "id": "T-PAK-05",
+      "kind": "table",
+      "payload": "results/tables/pakistan_h3_regional_heterogeneity.csv",
+      "stage": "s07_pakistan_modules",
+      "params": {
+        "description": "Pakistan Phase 7 analysis; association and seasonal-naive benchmark only.",
+        "source_note": "DWD GPCC v2025; NOAA CPC RONI; FAOSTAT; PBS and World Bank CPI",
+        "fdr_q": 0.05
+      },
+      "n": 16,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "T-PAK-06": {
+      "id": "T-PAK-06",
+      "kind": "table",
+      "payload": "results/tables/pakistan_spi3_drought_events.csv",
+      "stage": "s07_pakistan_modules",
+      "params": {
+        "description": "Pakistan Phase 7 analysis; association and seasonal-naive benchmark only.",
+        "source_note": "DWD GPCC v2025; NOAA CPC RONI; FAOSTAT; PBS and World Bank CPI",
+        "fdr_q": 0.05
+      },
+      "n": 351,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "T-PAK-07": {
+      "id": "T-PAK-07",
+      "kind": "table",
+      "payload": "results/tables/pakistan_enso_early_warning_episodes.csv",
+      "stage": "s07_pakistan_modules",
+      "params": {
+        "description": "Pakistan Phase 7 analysis; association and seasonal-naive benchmark only.",
+        "source_note": "DWD GPCC v2025; NOAA CPC RONI; FAOSTAT; PBS and World Bank CPI",
+        "fdr_q": 0.05
+      },
+      "n": 59,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "T-PAK-08": {
+      "id": "T-PAK-08",
+      "kind": "table",
+      "payload": "results/tables/pakistan_enso_early_warning_metrics.csv",
+      "stage": "s07_pakistan_modules",
+      "params": {
+        "description": "Pakistan Phase 7 analysis; association and seasonal-naive benchmark only.",
+        "source_note": "DWD GPCC v2025; NOAA CPC RONI; FAOSTAT; PBS and World Bank CPI",
+        "fdr_q": 0.05
+      },
+      "n": 8,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "T-PAK-09": {
+      "id": "T-PAK-09",
+      "kind": "table",
+      "payload": "results/tables/pakistan_crop_yield_associations.csv",
+      "stage": "s07_pakistan_modules",
+      "params": {
+        "description": "Pakistan Phase 7 analysis; association and seasonal-naive benchmark only.",
+        "source_note": "DWD GPCC v2025; NOAA CPC RONI; FAOSTAT; PBS and World Bank CPI",
+        "fdr_q": 0.05
+      },
+      "n": 18,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "T-PAK-10": {
+      "id": "T-PAK-10",
+      "kind": "table",
+      "payload": "results/tables/pakistan_flood_counterfactual.csv",
+      "stage": "s07_pakistan_modules",
+      "params": {
+        "description": "Pakistan Phase 7 analysis; association and seasonal-naive benchmark only.",
+        "source_note": "DWD GPCC v2025; NOAA CPC RONI; FAOSTAT; PBS and World Bank CPI",
+        "fdr_q": 0.05
+      },
+      "n": 72,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "F-PAK-01": {
+      "id": "F-PAK-01",
+      "kind": "figure",
+      "payload": "results/figures/F-PAK-01.png",
+      "stage": "s07_pakistan_modules",
+      "params": {
+        "source_note": "DWD GPCC v2025 monthly rainfall; NOAA CPC RONI; PBS/World Bank CPI",
+        "takeaway": "Continuous SPI-3 drought episodes use 351 region-event records; the 1998\u20132002 overlap is flagged in the table.",
+        "dpi": 300
+      },
+      "n": null,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "F-PAK-02": {
+      "id": "F-PAK-02",
+      "kind": "figure",
+      "payload": "results/figures/F-PAK-02.png",
+      "stage": "s07_pakistan_modules",
+      "params": {
+        "source_note": "DWD GPCC v2025 monthly rainfall; NOAA CPC RONI; PBS/World Bank CPI",
+        "takeaway": "Exact binomial intervals are wide when episode counts are small; contingency metrics and corrected tests are in the registered table.",
+        "dpi": 300
+      },
+      "n": null,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "F-PAK-03": {
+      "id": "F-PAK-03",
+      "kind": "figure",
+      "payload": "results/figures/F-PAK-03.png",
+      "stage": "s07_pakistan_modules",
+      "params": {
+        "source_note": "DWD GPCC v2025 monthly rainfall; NOAA CPC RONI; PBS/World Bank CPI",
+        "takeaway": "Seasonal-naive lines are descriptive benchmarks; overlapping macro shocks prevent interpreting deviations as flood effects.",
+        "dpi": 300
+      },
+      "n": null,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "S-PAK-01": {
+      "id": "S-PAK-01",
+      "kind": "scalar",
+      "payload": "{'wet_thresholds_mm': {3: 32.33119189629315, 6: 48.254071238520226}}",
+      "stage": "s07_pakistan_modules",
+      "params": {
+        "threshold_basis": "1981-2010 Pakistan rainfall anomaly sums"
+      },
+      "n": 59,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-10-01"
+      }
+    },
+    "T-GLB-01": {
+      "id": "T-GLB-01",
+      "kind": "table",
+      "payload": "results/tables/global_regional_rainfall_monthly.csv",
+      "stage": "s08_global_module",
+      "params": {
+        "source_note": "DWD GPCC Precipitation Analysis Monthly v2025 (0.5\u00b0); NOAA CPC RONI; FAOSTAT; World Bank Pink Sheet",
+        "fdr_q": 0.05,
+        "regional_boxes": {
+          "India": {
+            "bounds": [
+              68,
+              8,
+              89,
+              30
+            ],
+            "seasons": [
+              {
+                "name": "Monsoon",
+                "months": [
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "wraps_year": false
+              }
+            ]
+          },
+          "Australia_East": {
+            "bounds": [
+              140,
+              -39,
+              154,
+              -22
+            ],
+            "seasons": [
+              {
+                "name": "Summer",
+                "months": [
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          },
+          "Southern_Africa": {
+            "bounds": [
+              15,
+              -35,
+              35,
+              -22
+            ],
+            "seasons": [
+              {
+                "name": "Summer",
+                "months": [
+                  11,
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          },
+          "Horn_of_Africa": {
+            "bounds": [
+              38,
+              -5,
+              51,
+              12
+            ],
+            "seasons": [
+              {
+                "name": "Belg",
+                "months": [
+                  3,
+                  4,
+                  5
+                ],
+                "wraps_year": false
+              },
+              {
+                "name": "Deyr",
+                "months": [
+                  10,
+                  11,
+                  12
+                ],
+                "wraps_year": false
+              }
+            ]
+          },
+          "Indonesia": {
+            "bounds": [
+              95,
+              -11,
+              141,
+              6
+            ],
+            "seasons": [
+              {
+                "name": "Wet",
+                "months": [
+                  11,
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          },
+          "Argentina_Pampas": {
+            "bounds": [
+              -65,
+              -40,
+              -57,
+              -28
+            ],
+            "seasons": [
+              {
+                "name": "Summer",
+                "months": [
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          },
+          "US_Corn_Belt": {
+            "bounds": [
+              -104,
+              36,
+              -80,
+              44
+            ],
+            "seasons": [
+              {
+                "name": "Growing",
+                "months": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "wraps_year": false
+              }
+            ]
+          },
+          "Pakistan": {
+            "seasons": [
+              {
+                "name": "Kharif",
+                "months": [
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "wraps_year": false
+              },
+              {
+                "name": "Rabi",
+                "months": [
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          }
+        },
+        "regional_boundary_note": "Pakistan uses the existing national-boundary aggregate; all other regions use approximate analysis boxes, not administrative or crop-area boundaries. GPCC v2025 0.5-degree gauge grid."
+      },
+      "n": 4384,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-08-01"
+      }
+    },
+    "T-GLB-02": {
+      "id": "T-GLB-02",
+      "kind": "table",
+      "payload": "results/tables/global_regional_seasonal_panel.csv",
+      "stage": "s08_global_module",
+      "params": {
+        "source_note": "DWD GPCC Precipitation Analysis Monthly v2025 (0.5\u00b0); NOAA CPC RONI; FAOSTAT; World Bank Pink Sheet",
+        "fdr_q": 0.05,
+        "regional_boxes": {
+          "India": {
+            "bounds": [
+              68,
+              8,
+              89,
+              30
+            ],
+            "seasons": [
+              {
+                "name": "Monsoon",
+                "months": [
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "wraps_year": false
+              }
+            ]
+          },
+          "Australia_East": {
+            "bounds": [
+              140,
+              -39,
+              154,
+              -22
+            ],
+            "seasons": [
+              {
+                "name": "Summer",
+                "months": [
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          },
+          "Southern_Africa": {
+            "bounds": [
+              15,
+              -35,
+              35,
+              -22
+            ],
+            "seasons": [
+              {
+                "name": "Summer",
+                "months": [
+                  11,
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          },
+          "Horn_of_Africa": {
+            "bounds": [
+              38,
+              -5,
+              51,
+              12
+            ],
+            "seasons": [
+              {
+                "name": "Belg",
+                "months": [
+                  3,
+                  4,
+                  5
+                ],
+                "wraps_year": false
+              },
+              {
+                "name": "Deyr",
+                "months": [
+                  10,
+                  11,
+                  12
+                ],
+                "wraps_year": false
+              }
+            ]
+          },
+          "Indonesia": {
+            "bounds": [
+              95,
+              -11,
+              141,
+              6
+            ],
+            "seasons": [
+              {
+                "name": "Wet",
+                "months": [
+                  11,
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          },
+          "Argentina_Pampas": {
+            "bounds": [
+              -65,
+              -40,
+              -57,
+              -28
+            ],
+            "seasons": [
+              {
+                "name": "Summer",
+                "months": [
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          },
+          "US_Corn_Belt": {
+            "bounds": [
+              -104,
+              36,
+              -80,
+              44
+            ],
+            "seasons": [
+              {
+                "name": "Growing",
+                "months": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "wraps_year": false
+              }
+            ]
+          },
+          "Pakistan": {
+            "seasons": [
+              {
+                "name": "Kharif",
+                "months": [
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "wraps_year": false
+              },
+              {
+                "name": "Rabi",
+                "months": [
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          }
+        },
+        "regional_boundary_note": "Pakistan uses the existing national-boundary aggregate; all other regions use approximate analysis boxes, not administrative or crop-area boundaries. GPCC v2025 0.5-degree gauge grid."
+      },
+      "n": 447,
+      "period": {
+        "start": "1981",
+        "end": "2026"
+      }
+    },
+    "T-GLB-03": {
+      "id": "T-GLB-03",
+      "kind": "table",
+      "payload": "results/tables/global_rainfall_phase_omnibus.csv",
+      "stage": "s08_global_module",
+      "params": {
+        "source_note": "DWD GPCC Precipitation Analysis Monthly v2025 (0.5\u00b0); NOAA CPC RONI; FAOSTAT; World Bank Pink Sheet",
+        "fdr_q": 0.05,
+        "regional_boxes": {
+          "India": {
+            "bounds": [
+              68,
+              8,
+              89,
+              30
+            ],
+            "seasons": [
+              {
+                "name": "Monsoon",
+                "months": [
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "wraps_year": false
+              }
+            ]
+          },
+          "Australia_East": {
+            "bounds": [
+              140,
+              -39,
+              154,
+              -22
+            ],
+            "seasons": [
+              {
+                "name": "Summer",
+                "months": [
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          },
+          "Southern_Africa": {
+            "bounds": [
+              15,
+              -35,
+              35,
+              -22
+            ],
+            "seasons": [
+              {
+                "name": "Summer",
+                "months": [
+                  11,
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          },
+          "Horn_of_Africa": {
+            "bounds": [
+              38,
+              -5,
+              51,
+              12
+            ],
+            "seasons": [
+              {
+                "name": "Belg",
+                "months": [
+                  3,
+                  4,
+                  5
+                ],
+                "wraps_year": false
+              },
+              {
+                "name": "Deyr",
+                "months": [
+                  10,
+                  11,
+                  12
+                ],
+                "wraps_year": false
+              }
+            ]
+          },
+          "Indonesia": {
+            "bounds": [
+              95,
+              -11,
+              141,
+              6
+            ],
+            "seasons": [
+              {
+                "name": "Wet",
+                "months": [
+                  11,
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          },
+          "Argentina_Pampas": {
+            "bounds": [
+              -65,
+              -40,
+              -57,
+              -28
+            ],
+            "seasons": [
+              {
+                "name": "Summer",
+                "months": [
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          },
+          "US_Corn_Belt": {
+            "bounds": [
+              -104,
+              36,
+              -80,
+              44
+            ],
+            "seasons": [
+              {
+                "name": "Growing",
+                "months": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "wraps_year": false
+              }
+            ]
+          },
+          "Pakistan": {
+            "seasons": [
+              {
+                "name": "Kharif",
+                "months": [
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "wraps_year": false
+              },
+              {
+                "name": "Rabi",
+                "months": [
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          }
+        },
+        "regional_boundary_note": "Pakistan uses the existing national-boundary aggregate; all other regions use approximate analysis boxes, not administrative or crop-area boundaries. GPCC v2025 0.5-degree gauge grid."
+      },
+      "n": 10,
+      "period": {
+        "start": "1981",
+        "end": "2026"
+      }
+    },
+    "T-GLB-04": {
+      "id": "T-GLB-04",
+      "kind": "table",
+      "payload": "results/tables/global_rainfall_phase_comparisons.csv",
+      "stage": "s08_global_module",
+      "params": {
+        "source_note": "DWD GPCC Precipitation Analysis Monthly v2025 (0.5\u00b0); NOAA CPC RONI; FAOSTAT; World Bank Pink Sheet",
+        "fdr_q": 0.05,
+        "regional_boxes": {
+          "India": {
+            "bounds": [
+              68,
+              8,
+              89,
+              30
+            ],
+            "seasons": [
+              {
+                "name": "Monsoon",
+                "months": [
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "wraps_year": false
+              }
+            ]
+          },
+          "Australia_East": {
+            "bounds": [
+              140,
+              -39,
+              154,
+              -22
+            ],
+            "seasons": [
+              {
+                "name": "Summer",
+                "months": [
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          },
+          "Southern_Africa": {
+            "bounds": [
+              15,
+              -35,
+              35,
+              -22
+            ],
+            "seasons": [
+              {
+                "name": "Summer",
+                "months": [
+                  11,
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          },
+          "Horn_of_Africa": {
+            "bounds": [
+              38,
+              -5,
+              51,
+              12
+            ],
+            "seasons": [
+              {
+                "name": "Belg",
+                "months": [
+                  3,
+                  4,
+                  5
+                ],
+                "wraps_year": false
+              },
+              {
+                "name": "Deyr",
+                "months": [
+                  10,
+                  11,
+                  12
+                ],
+                "wraps_year": false
+              }
+            ]
+          },
+          "Indonesia": {
+            "bounds": [
+              95,
+              -11,
+              141,
+              6
+            ],
+            "seasons": [
+              {
+                "name": "Wet",
+                "months": [
+                  11,
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          },
+          "Argentina_Pampas": {
+            "bounds": [
+              -65,
+              -40,
+              -57,
+              -28
+            ],
+            "seasons": [
+              {
+                "name": "Summer",
+                "months": [
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          },
+          "US_Corn_Belt": {
+            "bounds": [
+              -104,
+              36,
+              -80,
+              44
+            ],
+            "seasons": [
+              {
+                "name": "Growing",
+                "months": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "wraps_year": false
+              }
+            ]
+          },
+          "Pakistan": {
+            "seasons": [
+              {
+                "name": "Kharif",
+                "months": [
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "wraps_year": false
+              },
+              {
+                "name": "Rabi",
+                "months": [
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          }
+        },
+        "regional_boundary_note": "Pakistan uses the existing national-boundary aggregate; all other regions use approximate analysis boxes, not administrative or crop-area boundaries. GPCC v2025 0.5-degree gauge grid."
+      },
+      "n": 20,
+      "period": {
+        "start": "1981",
+        "end": "2026"
+      }
+    },
+    "T-GLB-05": {
+      "id": "T-GLB-05",
+      "kind": "table",
+      "payload": "results/tables/global_crop_yield_associations.csv",
+      "stage": "s08_global_module",
+      "params": {
+        "source_note": "DWD GPCC Precipitation Analysis Monthly v2025 (0.5\u00b0); NOAA CPC RONI; FAOSTAT; World Bank Pink Sheet",
+        "fdr_q": 0.05,
+        "regional_boxes": {
+          "India": {
+            "bounds": [
+              68,
+              8,
+              89,
+              30
+            ],
+            "seasons": [
+              {
+                "name": "Monsoon",
+                "months": [
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "wraps_year": false
+              }
+            ]
+          },
+          "Australia_East": {
+            "bounds": [
+              140,
+              -39,
+              154,
+              -22
+            ],
+            "seasons": [
+              {
+                "name": "Summer",
+                "months": [
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          },
+          "Southern_Africa": {
+            "bounds": [
+              15,
+              -35,
+              35,
+              -22
+            ],
+            "seasons": [
+              {
+                "name": "Summer",
+                "months": [
+                  11,
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          },
+          "Horn_of_Africa": {
+            "bounds": [
+              38,
+              -5,
+              51,
+              12
+            ],
+            "seasons": [
+              {
+                "name": "Belg",
+                "months": [
+                  3,
+                  4,
+                  5
+                ],
+                "wraps_year": false
+              },
+              {
+                "name": "Deyr",
+                "months": [
+                  10,
+                  11,
+                  12
+                ],
+                "wraps_year": false
+              }
+            ]
+          },
+          "Indonesia": {
+            "bounds": [
+              95,
+              -11,
+              141,
+              6
+            ],
+            "seasons": [
+              {
+                "name": "Wet",
+                "months": [
+                  11,
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          },
+          "Argentina_Pampas": {
+            "bounds": [
+              -65,
+              -40,
+              -57,
+              -28
+            ],
+            "seasons": [
+              {
+                "name": "Summer",
+                "months": [
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          },
+          "US_Corn_Belt": {
+            "bounds": [
+              -104,
+              36,
+              -80,
+              44
+            ],
+            "seasons": [
+              {
+                "name": "Growing",
+                "months": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "wraps_year": false
+              }
+            ]
+          },
+          "Pakistan": {
+            "seasons": [
+              {
+                "name": "Kharif",
+                "months": [
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "wraps_year": false
+              },
+              {
+                "name": "Rabi",
+                "months": [
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          }
+        },
+        "regional_boundary_note": "Pakistan uses the existing national-boundary aggregate; all other regions use approximate analysis boxes, not administrative or crop-area boundaries. GPCC v2025 0.5-degree gauge grid."
+      },
+      "n": 18,
+      "period": {
+        "start": "1981",
+        "end": "2026"
+      }
+    },
+    "T-GLB-06": {
+      "id": "T-GLB-06",
+      "kind": "table",
+      "payload": "results/tables/global_commodity_enso_lags.csv",
+      "stage": "s08_global_module",
+      "params": {
+        "source_note": "DWD GPCC Precipitation Analysis Monthly v2025 (0.5\u00b0); NOAA CPC RONI; FAOSTAT; World Bank Pink Sheet",
+        "fdr_q": 0.05,
+        "regional_boxes": {
+          "India": {
+            "bounds": [
+              68,
+              8,
+              89,
+              30
+            ],
+            "seasons": [
+              {
+                "name": "Monsoon",
+                "months": [
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "wraps_year": false
+              }
+            ]
+          },
+          "Australia_East": {
+            "bounds": [
+              140,
+              -39,
+              154,
+              -22
+            ],
+            "seasons": [
+              {
+                "name": "Summer",
+                "months": [
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          },
+          "Southern_Africa": {
+            "bounds": [
+              15,
+              -35,
+              35,
+              -22
+            ],
+            "seasons": [
+              {
+                "name": "Summer",
+                "months": [
+                  11,
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          },
+          "Horn_of_Africa": {
+            "bounds": [
+              38,
+              -5,
+              51,
+              12
+            ],
+            "seasons": [
+              {
+                "name": "Belg",
+                "months": [
+                  3,
+                  4,
+                  5
+                ],
+                "wraps_year": false
+              },
+              {
+                "name": "Deyr",
+                "months": [
+                  10,
+                  11,
+                  12
+                ],
+                "wraps_year": false
+              }
+            ]
+          },
+          "Indonesia": {
+            "bounds": [
+              95,
+              -11,
+              141,
+              6
+            ],
+            "seasons": [
+              {
+                "name": "Wet",
+                "months": [
+                  11,
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          },
+          "Argentina_Pampas": {
+            "bounds": [
+              -65,
+              -40,
+              -57,
+              -28
+            ],
+            "seasons": [
+              {
+                "name": "Summer",
+                "months": [
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          },
+          "US_Corn_Belt": {
+            "bounds": [
+              -104,
+              36,
+              -80,
+              44
+            ],
+            "seasons": [
+              {
+                "name": "Growing",
+                "months": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "wraps_year": false
+              }
+            ]
+          },
+          "Pakistan": {
+            "seasons": [
+              {
+                "name": "Kharif",
+                "months": [
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "wraps_year": false
+              },
+              {
+                "name": "Rabi",
+                "months": [
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          }
+        },
+        "regional_boundary_note": "Pakistan uses the existing national-boundary aggregate; all other regions use approximate analysis boxes, not administrative or crop-area boundaries. GPCC v2025 0.5-degree gauge grid."
+      },
+      "n": 65,
+      "period": {
+        "start": "1981",
+        "end": "2026"
+      }
+    },
+    "F-GLB-01": {
+      "id": "F-GLB-01",
+      "kind": "figure",
+      "payload": "results/figures/F-GLB-01.png",
+      "stage": "s08_global_module",
+      "params": {
+        "source_note": "DWD GPCC Precipitation Analysis Monthly v2025 (0.5\u00b0); NOAA CPC RONI; FAOSTAT; World Bank Pink Sheet",
+        "takeaway": "Phase differences vary across regional seasons; rank-test p-values are BH-adjusted and small ENSO episode counts limit precision.",
+        "dpi": 300,
+        "region_boundary_note": "Pakistan uses the existing national-boundary aggregate; all other regions use approximate analysis boxes, not administrative or crop-area boundaries. GPCC v2025 0.5-degree gauge grid."
+      },
+      "n": null,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-08-01"
+      }
+    },
+    "F-GLB-02": {
+      "id": "F-GLB-02",
+      "kind": "figure",
+      "payload": "results/figures/F-GLB-02.png",
+      "stage": "s08_global_module",
+      "params": {
+        "source_note": "DWD GPCC Precipitation Analysis Monthly v2025 (0.5\u00b0); NOAA CPC RONI; FAOSTAT; World Bank Pink Sheet",
+        "takeaway": "Annual-mean RONI phase groups are exploratory; rank comparisons do not establish climate effects on yields.",
+        "dpi": 300,
+        "region_boundary_note": "Pakistan uses the existing national-boundary aggregate; all other regions use approximate analysis boxes, not administrative or crop-area boundaries. GPCC v2025 0.5-degree gauge grid."
+      },
+      "n": null,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-08-01"
+      }
+    },
+    "F-GLB-03": {
+      "id": "F-GLB-03",
+      "kind": "figure",
+      "payload": "results/figures/F-GLB-03.png",
+      "stage": "s08_global_module",
+      "params": {
+        "source_note": "DWD GPCC Precipitation Analysis Monthly v2025 (0.5\u00b0); NOAA CPC RONI; FAOSTAT; World Bank Pink Sheet",
+        "takeaway": "Displayed lag correlations are exploratory; approximate white-noise p-values are BH-adjusted across all configured commodity-lag tests.",
+        "dpi": 300,
+        "region_boundary_note": "Pakistan uses the existing national-boundary aggregate; all other regions use approximate analysis boxes, not administrative or crop-area boundaries. GPCC v2025 0.5-degree gauge grid."
+      },
+      "n": null,
+      "period": {
+        "start": "1981-01-01",
+        "end": "2026-08-01"
+      }
+    },
+    "T-GLB-07": {
+      "id": "T-GLB-07",
+      "kind": "table",
+      "payload": "results/tables/global_rainfall_season_row_sensitivity.csv",
+      "stage": "s08_global_module",
+      "params": {
+        "source_note": "DWD GPCC Precipitation Analysis Monthly v2025 (0.5\u00b0); NOAA CPC RONI; FAOSTAT; World Bank Pink Sheet",
+        "fdr_q": 0.05,
+        "regional_boxes": {
+          "India": {
+            "bounds": [
+              68,
+              8,
+              89,
+              30
+            ],
+            "seasons": [
+              {
+                "name": "Monsoon",
+                "months": [
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "wraps_year": false
+              }
+            ]
+          },
+          "Australia_East": {
+            "bounds": [
+              140,
+              -39,
+              154,
+              -22
+            ],
+            "seasons": [
+              {
+                "name": "Summer",
+                "months": [
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          },
+          "Southern_Africa": {
+            "bounds": [
+              15,
+              -35,
+              35,
+              -22
+            ],
+            "seasons": [
+              {
+                "name": "Summer",
+                "months": [
+                  11,
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          },
+          "Horn_of_Africa": {
+            "bounds": [
+              38,
+              -5,
+              51,
+              12
+            ],
+            "seasons": [
+              {
+                "name": "Belg",
+                "months": [
+                  3,
+                  4,
+                  5
+                ],
+                "wraps_year": false
+              },
+              {
+                "name": "Deyr",
+                "months": [
+                  10,
+                  11,
+                  12
+                ],
+                "wraps_year": false
+              }
+            ]
+          },
+          "Indonesia": {
+            "bounds": [
+              95,
+              -11,
+              141,
+              6
+            ],
+            "seasons": [
+              {
+                "name": "Wet",
+                "months": [
+                  11,
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          },
+          "Argentina_Pampas": {
+            "bounds": [
+              -65,
+              -40,
+              -57,
+              -28
+            ],
+            "seasons": [
+              {
+                "name": "Summer",
+                "months": [
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          },
+          "US_Corn_Belt": {
+            "bounds": [
+              -104,
+              36,
+              -80,
+              44
+            ],
+            "seasons": [
+              {
+                "name": "Growing",
+                "months": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "wraps_year": false
+              }
+            ]
+          },
+          "Pakistan": {
+            "seasons": [
+              {
+                "name": "Kharif",
+                "months": [
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "wraps_year": false
+              },
+              {
+                "name": "Rabi",
+                "months": [
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          }
+        },
+        "regional_boundary_note": "Pakistan uses the existing national-boundary aggregate; all other regions use approximate analysis boxes, not administrative or crop-area boundaries. GPCC v2025 0.5-degree gauge grid."
+      },
+      "n": 10,
+      "period": {
+        "start": "1981",
+        "end": "2026"
+      }
+    },
+    "T-GLB-08": {
+      "id": "T-GLB-08",
+      "kind": "table",
+      "payload": "results/tables/global_rainfall_season_row_pairwise_sensitivity.csv",
+      "stage": "s08_global_module",
+      "params": {
+        "source_note": "DWD GPCC Precipitation Analysis Monthly v2025 (0.5\u00b0); NOAA CPC RONI; FAOSTAT; World Bank Pink Sheet",
+        "fdr_q": 0.05,
+        "regional_boxes": {
+          "India": {
+            "bounds": [
+              68,
+              8,
+              89,
+              30
+            ],
+            "seasons": [
+              {
+                "name": "Monsoon",
+                "months": [
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "wraps_year": false
+              }
+            ]
+          },
+          "Australia_East": {
+            "bounds": [
+              140,
+              -39,
+              154,
+              -22
+            ],
+            "seasons": [
+              {
+                "name": "Summer",
+                "months": [
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          },
+          "Southern_Africa": {
+            "bounds": [
+              15,
+              -35,
+              35,
+              -22
+            ],
+            "seasons": [
+              {
+                "name": "Summer",
+                "months": [
+                  11,
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          },
+          "Horn_of_Africa": {
+            "bounds": [
+              38,
+              -5,
+              51,
+              12
+            ],
+            "seasons": [
+              {
+                "name": "Belg",
+                "months": [
+                  3,
+                  4,
+                  5
+                ],
+                "wraps_year": false
+              },
+              {
+                "name": "Deyr",
+                "months": [
+                  10,
+                  11,
+                  12
+                ],
+                "wraps_year": false
+              }
+            ]
+          },
+          "Indonesia": {
+            "bounds": [
+              95,
+              -11,
+              141,
+              6
+            ],
+            "seasons": [
+              {
+                "name": "Wet",
+                "months": [
+                  11,
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          },
+          "Argentina_Pampas": {
+            "bounds": [
+              -65,
+              -40,
+              -57,
+              -28
+            ],
+            "seasons": [
+              {
+                "name": "Summer",
+                "months": [
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          },
+          "US_Corn_Belt": {
+            "bounds": [
+              -104,
+              36,
+              -80,
+              44
+            ],
+            "seasons": [
+              {
+                "name": "Growing",
+                "months": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "wraps_year": false
+              }
+            ]
+          },
+          "Pakistan": {
+            "seasons": [
+              {
+                "name": "Kharif",
+                "months": [
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "wraps_year": false
+              },
+              {
+                "name": "Rabi",
+                "months": [
+                  12,
+                  1,
+                  2,
+                  3
+                ],
+                "wraps_year": true
+              }
+            ]
+          }
+        },
+        "regional_boundary_note": "Pakistan uses the existing national-boundary aggregate; all other regions use approximate analysis boxes, not administrative or crop-area boundaries. GPCC v2025 0.5-degree gauge grid."
+      },
+      "n": 20,
+      "period": {
+        "start": "1981",
+        "end": "2026"
+      }
+    },
+    "T-LUN-01": {
+      "id": "T-LUN-01",
+      "kind": "table",
+      "payload": "results\\tables\\lunar_nino34_annual.csv",
+      "stage": "s10_lunar",
+      "params": {
+        "config": "analysis.yaml:phase10",
+        "seed": 473,
+        "surrogates": 5000
+      },
+      "n": 157,
+      "period": {
+        "start": "1871",
+        "end": "2026"
+      }
+    },
+    "T-LUN-02": {
+      "id": "T-LUN-02",
+      "kind": "table",
+      "payload": "results\\tables\\lunar_nino34_tideyear_composites.csv",
+      "stage": "s10_lunar",
+      "params": {
+        "config": "analysis.yaml:phase10",
+        "seed": 473,
+        "surrogates": 5000
+      },
+      "n": 19,
+      "period": {
+        "start": "1871",
+        "end": "2026"
+      }
+    },
+    "T-LUN-03": {
+      "id": "T-LUN-03",
+      "kind": "table",
+      "payload": "results\\tables\\lunar_surrogate_tests.csv",
+      "stage": "s10_lunar",
+      "params": {
+        "config": "analysis.yaml:phase10",
+        "seed": 473,
+        "surrogates": 5000
+      },
+      "n": 16,
+      "period": {
+        "start": "1871",
+        "end": "2026"
+      }
+    },
+    "T-LUN-04": {
+      "id": "T-LUN-04",
+      "kind": "table",
+      "payload": "results\\tables\\lunar_analysis_summary.json",
+      "stage": "s10_lunar",
+      "params": {
+        "config": "analysis.yaml:phase10",
+        "seed": 473,
+        "surrogates": 5000
+      },
+      "n": 75,
+      "period": {
+        "start": "1871",
+        "end": "2026"
+      }
+    },
+    "T-LUN-05": {
+      "id": "T-LUN-05",
+      "kind": "table",
+      "payload": "results\\tables\\lunar_ascending_nodes.csv",
+      "stage": "s10_lunar",
+      "params": {
+        "config": "analysis.yaml:phase10",
+        "seed": 473,
+        "surrogates": 5000
+      },
+      "n": 2241,
+      "period": {
+        "start": "1871",
+        "end": "2026"
+      }
+    },
+    "T-LUN-06": {
+      "id": "T-LUN-06",
+      "kind": "table",
+      "payload": "results\\tables\\lunar_major_standstills.csv",
+      "stage": "s10_lunar",
+      "params": {
+        "config": "analysis.yaml:phase10",
+        "seed": 473,
+        "surrogates": 5000
+      },
+      "n": 9,
+      "period": {
+        "start": "1871",
+        "end": "2026"
+      }
+    },
+    "T-LUN-07": {
+      "id": "T-LUN-07",
+      "kind": "table",
+      "payload": "results\\tables\\lunar_roni_composites.csv",
+      "stage": "s10_lunar",
+      "params": {
+        "config": "analysis.yaml:phase10",
+        "seed": 473,
+        "surrogates": 5000
+      },
+      "n": 6,
+      "period": {
+        "start": "1871",
+        "end": "2026"
+      }
+    },
+    "T-LUN-08": {
+      "id": "T-LUN-08",
+      "kind": "table",
+      "payload": "results\\tables\\lunar_stahle_proxy_annual.csv",
+      "stage": "s10_lunar",
+      "params": {
+        "config": "analysis.yaml:phase10",
+        "seed": 473,
+        "surrogates": 5000
+      },
+      "n": 161,
+      "period": {
+        "start": "1871",
+        "end": "2026"
+      }
+    },
+    "T-LUN-09": {
+      "id": "T-LUN-09",
+      "kind": "table",
+      "payload": "results\\tables\\lunar_stahle_proxy_composites.csv",
+      "stage": "s10_lunar",
+      "params": {
+        "config": "analysis.yaml:phase10",
+        "seed": 473,
+        "surrogates": 5000
+      },
+      "n": 6,
+      "period": {
+        "start": "1871",
+        "end": "2026"
+      }
+    },
+    "F-LUN-01": {
+      "id": "F-LUN-01",
+      "kind": "figure",
+      "payload": "results\\figures\\F-LUN-01.png",
+      "stage": "s10_lunar",
+      "params": {
+        "dpi": 300
+      },
+      "n": null,
+      "period": {
+        "start": "1871",
+        "end": "2026"
+      }
+    },
+    "F-LUN-02": {
+      "id": "F-LUN-02",
+      "kind": "figure",
+      "payload": "results\\figures\\F-LUN-02.png",
+      "stage": "s10_lunar",
+      "params": {
+        "dpi": 300
+      },
+      "n": null,
+      "period": {
+        "start": "1871",
+        "end": "2026"
+      }
+    },
+    "T-FCST-01": {
+      "id": "T-FCST-01",
+      "kind": "table",
+      "payload": "results\\tables\\T-FCST-01.csv",
+      "stage": "s09_forecasting",
+      "params": {
+        "config": "analysis.yaml:phase9",
+        "source_sha256": "40c96344d5a055c2cccb9467b36ed4436e19c323037d26c3fc0195bbb8e31d08"
+      },
+      "n": 1520,
+      "period": {
+        "start": "2009-07-01",
+        "end": "2026-09-01"
+      }
+    },
+    "T-FCST-02": {
+      "id": "T-FCST-02",
+      "kind": "table",
+      "payload": "results\\tables\\T-FCST-02.csv",
+      "stage": "s09_forecasting",
+      "params": {
+        "config": "analysis.yaml:phase9",
+        "source_sha256": "40c96344d5a055c2cccb9467b36ed4436e19c323037d26c3fc0195bbb8e31d08"
+      },
+      "n": 20,
+      "period": {
+        "start": "2009-07-01",
+        "end": "2026-09-01"
+      }
+    },
+    "T-FCST-03": {
+      "id": "T-FCST-03",
+      "kind": "table",
+      "payload": "results\\tables\\T-FCST-03.csv",
+      "stage": "s09_forecasting",
+      "params": {
+        "config": "analysis.yaml:phase9",
+        "source_sha256": "40c96344d5a055c2cccb9467b36ed4436e19c323037d26c3fc0195bbb8e31d08"
+      },
+      "n": 12,
+      "period": {
+        "start": "2009-07-01",
+        "end": "2026-09-01"
+      }
+    },
+    "T-FCST-04": {
+      "id": "T-FCST-04",
+      "kind": "table",
+      "payload": "results\\tables\\T-FCST-04.csv",
+      "stage": "s09_forecasting",
+      "params": {
+        "config": "analysis.yaml:phase9",
+        "source_sha256": "40c96344d5a055c2cccb9467b36ed4436e19c323037d26c3fc0195bbb8e31d08"
+      },
+      "n": 10,
+      "period": {
+        "start": "2009-07-01",
+        "end": "2026-09-01"
+      }
+    },
+    "T-FCST-05": {
+      "id": "T-FCST-05",
+      "kind": "table",
+      "payload": "results\\tables\\T-FCST-05.csv",
+      "stage": "s09_forecasting",
+      "params": {
+        "config": "analysis.yaml:phase9",
+        "source_sha256": "40c96344d5a055c2cccb9467b36ed4436e19c323037d26c3fc0195bbb8e31d08"
+      },
+      "n": 40,
+      "period": {
+        "start": "2009-07-01",
+        "end": "2026-09-01"
+      }
+    },
+    "F-FCST-01": {
+      "id": "F-FCST-01",
+      "kind": "figure",
+      "payload": "results\\figures\\F-FCST-01.png",
+      "stage": "s09_forecasting",
+      "params": {
+        "config": "analysis.yaml:phase9",
+        "source_sha256": "40c96344d5a055c2cccb9467b36ed4436e19c323037d26c3fc0195bbb8e31d08"
+      },
+      "n": null,
+      "period": {
+        "start": "2009-07-01",
+        "end": "2026-09-01"
+      }
+    },
+    "F-FCST-02": {
+      "id": "F-FCST-02",
+      "kind": "figure",
+      "payload": "results\\figures\\F-FCST-02.png",
+      "stage": "s09_forecasting",
+      "params": {
+        "config": "analysis.yaml:phase9",
+        "source_sha256": "40c96344d5a055c2cccb9467b36ed4436e19c323037d26c3fc0195bbb8e31d08"
+      },
+      "n": null,
+      "period": {
+        "start": "2009-07-01",
+        "end": "2026-09-01"
+      }
+    },
+    "S-STORY-01": {
+      "id": "S-STORY-01",
+      "kind": "scalar",
+      "payload": "report\\story.md",
+      "stage": "s11_story_assets",
+      "params": {
+        "description": "Traceable Phase 11 narrative synthesis, chain scorecard, H1-H11 summary, case studies, and verdict.",
+        "cited_result_ids_count": 45,
+        "cited_bib_keys": [
+          "adnan2016pakistanprecip",
+          "curtis2008enso",
+          "iizumi2014cropyields",
+          "ray2007tidalconnection",
+          "sbp2016fxpass",
+          "sbp2026climate",
+          "stahle1998soi",
+          "virk2026extremeprecip",
+          "yasuda2018moonenso"
+        ]
+      },
+      "n": null,
+      "period": {
+        "start": "1706",
+        "end": "2026-10"
+      }
+    }
+  }
+}

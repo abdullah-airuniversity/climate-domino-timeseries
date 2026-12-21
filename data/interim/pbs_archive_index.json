@@ -1,0 +1,426 @@
+{
+  "source_url": "https://www.pbs.gov.pk/price-statistics/",
+  "downloaded_on": "2026-11-24",
+  "records": [
+    {
+      "month": "2026-10",
+      "label": "Oct 2026",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI-Monthly-Prices-Annex-10.xlsx",
+      "filename": "data/raw/pbs_annexures/2026-10__SPI-Monthly-Prices-Annex-10.xlsx",
+      "bytes": 28433
+    },
+    {
+      "month": "2026-09",
+      "label": "Sep 2026",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI-Monthly-Prices-Annex-9.xlsx",
+      "filename": "data/raw/pbs_annexures/2026-09__SPI-Monthly-Prices-Annex-9.xlsx",
+      "bytes": 28317
+    },
+    {
+      "month": "2026-08",
+      "label": "Aug 2026",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI-Monthly-Prices-Annex-8.xlsx",
+      "filename": "data/raw/pbs_annexures/2026-08__SPI-Monthly-Prices-Annex-8.xlsx",
+      "bytes": 28348
+    },
+    {
+      "month": "2026-07",
+      "label": "July 2026",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI-Monthly-Prices-Annex-6.xlsx",
+      "filename": "data/raw/pbs_annexures/2026-07__SPI-Monthly-Prices-Annex-6.xlsx",
+      "bytes": 28435
+    },
+    {
+      "month": "2026-06",
+      "label": "June 2026",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI-Monthly-Prices-Annex-2-1.xlsx",
+      "filename": "data/raw/pbs_annexures/2026-06__SPI-Monthly-Prices-Annex-2-1.xlsx",
+      "bytes": 28254
+    },
+    {
+      "month": "2026-05",
+      "label": "May 2026",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/13.-SPI-Monthly-Prices-Annex-1.xlsx",
+      "filename": "data/raw/pbs_annexures/2026-05__13.-SPI-Monthly-Prices-Annex-1.xlsx",
+      "bytes": 28342
+    },
+    {
+      "month": "2026-04",
+      "label": "April 2026",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI-Monthly-Prices-Annex-1-2.xlsx",
+      "filename": "data/raw/pbs_annexures/2026-04__SPI-Monthly-Prices-Annex-1-2.xlsx",
+      "bytes": 29578
+    },
+    {
+      "month": "2026-03",
+      "label": "March 2026",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI-Monthly-Prices-Annex-4.xlsx",
+      "filename": "data/raw/pbs_annexures/2026-03__SPI-Monthly-Prices-Annex-4.xlsx",
+      "bytes": 23003
+    },
+    {
+      "month": "2026-02",
+      "label": "Feb 2026",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI-Monthly-Prices-Annex-5.xlsx",
+      "filename": "data/raw/pbs_annexures/2026-02__SPI-Monthly-Prices-Annex-5.xlsx",
+      "bytes": 28272
+    },
+    {
+      "month": "2026-01",
+      "label": "Jan 2026",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI-Monthly-Prices-Annex-2.xlsx",
+      "filename": "data/raw/pbs_annexures/2026-01__SPI-Monthly-Prices-Annex-2.xlsx",
+      "bytes": 29445
+    },
+    {
+      "month": "2025-12",
+      "label": "December 2025",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI-Monthly-Prices-Annex.xlsx",
+      "filename": "data/raw/pbs_annexures/2025-12__SPI-Monthly-Prices-Annex.xlsx",
+      "bytes": 28264
+    },
+    {
+      "month": "2025-11",
+      "label": "November 2025",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI-Monthly-Prices-1.xlsx",
+      "filename": "data/raw/pbs_annexures/2025-11__SPI-Monthly-Prices-1.xlsx",
+      "bytes": 20957
+    },
+    {
+      "month": "2025-10",
+      "label": "October 2025",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI-Monthly-Prices.xlsx",
+      "filename": "data/raw/pbs_annexures/2025-10__SPI-Monthly-Prices.xlsx",
+      "bytes": 28301
+    },
+    {
+      "month": "2025-09",
+      "label": "September 2025",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI_Monthly_Prices_Annex_Sep_2025-1.xlsx",
+      "filename": "data/raw/pbs_annexures/2025-09__SPI_Monthly_Prices_Annex_Sep_2025-1.xlsx",
+      "bytes": 28185
+    },
+    {
+      "month": "2025-08",
+      "label": "Aug 2025",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI-Monthly-Prices-Annex_2.xlsx",
+      "filename": "data/raw/pbs_annexures/2025-08__SPI-Monthly-Prices-Annex_2.xlsx",
+      "bytes": 29340
+    },
+    {
+      "month": "2025-07",
+      "label": "July 2025",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/13.-SPI-Monthly-Prices-Annex.xlsx",
+      "filename": "data/raw/pbs_annexures/2025-07__13.-SPI-Monthly-Prices-Annex.xlsx",
+      "bytes": 29027
+    },
+    {
+      "month": "2025-06",
+      "label": "June 2025",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/4.-Annex-03-07-2025.pdf",
+      "filename": "data/raw/pbs_annexures/2025-06__4.-Annex-03-07-2025.pdf",
+      "bytes": 433152
+    },
+    {
+      "month": "2025-05",
+      "label": "May 2025",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI-Monthly-Prices-Annex_2.pdf",
+      "filename": "data/raw/pbs_annexures/2025-05__SPI-Monthly-Prices-Annex_2.pdf",
+      "bytes": 299621
+    },
+    {
+      "month": "2025-04",
+      "label": "April 2025",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI-Monthly-Prices-Annex_1.pdf",
+      "filename": "data/raw/pbs_annexures/2025-04__SPI-Monthly-Prices-Annex_1.pdf",
+      "bytes": 299649
+    },
+    {
+      "month": "2025-03",
+      "label": "March 2025",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI_Monthly_Prices_Annex_March_2025.pdf",
+      "filename": "data/raw/pbs_annexures/2025-03__SPI_Monthly_Prices_Annex_March_2025.pdf",
+      "bytes": 299656
+    },
+    {
+      "month": "2025-02",
+      "label": "February 2025",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI_Monthly_Prices_Annex_Feb_2025.pdf",
+      "filename": "data/raw/pbs_annexures/2025-02__SPI_Monthly_Prices_Annex_Feb_2025.pdf",
+      "bytes": 336154
+    },
+    {
+      "month": "2025-01",
+      "label": "January 2025",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI-Monthly-Prices-Annex.pdf",
+      "filename": "data/raw/pbs_annexures/2025-01__SPI-Monthly-Prices-Annex.pdf",
+      "bytes": 300018
+    },
+    {
+      "month": "2024-12",
+      "label": "December 2024",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI_Monthly_Prices_Annex_December_2024.pdf",
+      "filename": "data/raw/pbs_annexures/2024-12__SPI_Monthly_Prices_Annex_December_2024.pdf",
+      "bytes": 299741
+    },
+    {
+      "month": "2024-11",
+      "label": "November 2024",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI_Monthly_Prices_Annex_November_2024.pdf",
+      "filename": "data/raw/pbs_annexures/2024-11__SPI_Monthly_Prices_Annex_November_2024.pdf",
+      "bytes": 299725
+    },
+    {
+      "month": "2024-10",
+      "label": "October 2024",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI_Monthly_Prices_Annex_October_2024.pdf",
+      "filename": "data/raw/pbs_annexures/2024-10__SPI_Monthly_Prices_Annex_October_2024.pdf",
+      "bytes": 299674
+    },
+    {
+      "month": "2024-09",
+      "label": "September 2024",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/CPI_Annex_Sep_2024.pdf",
+      "filename": "data/raw/pbs_annexures/2024-09__CPI_Annex_Sep_2024.pdf",
+      "bytes": 299599
+    },
+    {
+      "month": "2024-08",
+      "label": "August 2024",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/CPI_Annex_August_2024.pdf",
+      "filename": "data/raw/pbs_annexures/2024-08__CPI_Annex_August_2024.pdf",
+      "bytes": 299957
+    },
+    {
+      "month": "2024-07",
+      "label": "July 2024",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/CPI_Annex_July_2024-1.pdf",
+      "filename": "data/raw/pbs_annexures/2024-07__CPI_Annex_July_2024-1.pdf",
+      "bytes": 299921
+    },
+    {
+      "month": "2024-06",
+      "label": "June 2024",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/CPI_Annex_June_2024.pdf",
+      "filename": "data/raw/pbs_annexures/2024-06__CPI_Annex_June_2024.pdf",
+      "bytes": 299862
+    },
+    {
+      "month": "2024-05",
+      "label": "May 2024",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/13.-SPI-Monthly-Prices-Annex.pdf",
+      "filename": "data/raw/pbs_annexures/2024-05__13.-SPI-Monthly-Prices-Annex.pdf",
+      "bytes": 299637
+    },
+    {
+      "month": "2024-04",
+      "label": "April 2024",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/CPI_Monthly_Prices_Annex_April_2024.pdf",
+      "filename": "data/raw/pbs_annexures/2024-04__CPI_Monthly_Prices_Annex_April_2024.pdf",
+      "bytes": 299639
+    },
+    {
+      "month": "2024-03",
+      "label": "March 2024",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/CPI_Monthly_Prices_Annex_0.pdf",
+      "filename": "data/raw/pbs_annexures/2024-03__CPI_Monthly_Prices_Annex_0.pdf",
+      "bytes": 338824
+    },
+    {
+      "month": "2024-01",
+      "label": "January 2024",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/CPI_Annex_January_2024.pdf",
+      "filename": "data/raw/pbs_annexures/2024-01__CPI_Annex_January_2024.pdf",
+      "bytes": 299927
+    },
+    {
+      "month": "2023-12",
+      "label": "December 2023",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/CPI_Annex_December_2023.pdf",
+      "filename": "data/raw/pbs_annexures/2023-12__CPI_Annex_December_2023.pdf",
+      "bytes": 338791
+    },
+    {
+      "month": "2023-11",
+      "label": "November 2023",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/CPI_Annex_November_2023.pdf",
+      "filename": "data/raw/pbs_annexures/2023-11__CPI_Annex_November_2023.pdf",
+      "bytes": 338967
+    },
+    {
+      "month": "2023-10",
+      "label": "October 2023",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI_Monthly_Prices_Annex_October_2023.pdf",
+      "filename": "data/raw/pbs_annexures/2023-10__SPI_Monthly_Prices_Annex_October_2023.pdf",
+      "bytes": 537041
+    },
+    {
+      "month": "2023-09",
+      "label": "September 2023",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI_Monthly_Prices_Annex_September_2023.pdf",
+      "filename": "data/raw/pbs_annexures/2023-09__SPI_Monthly_Prices_Annex_September_2023.pdf",
+      "bytes": 338750
+    },
+    {
+      "month": "2023-08",
+      "label": "August 2023",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI_Monthly_Prices_Annex_August_2023.pdf",
+      "filename": "data/raw/pbs_annexures/2023-08__SPI_Monthly_Prices_Annex_August_2023.pdf",
+      "bytes": 182544
+    },
+    {
+      "month": "2023-07",
+      "label": "July 2023",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI_Monthly_Prices_Annex_July_2023.pdf",
+      "filename": "data/raw/pbs_annexures/2023-07__SPI_Monthly_Prices_Annex_July_2023.pdf",
+      "bytes": 182512
+    },
+    {
+      "month": "2023-06",
+      "label": "June 2023",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/CPI_Annex_June_2023.pdf",
+      "filename": "data/raw/pbs_annexures/2023-06__CPI_Annex_June_2023.pdf",
+      "bytes": 182550
+    },
+    {
+      "month": "2023-05",
+      "label": "May 2023",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/CPI_Annex_May_2023.pdf",
+      "filename": "data/raw/pbs_annexures/2023-05__CPI_Annex_May_2023.pdf",
+      "bytes": 183360
+    },
+    {
+      "month": "2023-04",
+      "label": "April 2023",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/CPI_Annex_April_2023.pdf",
+      "filename": "data/raw/pbs_annexures/2023-04__CPI_Annex_April_2023.pdf",
+      "bytes": 182177
+    },
+    {
+      "month": "2023-03",
+      "label": "March 2023",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/CPI_Annex_March_2023.pdf",
+      "filename": "data/raw/pbs_annexures/2023-03__CPI_Annex_March_2023.pdf",
+      "bytes": 183610
+    }
+  ],
+  "failures": [
+    {
+      "month": "2024-02",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/CPI_Monthly_Prices_Annex_0.pdf",
+      "expected_filename": "2024-02__CPI_Monthly_Prices_Annex_0.pdf",
+      "error": "PBS archive reuses URL already assigned to 2024-03; content date must be verified",
+      "expected_columns": [
+        "month",
+        "item",
+        "geography",
+        "unit",
+        "price_or_index"
+      ]
+    },
+    {
+      "month": "2023-02",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/CPI_Annex_February_2023.pdf",
+      "expected_filename": "2023-02__CPI_Annex_February_2023.pdf",
+      "error": "404 Client Error: Not Found for url: https://www.pbs.gov.pk/wp-content/uploads/2020/07/CPI_Annex_February_2023.pdf",
+      "expected_columns": [
+        "month",
+        "item",
+        "geography",
+        "unit",
+        "price_or_index"
+      ]
+    },
+    {
+      "month": "2023-01",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/CPI_Annex_January_2023.pdf",
+      "expected_filename": "2023-01__CPI_Annex_January_2023.pdf",
+      "error": "404 Client Error: Not Found for url: https://www.pbs.gov.pk/wp-content/uploads/2020/07/CPI_Annex_January_2023.pdf",
+      "expected_columns": [
+        "month",
+        "item",
+        "geography",
+        "unit",
+        "price_or_index"
+      ]
+    },
+    {
+      "month": "2022-12",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/CPI_Annex_December_2022.pdf",
+      "expected_filename": "2022-12__CPI_Annex_December_2022.pdf",
+      "error": "404 Client Error: Not Found for url: https://www.pbs.gov.pk/wp-content/uploads/2020/07/CPI_Annex_December_2022.pdf",
+      "expected_columns": [
+        "month",
+        "item",
+        "geography",
+        "unit",
+        "price_or_index"
+      ]
+    },
+    {
+      "month": "2022-11",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/CPI_Annex_November_2022.pdf",
+      "expected_filename": "2022-11__CPI_Annex_November_2022.pdf",
+      "error": "404 Client Error: Not Found for url: https://www.pbs.gov.pk/wp-content/uploads/2020/07/CPI_Annex_November_2022.pdf",
+      "expected_columns": [
+        "month",
+        "item",
+        "geography",
+        "unit",
+        "price_or_index"
+      ]
+    },
+    {
+      "month": "2022-10",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI_Monthly_Prices_Annex_October_2022.pdf",
+      "expected_filename": "2022-10__SPI_Monthly_Prices_Annex_October_2022.pdf",
+      "error": "404 Client Error: Not Found for url: https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI_Monthly_Prices_Annex_October_2022.pdf",
+      "expected_columns": [
+        "month",
+        "item",
+        "geography",
+        "unit",
+        "price_or_index"
+      ]
+    },
+    {
+      "month": "2022-09",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI_Monthly_Prices_Annex_September_2022.pdf",
+      "expected_filename": "2022-09__SPI_Monthly_Prices_Annex_September_2022.pdf",
+      "error": "404 Client Error: Not Found for url: https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI_Monthly_Prices_Annex_September_2022.pdf",
+      "expected_columns": [
+        "month",
+        "item",
+        "geography",
+        "unit",
+        "price_or_index"
+      ]
+    },
+    {
+      "month": "2022-08",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI_Monthly_Prices_Annex_August_2022.pdf",
+      "expected_filename": "2022-08__SPI_Monthly_Prices_Annex_August_2022.pdf",
+      "error": "404 Client Error: Not Found for url: https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI_Monthly_Prices_Annex_August_2022.pdf",
+      "expected_columns": [
+        "month",
+        "item",
+        "geography",
+        "unit",
+        "price_or_index"
+      ]
+    },
+    {
+      "month": "2022-07",
+      "url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI_Monthly_Prices_Annex_July_2022.pdf",
+      "expected_filename": "2022-07__SPI_Monthly_Prices_Annex_July_2022.pdf",
+      "error": "404 Client Error: Not Found for url: https://www.pbs.gov.pk/wp-content/uploads/2020/07/SPI_Monthly_Prices_Annex_July_2022.pdf",
+      "expected_columns": [
+        "month",
+        "item",
+        "geography",
+        "unit",
+        "price_or_index"
+      ]
+    }
+  ]
+}

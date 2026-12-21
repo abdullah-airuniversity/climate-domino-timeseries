@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#171e2a"><title>Climate Domino — Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<aside class="rail">
+  <a class="brand" href="#overview" aria-label="Climate Domino home"><span class="brand-icon">C<span>·</span></span><span class="brand-word">Climate<br><b>Domino</b></span></a>
+  <div class="rail-label">Workspace</div>
+  <nav id="navigation">
+    <a class="nav-link active" href="#overview" data-page="overview"><span class="nav-glyph">◫</span><span>Overview</span><kbd>01</kbd></a>
+    <a class="nav-link" href="#explorer" data-page="explorer"><span class="nav-glyph">⌁</span><span>Time series</span><kbd>02</kbd></a>
+    <a class="nav-link" href="#forecast" data-page="forecast"><span class="nav-glyph">↗</span><span>Forecasts</span><kbd>03</kbd></a>
+    <a class="nav-link" href="#map" data-page="map"><span class="nav-glyph">◎</span><span>Global patterns</span><kbd>04</kbd></a>
+    <a class="nav-link" href="#evidence" data-page="evidence"><span class="nav-glyph">▤</span><span>Evidence</span><kbd>05</kbd></a>
+    <a class="nav-link" href="#lunar" data-page="lunar"><span class="nav-glyph">◐</span><span>Lunar cycle</span><kbd>06</kbd></a>
+  </nav>
+  <div class="rail-spacer"></div>
+  <div class="rail-status"><i></i><div><b>Research system</b><small>Data connected · Read only</small></div></div>
+  <div class="profile"><div class="avatar">CD</div><div><b>Climate research</b><small>Pakistan · Global</small></div><span class="profile-more">···</span></div>
+</aside>
+<main class="shell">
+  <header class="topbar"><div class="crumb"><span>WORKSPACE</span><b>/</b><strong id="crumb-title">Overview</strong></div><div class="top-actions"><span class="live"><i></i> LIVE DATA</span><button class="icon-button" id="refresh" title="Refresh data">↻</button><button class="export-button" id="export">Download snapshot <span>↓</span></button></div></header>
+  <section class="page-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> CLIMATE · FOOD SYSTEMS · TIME SERIES</div><h1 id="page-title">Signals across a<br><em>changing climate.</em></h1><p id="page-subtitle">A connected view of climate drivers, rainfall, agriculture and food-price outcomes across Pakistan and global regions.</p></div><div class="heading-meta"><span class="meta-label">LATEST OBSERVATION</span><b id="latest-date">Loading…</b><span class="meta-caption">PBS · NOAA · CHIRPS</span></div></section>
+  <section class="kpi-grid" id="kpis"></section>
+  <section class="content-grid" id="overview-content">
+    <article class="card chart-card"><div class="card-head"><div><div class="card-kicker">01 — CLIMATE & MARKETS</div><h2>Food prices meet ocean signals</h2><p>Monthly food inflation alongside ENSO conditions</p></div><div class="control-set"><button class="period active" data-period="10">10Y</button><button class="period" data-period="5">5Y</button><button class="period" data-period="0">ALL</button></div></div><div class="legend"><span><i class="dot coral"></i>Food CPI · YoY</span><span><i class="dot ocean"></i>ENSO RONI</span></div><div class="chart-wrap"><svg id="main-chart" role="img" aria-label="Food CPI and ENSO time series"></svg></div><div class="chart-foot"><span>Monthly observations</span><span>Source: Pakistan Bureau of Statistics · NOAA CPC <i class="chart-arrow">↗</i></span></div></article>
+    <article class="card signal-card"><div class="card-head"><div><div class="card-kicker">02 — THE DOMINO CHAIN</div><h2>Evidence, link by link</h2></div><button class="quiet-button" data-go="evidence">DETAILS ↗</button></div><div class="chain" id="chain"></div><div class="signal-note"><span class="note-mark">i</span><p>Observed rainfall associations do not establish a complete climate-to-inflation causal chain.</p></div></article>
+  </section>
+  <section class="lower-grid" id="lower-content"><article class="card lower-card"><div class="card-head"><div><div class="card-kicker">03 — REGIONAL RAINFALL</div><h2>ENSO phase differences</h2><p>Median seasonal rainfall change vs neutral episodes</p></div><a class="text-link" href="#map">Explore map <span>↗</span></a></div><div id="region-preview" class="region-preview"></div></article>
+  <article class="card lower-card"><div class="card-head"><div><div class="card-kicker">04 — MARKET WATCH</div><h2>Latest movements</h2><p>Selected monthly indicators · project dataset</p></div></div><div id="market-list" class="market-list"></div></article></section>
+  <footer><span>CLIMATE DOMINO <b>·</b> RESEARCH DASHBOARD</span><span>DATA REFRESHED <b id="footer-date">—</b></span></footer>
+</main>
+<div class="toast" id="toast"></div><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script src="app.js"></script>
+</body></html>

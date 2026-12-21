@@ -1,0 +1,2 @@
+month,url,status,note,date
+1996-03,https://data.chc.ucsb.edu/products/CHIRPS/v3.0/monthly/global/tifs/chirps-v3.0.1996.03.tif,FAILED,"HTTPSConnectionPool(host='data.chc.ucsb.edu', port=443): Max retries exceeded with url: /products/CHIRPS/v3.0/monthly/global/tifs/chirps-v3.0.1996.03.tif (Caused by ConnectTimeoutError(<HTTPSConnectio",2026-11-25

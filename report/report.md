@@ -1,7 +1,9 @@
-# From the Moon to the Kitchen: Investigating the Global Climate Domino Effect on Agriculture, Food Prices and Inflation
+# From the Moon to the Kitchen? Testing the Evidence Along a Climate–Food Price Pathway
 
 **DS-473 Time Series Analysis — Final report**
-**Data cut-off:** Actual endpoints vary by series; see `data/MANIFEST.md`. Report prepared 27 November 2026.
+**Data cut-off:** Actual endpoints vary by series; see `data/MANIFEST.md`. Report revised 6 December 2026.
+
+**Scope note:** “From the Moon to the Kitchen” is a question and presentation hook, not the study's conclusion. The arrows in the proposed pathway are hypotheses. This observational project estimates associations and predictive performance; it does not identify causal effects along the full chain.
 
 ## Abstract
 
@@ -21,7 +23,7 @@ Yasuda (2018) reports a DJF ENSO composite by selected tide-years after maximum 
 
 ## 3. Data
 
-Raw files are catalogued in `data/MANIFEST.md` with source URL, acquisition date, units, frequency, coverage, row count, missingness, quirks, terms, and SHA-256. Raw data are immutable; transformations are implemented in code.
+Raw files are catalogued in `data/MANIFEST.md` with source URL, acquisition date, units, frequency, coverage, row count, missingness, quirks, terms, and SHA-256. Raw data are immutable; transformations are implemented in code. NOAA's RONI is the three-month running mean of relative Niño 3.4 SST anomalies after subtracting the tropical-mean SST anomaly; each value is indexed by its season-center month. NOAA CPC adopted RONI for ENSO monitoring in February 2026 ([NOAA definition](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/)). The project's five-consecutive-indexed-season phase rule is an analysis rule, not NOAA's official episode label. SPI-3 is a standardized three-month precipitation accumulation used as a meteorological drought indicator; it is not a crop-stress or flood-inundation measure. Food CPI YoY is the annual percentage change in a weighted national food and non-alcoholic beverages consumer-price index, not an individual item quote. World Bank commodity prices are international USD benchmarks, not Pakistan retail prices.
 
 | Component | Source / measure | Actual coverage and frequency | Limitation |
 |---|---|---|---|
@@ -73,7 +75,7 @@ Item-level perishable/staple pass-through was not testable because seven histori
 
 ### RQ5: Climate value in inflation forecasts
 
-Each model/horizon has 76 common expanding-window origins. Climate-plus-controls SARIMAX improves MAE over seasonal-naive by 11.96, 9.02, and 5.20 percentage points at 1, 3, and 6 months (BH-adjusted p<0.003). At 12 months the improvement is −1.90 points and is not significant (q=0.199). Against univariate SARIMA, no horizon is significant after correction (0/4; smallest q=0.321). The analysis therefore does not demonstrate incremental predictive value from climate plus controls over univariate SARIMA; climate’s separate contribution is not identified. SARIMAX intervals under-cover nominal 95% at several horizons; exogenous inputs are held at their latest lagged value (T-FCST-01–05; F-FCST-01–02).
+Each model/horizon has 76 common expanding-window origins. Climate-plus-controls SARIMAX improves MAE over seasonal-naive by 11.96, 9.02, and 5.20 percentage points at 1, 3, and 6 months (BH-adjusted p<0.003). At 12 months the improvement is −1.90 points and is not significant (q=0.199). Against univariate SARIMA, no horizon is significant after correction (0/4; smallest q=0.321). A post-hoc exploratory matched-origin ablation compares climate-plus-controls SARIMAX directly with a controls-only SARIMAX. Mean absolute-error improvement from adding the climate block is −0.009, −0.029, −0.031, and +0.106 percentage points at 1, 3, 6, and 12 months, respectively; every 95% HAC interval includes zero, and none of the four BH-adjusted tests is significant (smallest q=0.258). Thus climate predictors add no demonstrated forecast accuracy under this model, sample, and predictor-availability rule. This is predictive attribution within the model comparison, not a causal effect. SARIMAX intervals under-cover nominal 95% at several horizons; exogenous inputs are held at their latest lagged value (T-FCST-01–05; F-FCST-01–02).
 
 ![Rolling-origin forecast comparison (F-FCST-01)](../results/figures/F-FCST-01.png)
 
@@ -83,7 +85,7 @@ Each model/horizon has 76 common expanding-window origins. Climate-plus-controls
 
 ## 7. Discussion and conclusion
 
-The evidence does not support a simple, monotonic Moon-to-kitchen domino chain. The strongest measured Pakistan link is preceding-season ENSO associated with Rabi rainfall, while Kharif and episode-warning findings are weak. Global rainfall responses vary by region; aggregate crop and commodity results are null after correction. Selected rainfall and global-price indices have bivariate lag associations with food inflation, but macroeconomic controls and inflation dynamics matter. VAR diagnostics limit dynamic interpretation, and climate-plus-controls forecasts do not beat univariate SARIMA. The defensible conclusion is that climate signals are regional and seasonal and may relate to parts of the food system, but this dataset does not establish a continuous climate-driven inflation chain. Better item-price histories, finer crop-area-weighted climate exposure, longer independent proxies, and forecast ablations separating climate from economic controls are needed.
+The evidence does not establish a continuous Moon-to-kitchen causal chain. The clearest measured Pakistan climate association is preceding-season RONI with Rabi rainfall; Kharif and episode-warning findings are not robust. Global rainfall results vary by region; aggregate crop and commodity results are not significant after the registered correction. Selected rainfall and global-price indices have bivariate lag associations with food inflation, but these do not identify pass-through. Pakistan VAR diagnostics limit dynamic interpretation. The exploratory matched-origin ablation finds no significant forecast gain from adding climate predictors to the economic controls, and the climate-plus-controls model also does not significantly outperform univariate SARIMA. Null findings should be read alongside limited power, coarse and annual aggregation, and short overlapping coverage. Complete item-level price history, finer crop-area-weighted climate exposure, and longer independent proxies remain valuable data needs.
 
 ## 8. Limitations and proposal deviations
 

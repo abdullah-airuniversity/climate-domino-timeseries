@@ -73,10 +73,12 @@
     "lunar_primary_bh_q": 0.9072185562887424,
     "lunar_direction_bh_q": 0.0879824035192961,
     "forecast_sarimax_vs_seasonal_naive_fdr_significant_horizons": 3,
-    "forecast_sarimax_vs_sarima_fdr_significant_horizons": 0
+    "forecast_sarimax_vs_sarima_fdr_significant_horizons": 0,
+    "forecast_climate_ablation_fdr_significant_horizons": 0,
+    "forecast_climate_ablation_minimum_bh_q": 0.2576558570593703
   },
   "limitations": [
     "This automated audit validates registered result references and selected headline numbers; it does not prove every prose sentence is free of interpretation error."
   ],
-  "stage_fingerprint": "c922c5fa6aede44ff40b22352760440a42fc10fe477a8e0dd07afee542748ccb"
+  "stage_fingerprint": "bdbdeb1c1f9ef8b95e54ef1db16db044ae933ccd80e66f0065d38d0cd9c11645"
 }

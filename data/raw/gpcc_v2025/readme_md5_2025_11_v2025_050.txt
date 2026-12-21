@@ -1,0 +1,1 @@
+d943bcb2c59182a7253869318a5196e4  gpcc_precipitation_analysis_monthly_2025_11_v2025_050.nc.gz

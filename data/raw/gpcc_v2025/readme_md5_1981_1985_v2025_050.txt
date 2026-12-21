@@ -1,0 +1,1 @@
+d873cbcb2ac037e8b7a6ceca9cef1f91  gpcc_precipitation_analysis_monthly_1981_1985_v2025_050.nc.gz

@@ -6,6 +6,8 @@ from pathlib import Path
 import plotly.graph_objects as go
 import streamlit as st
 
+from dashboard.components.theme import TOKENS, apply_plotly_theme, render_page_header
+
 from dashboard.components.data_loader import ROOT, load_registered_table, render_unavailable
 
 IMPULSE_LABELS = {
@@ -23,7 +25,7 @@ RESPONSE_LABELS = {
 
 
 def render(root: Path = ROOT) -> None:
-    st.title("4. Domino Simulator: Model-Based VAR Impulse Responses")
+    render_page_header("SHOCK SIMULATOR · MODEL-BASED", "Impulse response explorer", "Explore how registered VAR impulse responses scale under alternative shock sizes. This is a model illustration, not a prediction.")
     st.warning(
         "**Model-based impulse response, not a prediction.** "
         "Curves scale the registered 7-variable Pakistan VAR(6) impulse responses (`T-IRF-01` / `T-IRF-02`, 2015-06–2026-08) "
@@ -71,14 +73,23 @@ def render(root: Path = ROOT) -> None:
                 x=list(sub["horizon_months"]) + list(sub["horizon_months"][::-1]),
                 y=list(hi) + list(lo[::-1]),
                 fill="toself",
-                fillcolor="rgba(52, 73, 94, 0.18)",
+                fillcolor="rgba(32, 191, 104, 0.12)",
                 line=dict(color="rgba(255,255,255,0)"),
                 name="95% bootstrap band",
                 hoverinfo="skip",
             )
         )
-        fig.add_trace(go.Scatter(x=sub["horizon_months"], y=y, mode="lines+markers", name="Point IRF", line=dict(color="#2c3e50", width=2.2)))
-        fig.add_hline(y=0, line_dash="dash", line_color="black", line_width=1)
+        fig.add_trace(
+            go.Scatter(
+                x=sub["horizon_months"],
+                y=y,
+                mode="lines+markers",
+                name="Point IRF",
+                line=dict(color=TOKENS["green"], width=2.2),
+                marker=dict(size=4.5, color=TOKENS["green"]),
+            )
+        )
+        fig.add_hline(y=0, line_dash="dash", line_color=TOKENS["text_muted"], line_width=1)
         fig.update_layout(
             title=RESPONSE_LABELS[resp],
             xaxis_title="Horizon (months)",
@@ -87,6 +98,7 @@ def render(root: Path = ROOT) -> None:
             margin=dict(t=45, b=35, l=45, r=20),
             showlegend=(idx == 0),
         )
+        apply_plotly_theme(fig)
         cols[idx % 2].plotly_chart(fig, use_container_width=True)
 
     if diag_df is not None and not diag_df.empty:

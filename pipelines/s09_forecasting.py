@@ -4,6 +4,8 @@ import hashlib, json, warnings
 from pathlib import Path
 import numpy as np
 import pandas as pd
+import matplotlib
+matplotlib.use("Agg", force=True)
 import matplotlib.pyplot as plt
 from scipy.stats import norm
 from statsmodels.stats.multitest import multipletests
@@ -41,7 +43,7 @@ def run(settings):
     if not expected_dates.equals(dates): raise ValueError("Common forecast sample has gaps; monthly horizons cannot be indexed positionally")
     y=block[ycol].astype(float).to_numpy(); X=block[["x_"+c for c in xcols]].astype(float)
     initial=int(cfg["initial_train_months"]); hs=list(map(int,cfg["horizons"])); H=max(hs); origins=rolling_origins(len(block),initial,H)
-    rows=[]; failures=[]; model_names=["naive","seasonal_naive","sarima","sarimax_climate_controls"]
+    rows=[]; failures=[]; model_names=["naive","seasonal_naive","sarima","sarimax_controls","sarimax_climate_controls"]
     order=tuple(cfg["sarima_order"]); seasonal=tuple(cfg["sarima_seasonal_order"]); alpha=float(cfg["interval_alpha"]); maxiter=int(cfg["maxiter"]); z=float(norm.ppf(1-alpha/2))
     for oi in origins:
       train_y=pd.Series(y[:oi+1],index=dates[:oi+1]); future_dates=dates[oi+1:oi+H+1]; truth=y[oi+1:oi+H+1]
@@ -56,7 +58,7 @@ def run(settings):
             pred=float(train_y.iloc[h-13]); resid=(train_y-train_y.shift(12)).dropna().to_numpy()
           qlo,qhi=np.quantile(resid,[alpha/2,1-alpha/2]) if len(resid) else (-1.0,1.0)
           rows.append(dict(origin=dates[oi],train_end=dates[oi],target_date=target_date,horizon=h,model=name,actual=actual,prediction=pred,lower=pred+qlo,upper=pred+qhi,shock=shock,exog_max_date=dates[oi-1]))
-      for name, cols in [("sarima",[]),("sarimax_climate_controls",xcols)]:
+      for name, cols in [("sarima",[]),("sarimax_controls",controls),("sarimax_climate_controls",xcols)]:
         try:
           if cols:
             tr=X.iloc[:oi+1][["x_"+c for c in cols]]; mu=tr.mean(); sd=tr.std(ddof=0).replace(0,1).fillna(1); tr=(tr-mu)/sd
@@ -85,6 +87,7 @@ def run(settings):
       for challenger, baseline, family in [
           ("sarimax_climate_controls", "seasonal_naive", "primary_vs_seasonal_naive"),
           ("sarimax_climate_controls", "sarima", "secondary_vs_univariate_sarima"),
+          ("sarimax_climate_controls", "sarimax_controls", "exploratory_climate_increment_vs_controls_only"),
       ]:
         d=np.abs(sub[baseline]-pvt[baseline])-np.abs(sub[challenger]-pvt[challenger]); n=len(d); nw=max(0,min(int(cfg["dm_hac_lags"]),max(int(h)-1,0),n-1))
         from statsmodels.regression.linear_model import OLS
@@ -99,7 +102,7 @@ def run(settings):
     cond=[]
     for (h,m,shock),g in forecasts.groupby(["horizon","model","shock"]): cond.append({"horizon":int(h),"model":m,"regime":"shock" if shock else "normal",**metric_row(g.actual.to_numpy(),g.prediction.to_numpy(),g.lower.to_numpy(),g.upper.to_numpy())})
     pd.DataFrame(cond).to_csv(tables/"T-FCST-05.csv",index=False)
-    spec={"target":ycol,"first_target":str(df[ycol].first_valid_index()),"last_target":str(df[ycol].last_valid_index()),"common_sample_start":str(dates[0]),"common_sample_end":str(dates[-1]),"n_common":len(block),"initial_training_months":initial,"n_origins":len(origins),"origin_start":str(dates[origins[0]]),"origin_end":str(dates[origins[-1]]),"horizons":hs,"models":model_names,"sarima_order":order,"seasonal_order":seasonal,"future_exog":"one-month-lagged predictors held at latest available value at origin; no realized future exog","climate_columns":climate,"control_columns":controls,"var_excluded":"Phase 6 diagnostics rejected residual whiteness and normality","fit_failures":len(failures),"rolling_origin_rule":"expanding monthly window, common origins; target outcomes after train_end", "dm_hac_rule":"Newey-West HAC maxlags=min(configured cap, horizon-1, n-1)","shock_rule":f"test target month SPI-3 <= {cfg['shock_spi_threshold']} or configured flood dummy positive"}
+    spec={"target":ycol,"first_target":str(df[ycol].first_valid_index()),"last_target":str(df[ycol].last_valid_index()),"common_sample_start":str(dates[0]),"common_sample_end":str(dates[-1]),"n_common":len(block),"initial_training_months":initial,"n_origins":len(origins),"origin_start":str(dates[origins[0]]),"origin_end":str(dates[origins[-1]]),"horizons":hs,"models":model_names,"sarima_order":order,"seasonal_order":seasonal,"future_exog":"one-month-lagged predictors held at latest available value at origin; no realized future exog","climate_columns":climate,"control_columns":controls,"climate_ablation":"post-hoc exploratory matched-origin comparison of climate-plus-controls SARIMAX against controls-only SARIMAX; same model order, transforms, sample and persistent exogenous path; four-horizon BH correction","var_excluded":"Phase 6 diagnostics rejected residual whiteness and normality","fit_failures":len(failures),"rolling_origin_rule":"expanding monthly window, common origins; target outcomes after train_end", "dm_hac_rule":"Newey-West HAC maxlags=min(configured cap, horizon-1, n-1)","shock_rule":f"test target month SPI-3 <= {cfg['shock_spi_threshold']} or configured flood dummy positive"}
     (tables/"T-FCST-04.json").write_text(json.dumps(spec,indent=2),encoding="utf-8")
     # Figure 1: MAE by horizon.
     fig,ax=plt.subplots(figsize=(9,5));
@@ -131,10 +134,10 @@ def check(settings)->bool:
     if not all(x in reg.get("results",{}) for x in ["T-FCST-01","T-FCST-02","T-FCST-03","T-FCST-04","T-FCST-05","F-FCST-01","F-FCST-02"]): return False
     paths=[root/p for p in OUTPUTS]
     if not all(p.is_file() for p in paths): return False
-    f=pd.read_csv(root/"results/tables/T-FCST-01.csv",parse_dates=["origin","train_end","target_date","exog_max_date"]); hs=list(cfg["horizons"]); models={"naive","seasonal_naive","sarima","sarimax_climate_controls"}
+    f=pd.read_csv(root/"results/tables/T-FCST-01.csv",parse_dates=["origin","train_end","target_date","exog_max_date"]); hs=list(cfg["horizons"]); models={"naive","seasonal_naive","sarima","sarimax_controls","sarimax_climate_controls"}
     if f.empty or set(f.model)!=models or set(f.horizon)!=set(hs): return False
     if not (f.train_end.eq(f.origin)).all() or not (f.exog_max_date.eq(f.origin-pd.DateOffset(months=1))).all() or not (f.target_date>f.train_end).all(): return False
     keys=f.groupby(["horizon","model"]).size()
     if keys.nunique()!=1 or keys.iloc[0]<int(cfg["min_origins"]): return False
     if not (f.lower<=f.prediction).all() or not (f.prediction<=f.upper).all(): return False
-    d=pd.read_csv(root/"results/tables/T-FCST-03.csv"); return len(d[d.family=="primary_vs_seasonal_naive"])==len(hs) and len(d[d.family=="secondary_vs_univariate_sarima"])==len(hs) and d.p_fdr_bh.notna().all()
+    d=pd.read_csv(root/"results/tables/T-FCST-03.csv"); return len(d[d.family=="primary_vs_seasonal_naive"])==len(hs) and len(d[d.family=="secondary_vs_univariate_sarima"])==len(hs) and len(d[d.family=="exploratory_climate_increment_vs_controls_only"])==len(hs) and d.p_fdr_bh.notna().all()
